@@ -1,0 +1,10 @@
+.env
+.env.*
+node_modules/
+.DS_Store
+*.tmp
+.claude/
+audio/**/*.part
+tools/samples/
+*.env
+SONNET_PROMPT.md

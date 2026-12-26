@@ -1,0 +1,634 @@
+[
+ {
+  "id": "u05-haus",
+  "unit": 5,
+  "type": "noun",
+  "de": "Haus",
+  "article": "das",
+  "plural": "die Häuser",
+  "en": "house",
+  "ipa": "haʊ̯s",
+  "say": "HOWS",
+  "sentence": {
+   "de": "Unser Haus ist alt.",
+   "en": "Our house is old."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'house'."
+  },
+  "family": [
+   "der Haushalt (household)",
+   "die Haustür (front door)"
+  ],
+  "note": "'zu Hause' means 'at home'.",
+  "alt": "A house with a red roof and a chimney",
+  "speak": "das Haus"
+ },
+ {
+  "id": "u05-wohnung",
+  "unit": 5,
+  "type": "noun",
+  "de": "Wohnung",
+  "article": "die",
+  "plural": "die Wohnungen",
+  "en": "flat, apartment",
+  "ipa": "ˈvoːnʊŋ",
+  "say": "VOH-noong",
+  "sentence": {
+   "de": "Die Wohnung ist klein.",
+   "en": "The flat is small."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A block of flats with one flat highlighted",
+  "speak": "die Wohnung"
+ },
+ {
+  "id": "u05-zimmer",
+  "unit": 5,
+  "type": "noun",
+  "de": "Zimmer",
+  "article": "das",
+  "plural": "die Zimmer",
+  "en": "room",
+  "ipa": "ˈtsɪmɐ",
+  "say": "TSIM-er",
+  "sentence": {
+   "de": "Mein Zimmer ist groß.",
+   "en": "My room is big."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'timber': a room built of wood."
+  },
+  "family": [
+   "das Schlafzimmer (bedroom)"
+  ],
+  "note": null,
+  "alt": "One room seen from the front with a door and furniture",
+  "speak": "das Zimmer"
+ },
+ {
+  "id": "u05-kueche",
+  "unit": 5,
+  "type": "noun",
+  "de": "Küche",
+  "article": "die",
+  "plural": "die Küchen",
+  "en": "kitchen",
+  "ipa": "ˈkʏçə",
+  "say": "KUEHY-uh",
+  "sentence": {
+   "de": "Ich koche in der Küche.",
+   "en": "I cook in the kitchen."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'kitchen'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A kitchen with a stove, pot and hanging pans",
+  "speak": "die Küche"
+ },
+ {
+  "id": "u05-bad",
+  "unit": 5,
+  "type": "noun",
+  "de": "Bad",
+  "article": "das",
+  "plural": "die Bäder",
+  "en": "bathroom; bath",
+  "ipa": "baːt",
+  "say": "BAHT",
+  "sentence": {
+   "de": "Das Bad ist sehr klein.",
+   "en": "The bathroom is very small."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'bath'."
+  },
+  "family": [
+   "das Badezimmer (bathroom)",
+   "baden (to bathe)"
+  ],
+  "note": null,
+  "alt": "A bathtub with a shower and bubbles",
+  "speak": "das Bad"
+ },
+ {
+  "id": "u05-bett",
+  "unit": 5,
+  "type": "noun",
+  "de": "Bett",
+  "article": "das",
+  "plural": "die Betten",
+  "en": "bed",
+  "ipa": "bɛt",
+  "say": "BET",
+  "sentence": {
+   "de": "Das Kind ist im Bett.",
+   "en": "The child is in bed."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'bed'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "An empty bed with a pillow and blanket",
+  "speak": "das Bett"
+ },
+ {
+  "id": "u05-tisch",
+  "unit": 5,
+  "type": "noun",
+  "de": "Tisch",
+  "article": "der",
+  "plural": "die Tische",
+  "en": "table",
+  "ipa": "tɪʃ",
+  "say": "TISH",
+  "sentence": {
+   "de": "Das Brot ist auf dem Tisch.",
+   "en": "The bread is on the table."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'dish' and 'desk'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A wooden table",
+  "speak": "der Tisch"
+ },
+ {
+  "id": "u05-stuhl",
+  "unit": 5,
+  "type": "noun",
+  "de": "Stuhl",
+  "article": "der",
+  "plural": "die Stühle",
+  "en": "chair",
+  "ipa": "ʃtuːl",
+  "say": "SHTOOL",
+  "sentence": {
+   "de": "Der Stuhl ist neu.",
+   "en": "The chair is new."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Looks like 'stool', but it is a chair with a back."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A wooden chair",
+  "speak": "der Stuhl"
+ },
+ {
+  "id": "u05-tuer",
+  "unit": 5,
+  "type": "noun",
+  "de": "Tür",
+  "article": "die",
+  "plural": "die Türen",
+  "en": "door",
+  "ipa": "tyːɐ̯",
+  "say": "TUER",
+  "sentence": {
+   "de": "Die Tür ist offen.",
+   "en": "The door is open."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'door'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A closed door with a handle",
+  "speak": "die Tür"
+ },
+ {
+  "id": "u05-fenster",
+  "unit": 5,
+  "type": "noun",
+  "de": "Fenster",
+  "article": "das",
+  "plural": "die Fenster",
+  "en": "window",
+  "ipa": "ˈfɛnstɐ",
+  "say": "FEN-ster",
+  "sentence": {
+   "de": "Öffne bitte das Fenster.",
+   "en": "Please open the window."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "From Latin 'fenestra', which also gave English 'defenestration'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A window with four panes and curtains",
+  "speak": "das Fenster"
+ },
+ {
+  "id": "u05-lampe",
+  "unit": 5,
+  "type": "noun",
+  "de": "Lampe",
+  "article": "die",
+  "plural": "die Lampen",
+  "en": "lamp",
+  "ipa": "ˈlampə",
+  "say": "LAHM-puh",
+  "sentence": {
+   "de": "Die Lampe ist kaputt.",
+   "en": "The lamp is broken."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'lamp'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A table lamp giving light",
+  "speak": "die Lampe"
+ },
+ {
+  "id": "u05-schrank",
+  "unit": 5,
+  "type": "noun",
+  "de": "Schrank",
+  "article": "der",
+  "plural": "die Schränke",
+  "en": "cupboard, wardrobe",
+  "ipa": "ʃʁaŋk",
+  "say": "SHRAHNGK",
+  "sentence": {
+   "de": "Die Tasse ist im Schrank.",
+   "en": "The cup is in the cupboard."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A tall wardrobe with two doors",
+  "speak": "der Schrank"
+ },
+ {
+  "id": "u05-schluessel",
+  "unit": 5,
+  "type": "noun",
+  "de": "Schlüssel",
+  "article": "der",
+  "plural": "die Schlüssel",
+  "en": "key",
+  "ipa": "ˈʃlʏsl̩",
+  "say": "SHLUES-el",
+  "sentence": {
+   "de": "Wo ist mein Schlüssel?",
+   "en": "Where is my key?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "A key opens what is closed: schließen means to close."
+  },
+  "family": [
+   "schließen (to close)",
+   "abschließen (to lock)"
+  ],
+  "note": null,
+  "alt": "A single metal key on a ring",
+  "speak": "der Schlüssel"
+ },
+ {
+  "id": "u05-handy",
+  "unit": 5,
+  "type": "noun",
+  "de": "Handy",
+  "article": "das",
+  "plural": "die Handys",
+  "en": "mobile phone",
+  "ipa": "ˈhɛndi",
+  "say": "HEN-dee",
+  "sentence": {
+   "de": "Mein Handy ist neu.",
+   "en": "My mobile phone is new."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Not the English adjective 'handy': das Handy is a mobile phone."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A smartphone held in a hand",
+  "speak": "das Handy"
+ },
+ {
+  "id": "u05-computer",
+  "unit": 5,
+  "type": "noun",
+  "de": "Computer",
+  "article": "der",
+  "plural": "die Computer",
+  "en": "computer",
+  "ipa": "kɔmˈpjuːtɐ",
+  "say": "kom-PYOO-ter",
+  "sentence": {
+   "de": "Ich arbeite am Computer.",
+   "en": "I work at the computer."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Borrowed from English."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A desktop computer with a keyboard",
+  "speak": "der Computer"
+ },
+ {
+  "id": "u05-tasse",
+  "unit": 5,
+  "type": "noun",
+  "de": "Tasse",
+  "article": "die",
+  "plural": "die Tassen",
+  "en": "cup",
+  "ipa": "ˈtasə",
+  "say": "TAHS-uh",
+  "sentence": {
+   "de": "Eine Tasse Tee, bitte.",
+   "en": "A cup of tea, please."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "Close to French 'tasse'; a 'demitasse' is a half cup."
+  },
+  "family": null,
+  "note": null,
+  "alt": "An empty cup on a saucer",
+  "speak": "die Tasse"
+ },
+ {
+  "id": "u05-loeffel",
+  "unit": 5,
+  "type": "noun",
+  "de": "Löffel",
+  "article": "der",
+  "plural": "die Löffel",
+  "en": "spoon",
+  "ipa": "ˈlœfl̩",
+  "say": "LOEF-el",
+  "sentence": {
+   "de": "Ich brauche einen Löffel.",
+   "en": "I need a spoon."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A metal spoon",
+  "speak": "der Löffel"
+ },
+ {
+  "id": "u05-schlafen",
+  "unit": 5,
+  "type": "verb",
+  "de": "schlafen",
+  "article": null,
+  "plural": null,
+  "en": "to sleep",
+  "ipa": "ˈʃlaːfn̩",
+  "say": "SHLAH-fen",
+  "sentence": {
+   "de": "Das Baby schläft jetzt.",
+   "en": "The baby is sleeping now."
+  },
+  "forms": {
+   "ich": "ich schlafe",
+   "du": "du schläfst",
+   "er": "er/sie/es schläft",
+   "perfekt": "hat geschlafen",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'sleep': German f often matches English p."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A person sleeping on a pillow with their eyes shut",
+  "speak": "schlafen"
+ },
+ {
+  "id": "u05-kochen",
+  "unit": 5,
+  "type": "verb",
+  "de": "kochen",
+  "article": null,
+  "plural": null,
+  "en": "to cook",
+  "ipa": "ˈkɔxn̩",
+  "say": "KOKH-en",
+  "sentence": {
+   "de": "Er kocht eine Suppe.",
+   "en": "He is cooking a soup."
+  },
+  "forms": {
+   "ich": "ich koche",
+   "du": "du kochst",
+   "er": "er/sie/es kocht",
+   "perfekt": "hat gekocht",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'cook'."
+  },
+  "family": [
+   "die Küche (kitchen)",
+   "der Koch (cook)"
+  ],
+  "note": null,
+  "alt": "A person stirring a steaming pot",
+  "speak": "kochen"
+ },
+ {
+  "id": "u05-putzen",
+  "unit": 5,
+  "type": "verb",
+  "de": "putzen",
+  "article": null,
+  "plural": null,
+  "en": "to clean",
+  "ipa": "ˈpʊtsn̩",
+  "say": "POOTS-en",
+  "sentence": {
+   "de": "Heute putze ich die Wohnung.",
+   "en": "Today I'm cleaning the flat."
+  },
+  "forms": {
+   "ich": "ich putze",
+   "du": "du putzt",
+   "er": "er/sie/es putzt",
+   "perfekt": "hat geputzt",
+   "separable": false
+  },
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A person mopping the floor with a bucket beside them",
+  "speak": "putzen"
+ },
+ {
+  "id": "u05-oeffnen",
+  "unit": 5,
+  "type": "verb",
+  "de": "öffnen",
+  "article": null,
+  "plural": null,
+  "en": "to open",
+  "ipa": "ˈœfnən",
+  "say": "OEF-nen",
+  "sentence": {
+   "de": "Ich öffne die Tür.",
+   "en": "I open the door."
+  },
+  "forms": {
+   "ich": "ich öffne",
+   "du": "du öffnest",
+   "er": "er/sie/es öffnet",
+   "perfekt": "hat geöffnet",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'open'."
+  },
+  "family": [
+   "offen (open)",
+   "die Öffnung (opening)"
+  ],
+  "note": null,
+  "alt": "A hand pulling a door open, with an arrow outwards",
+  "speak": "öffnen"
+ },
+ {
+  "id": "u05-schliessen",
+  "unit": 5,
+  "type": "verb",
+  "de": "schließen",
+  "article": null,
+  "plural": null,
+  "en": "to close",
+  "ipa": "ˈʃliːsn̩",
+  "say": "SHLEE-sen",
+  "sentence": {
+   "de": "Bitte schließen Sie das Fenster.",
+   "en": "Please close the window."
+  },
+  "forms": {
+   "ich": "ich schließe",
+   "du": "du schließt",
+   "er": "er/sie/es schließt",
+   "perfekt": "hat geschlossen",
+   "separable": false
+  },
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A hand pushing a door shut, with an arrow inwards",
+  "speak": "schließen"
+ },
+ {
+  "id": "u05-gross",
+  "unit": 5,
+  "type": "adjective",
+  "de": "groß",
+  "article": null,
+  "plural": null,
+  "en": "big, tall",
+  "ipa": "ɡʁoːs",
+  "say": "GROHS",
+  "sentence": {
+   "de": "Das Haus ist sehr groß.",
+   "en": "The house is very big."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'great'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A highlighted large box next to a small one",
+  "speak": "groß"
+ },
+ {
+  "id": "u05-klein",
+  "unit": 5,
+  "type": "adjective",
+  "de": "klein",
+  "article": null,
+  "plural": null,
+  "en": "small",
+  "ipa": "klaɪ̯n",
+  "say": "KLAIN",
+  "sentence": {
+   "de": "Die Küche ist klein.",
+   "en": "The kitchen is small."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Looks like 'clean', but means 'small'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A highlighted small box next to a large one",
+  "speak": "klein"
+ },
+ {
+  "id": "u05-wo",
+  "unit": 5,
+  "type": "adverb",
+  "de": "wo",
+  "article": null,
+  "plural": null,
+  "en": "where",
+  "ipa": "voː",
+  "say": "VOH",
+  "sentence": {
+   "de": "Wo ist das Bad?",
+   "en": "Where is the bathroom?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Looks like 'who', but means 'where'. 'Who' is 'wer'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A map pin with a question mark over a house plan",
+  "speak": "wo"
+ }
+]

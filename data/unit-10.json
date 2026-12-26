@@ -1,0 +1,757 @@
+[
+ {
+  "id": "u10-machen",
+  "unit": 10,
+  "type": "verb",
+  "de": "machen",
+  "article": null,
+  "plural": null,
+  "en": "to do, make",
+  "ipa": "ˈmaxn̩",
+  "say": "MAHKH-en",
+  "sentence": {
+   "de": "Was machst du?",
+   "en": "What are you doing?"
+  },
+  "forms": {
+   "ich": "ich mache",
+   "du": "du machst",
+   "er": "er/sie/es macht",
+   "perfekt": "hat gemacht",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'make'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "Two hands building something with blocks",
+  "speak": "machen"
+ },
+ {
+  "id": "u10-sehen",
+  "unit": 10,
+  "type": "verb",
+  "de": "sehen",
+  "article": null,
+  "plural": null,
+  "en": "to see",
+  "ipa": "ˈzeːən",
+  "say": "ZAY-en",
+  "sentence": {
+   "de": "Siehst du den Baum?",
+   "en": "Do you see the tree?"
+  },
+  "forms": {
+   "ich": "ich sehe",
+   "du": "du siehst",
+   "er": "er/sie/es sieht",
+   "perfekt": "hat gesehen",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'see'."
+  },
+  "family": [
+   "aussehen (to look like)",
+   "fernsehen (to watch TV)"
+  ],
+  "note": null,
+  "alt": "An eye looking at a tree",
+  "speak": "sehen"
+ },
+ {
+  "id": "u10-hoeren",
+  "unit": 10,
+  "type": "verb",
+  "de": "hören",
+  "article": null,
+  "plural": null,
+  "en": "to hear, listen",
+  "ipa": "ˈhøːʁən",
+  "say": "HOE-ren",
+  "sentence": {
+   "de": "Ich höre die Vögel.",
+   "en": "I can hear the birds."
+  },
+  "forms": {
+   "ich": "ich höre",
+   "du": "du hörst",
+   "er": "er/sie/es hört",
+   "perfekt": "hat gehört",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'hear'."
+  },
+  "family": [
+   "zuhören (to listen to)",
+   "gehören (to belong to)"
+  ],
+  "note": null,
+  "alt": "A person listening to music with headphones",
+  "speak": "hören"
+ },
+ {
+  "id": "u10-sagen",
+  "unit": 10,
+  "type": "verb",
+  "de": "sagen",
+  "article": null,
+  "plural": null,
+  "en": "to say",
+  "ipa": "ˈzaːɡn̩",
+  "say": "ZAH-gen",
+  "sentence": {
+   "de": "Was sagst du?",
+   "en": "What are you saying?"
+  },
+  "forms": {
+   "ich": "ich sage",
+   "du": "du sagst",
+   "er": "er/sie/es sagt",
+   "perfekt": "hat gesagt",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'say': German g often matches English y."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A person with one speech bubble",
+  "speak": "sagen"
+ },
+ {
+  "id": "u10-fragen",
+  "unit": 10,
+  "type": "verb",
+  "de": "fragen",
+  "article": null,
+  "plural": null,
+  "en": "to ask",
+  "ipa": "ˈfʁaːɡn̩",
+  "say": "FRAH-gen",
+  "sentence": {
+   "de": "Ich frage den Mann.",
+   "en": "I ask the man."
+  },
+  "forms": {
+   "ich": "ich frage",
+   "du": "du fragst",
+   "er": "er/sie/es fragt",
+   "perfekt": "hat gefragt",
+   "separable": false
+  },
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A person with a raised hand asking a question",
+  "speak": "fragen"
+ },
+ {
+  "id": "u10-antworten",
+  "unit": 10,
+  "type": "verb",
+  "de": "antworten",
+  "article": null,
+  "plural": null,
+  "en": "to answer",
+  "ipa": "ˈantˌvɔʁtn̩",
+  "say": "AHNT-vor-ten",
+  "sentence": {
+   "de": "Er antwortet nicht.",
+   "en": "He does not answer."
+  },
+  "forms": {
+   "ich": "ich antworte",
+   "du": "du antwortest",
+   "er": "er/sie/es antwortet",
+   "perfekt": "hat geantwortet",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "Ant-wort: an answering 'word'."
+  },
+  "family": [
+   "die Antwort (answer)",
+   "das Wort (word)"
+  ],
+  "note": null,
+  "alt": "Two people, one question and a reply with a tick",
+  "speak": "antworten"
+ },
+ {
+  "id": "u10-geben",
+  "unit": 10,
+  "type": "verb",
+  "de": "geben",
+  "article": null,
+  "plural": null,
+  "en": "to give",
+  "ipa": "ˈɡeːbn̩",
+  "say": "GAY-ben",
+  "sentence": {
+   "de": "Gib mir bitte das Brot.",
+   "en": "Please give me the bread."
+  },
+  "forms": {
+   "ich": "ich gebe",
+   "du": "du gibst",
+   "er": "er/sie/es gibt",
+   "perfekt": "hat gegeben",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'give'."
+  },
+  "family": null,
+  "note": "'es gibt' means 'there is / there are'.",
+  "alt": "A person handing a box to another",
+  "speak": "geben"
+ },
+ {
+  "id": "u10-nehmen",
+  "unit": 10,
+  "type": "verb",
+  "de": "nehmen",
+  "article": null,
+  "plural": null,
+  "en": "to take",
+  "ipa": "ˈneːmən",
+  "say": "NAY-men",
+  "sentence": {
+   "de": "Ich nehme den Bus.",
+   "en": "I'll take the bus."
+  },
+  "forms": {
+   "ich": "ich nehme",
+   "du": "du nimmst",
+   "er": "er/sie/es nimmt",
+   "perfekt": "hat genommen",
+   "separable": false
+  },
+  "bridge": null,
+  "family": [
+   "mitnehmen (to take along)",
+   "teilnehmen (to take part)"
+  ],
+  "note": null,
+  "alt": "A hand picking an apple from a bowl",
+  "speak": "nehmen"
+ },
+ {
+  "id": "u10-finden",
+  "unit": 10,
+  "type": "verb",
+  "de": "finden",
+  "article": null,
+  "plural": null,
+  "en": "to find",
+  "ipa": "ˈfɪndn̩",
+  "say": "FIN-den",
+  "sentence": {
+   "de": "Ich finde meinen Schlüssel nicht.",
+   "en": "I can't find my key."
+  },
+  "forms": {
+   "ich": "ich finde",
+   "du": "du findest",
+   "er": "er/sie/es findet",
+   "perfekt": "hat gefunden",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'find'."
+  },
+  "family": null,
+  "note": "Also 'to think': Ich finde das gut.",
+  "alt": "A happy person holding up a found key",
+  "speak": "finden"
+ },
+ {
+  "id": "u10-bringen",
+  "unit": 10,
+  "type": "verb",
+  "de": "bringen",
+  "article": null,
+  "plural": null,
+  "en": "to bring",
+  "ipa": "ˈbʁɪŋən",
+  "say": "BRING-en",
+  "sentence": {
+   "de": "Ich bringe dir einen Tee.",
+   "en": "I'll bring you a tea."
+  },
+  "forms": {
+   "ich": "ich bringe",
+   "du": "du bringst",
+   "er": "er/sie/es bringt",
+   "perfekt": "hat gebracht",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'bring'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A waiter carrying a tray to a table",
+  "speak": "bringen"
+ },
+ {
+  "id": "u10-bekommen",
+  "unit": 10,
+  "type": "verb",
+  "de": "bekommen",
+  "article": null,
+  "plural": null,
+  "en": "to get, receive",
+  "ipa": "bəˈkɔmən",
+  "say": "buh-KOM-en",
+  "sentence": {
+   "de": "Ich bekomme ein Paket.",
+   "en": "I am getting a parcel."
+  },
+  "forms": {
+   "ich": "ich bekomme",
+   "du": "du bekommst",
+   "er": "er/sie/es bekommt",
+   "perfekt": "hat bekommen",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Looks like 'become', but means 'to get'. 'Become' is 'werden'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A parcel arriving in a person's hands",
+  "speak": "bekommen"
+ },
+ {
+  "id": "u10-warten",
+  "unit": 10,
+  "type": "verb",
+  "de": "warten",
+  "article": null,
+  "plural": null,
+  "en": "to wait",
+  "ipa": "ˈvaʁtn̩",
+  "say": "VAHR-ten",
+  "sentence": {
+   "de": "Ich warte hier.",
+   "en": "I'll wait here."
+  },
+  "forms": {
+   "ich": "ich warte",
+   "du": "du wartest",
+   "er": "er/sie/es wartet",
+   "perfekt": "hat gewartet",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'wait'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A person sitting and waiting beside a clock",
+  "speak": "warten"
+ },
+ {
+  "id": "u10-beginnen",
+  "unit": 10,
+  "type": "verb",
+  "de": "beginnen",
+  "article": null,
+  "plural": null,
+  "en": "to begin",
+  "ipa": "bəˈɡɪnən",
+  "say": "buh-GIN-en",
+  "sentence": {
+   "de": "Der Kurs beginnt heute.",
+   "en": "The course begins today."
+  },
+  "forms": {
+   "ich": "ich beginne",
+   "du": "du beginnst",
+   "er": "er/sie/es beginnt",
+   "perfekt": "hat begonnen",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'begin'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A runner leaving a start line as a flag drops",
+  "speak": "beginnen"
+ },
+ {
+  "id": "u10-aufstehen",
+  "unit": 10,
+  "type": "verb",
+  "de": "aufstehen",
+  "article": null,
+  "plural": null,
+  "en": "to get up",
+  "ipa": "ˈaʊ̯fˌʃteːən",
+  "say": "OWF-shtay-en",
+  "sentence": {
+   "de": "Ich stehe um sieben auf.",
+   "en": "I get up at seven."
+  },
+  "forms": {
+   "ich": "ich stehe auf",
+   "du": "du stehst auf",
+   "er": "er/sie/es steht auf",
+   "perfekt": "ist aufgestanden",
+   "separable": true
+  },
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "auf = up, stehen = stand."
+  },
+  "family": null,
+  "note": "Separable: auf goes to the end of the sentence.",
+  "alt": "A person getting out of bed with an alarm clock",
+  "speak": "aufstehen"
+ },
+ {
+  "id": "u10-arbeiten",
+  "unit": 10,
+  "type": "verb",
+  "de": "arbeiten",
+  "article": null,
+  "plural": null,
+  "en": "to work",
+  "ipa": "ˈaʁbaɪ̯tn̩",
+  "say": "AHR-bai-ten",
+  "sentence": {
+   "de": "Ich arbeite in Berlin.",
+   "en": "I work in Berlin."
+  },
+  "forms": {
+   "ich": "ich arbeite",
+   "du": "du arbeitest",
+   "er": "er/sie/es arbeitet",
+   "perfekt": "hat gearbeitet",
+   "separable": false
+  },
+  "bridge": null,
+  "family": [
+   "die Arbeit (work)",
+   "der Arbeiter (worker)"
+  ],
+  "note": null,
+  "alt": "A person working at a desk with a computer",
+  "speak": "arbeiten"
+ },
+ {
+  "id": "u10-spielen",
+  "unit": 10,
+  "type": "verb",
+  "de": "spielen",
+  "article": null,
+  "plural": null,
+  "en": "to play",
+  "ipa": "ˈʃpiːlən",
+  "say": "SHPEE-len",
+  "sentence": {
+   "de": "Die Kinder spielen im Park.",
+   "en": "The children play in the park."
+  },
+  "forms": {
+   "ich": "ich spiele",
+   "du": "du spielst",
+   "er": "er/sie/es spielt",
+   "perfekt": "hat gespielt",
+   "separable": false
+  },
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "Two children playing with a ball",
+  "speak": "spielen"
+ },
+ {
+  "id": "u10-lesen",
+  "unit": 10,
+  "type": "verb",
+  "de": "lesen",
+  "article": null,
+  "plural": null,
+  "en": "to read",
+  "ipa": "ˈleːzn̩",
+  "say": "LAY-zen",
+  "sentence": {
+   "de": "Sie liest ein Buch.",
+   "en": "She is reading a book."
+  },
+  "forms": {
+   "ich": "ich lese",
+   "du": "du liest",
+   "er": "er/sie/es liest",
+   "perfekt": "hat gelesen",
+   "separable": false
+  },
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A person reading an open book",
+  "speak": "lesen"
+ },
+ {
+  "id": "u10-schreiben",
+  "unit": 10,
+  "type": "verb",
+  "de": "schreiben",
+  "article": null,
+  "plural": null,
+  "en": "to write",
+  "ipa": "ˈʃʁaɪ̯bn̩",
+  "say": "SHRAI-ben",
+  "sentence": {
+   "de": "Ich schreibe eine E-Mail.",
+   "en": "I am writing an email."
+  },
+  "forms": {
+   "ich": "ich schreibe",
+   "du": "du schreibst",
+   "er": "er/sie/es schreibt",
+   "perfekt": "hat geschrieben",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to 'scribe'."
+  },
+  "family": [
+   "die Schrift (writing, script)",
+   "beschreiben (to describe)"
+  ],
+  "note": null,
+  "alt": "A hand writing with a pencil on paper",
+  "speak": "schreiben"
+ },
+ {
+  "id": "u10-denken",
+  "unit": 10,
+  "type": "verb",
+  "de": "denken",
+  "article": null,
+  "plural": null,
+  "en": "to think",
+  "ipa": "ˈdɛŋkn̩",
+  "say": "DENG-ken",
+  "sentence": {
+   "de": "Ich denke an dich.",
+   "en": "I am thinking of you."
+  },
+  "forms": {
+   "ich": "ich denke",
+   "du": "du denkst",
+   "er": "er/sie/es denkt",
+   "perfekt": "hat gedacht",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'think': German d often matches English th."
+  },
+  "family": [
+   "der Gedanke (thought)"
+  ],
+  "note": null,
+  "alt": "A person with a thought bubble",
+  "speak": "denken"
+ },
+ {
+  "id": "u10-wissen",
+  "unit": 10,
+  "type": "verb",
+  "de": "wissen",
+  "article": null,
+  "plural": null,
+  "en": "to know (a fact)",
+  "ipa": "ˈvɪsn̩",
+  "say": "VISS-en",
+  "sentence": {
+   "de": "Ich weiß es nicht.",
+   "en": "I don't know."
+  },
+  "forms": {
+   "ich": "ich weiß",
+   "du": "du weißt",
+   "er": "er/sie/es weiß",
+   "perfekt": "hat gewusst",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to 'wise' and 'wit'."
+  },
+  "family": [
+   "das Wissen (knowledge)",
+   "die Wissenschaft (science)"
+  ],
+  "note": "For knowing people or places, German uses 'kennen'.",
+  "alt": "A person pointing to a head full of facts",
+  "speak": "wissen"
+ },
+ {
+  "id": "u10-koennen",
+  "unit": 10,
+  "type": "verb",
+  "de": "können",
+  "article": null,
+  "plural": null,
+  "en": "can, to be able to",
+  "ipa": "ˈkœnən",
+  "say": "KOEN-en",
+  "sentence": {
+   "de": "Ich kann gut kochen.",
+   "en": "I can cook well."
+  },
+  "forms": {
+   "ich": "ich kann",
+   "du": "du kannst",
+   "er": "er/sie/es kann",
+   "perfekt": "hat gekonnt",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'can'."
+  },
+  "family": null,
+  "note": "Modal verb: the second verb goes to the end.",
+  "alt": "A strong person easily lifting a weight",
+  "speak": "können"
+ },
+ {
+  "id": "u10-muessen",
+  "unit": 10,
+  "type": "verb",
+  "de": "müssen",
+  "article": null,
+  "plural": null,
+  "en": "must, to have to",
+  "ipa": "ˈmʏsn̩",
+  "say": "MUESS-en",
+  "sentence": {
+   "de": "Ich muss jetzt arbeiten.",
+   "en": "I have to work now."
+  },
+  "forms": {
+   "ich": "ich muss",
+   "du": "du musst",
+   "er": "er/sie/es muss",
+   "perfekt": "hat gemusst",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'must'."
+  },
+  "family": null,
+  "note": "'ich muss nicht' means 'I don't have to'.",
+  "alt": "A person facing a stack of tasks and a warning clock",
+  "speak": "müssen"
+ },
+ {
+  "id": "u10-wollen",
+  "unit": 10,
+  "type": "verb",
+  "de": "wollen",
+  "article": null,
+  "plural": null,
+  "en": "to want",
+  "ipa": "ˈvɔlən",
+  "say": "VOL-en",
+  "sentence": {
+   "de": "Ich will nach Hause.",
+   "en": "I want to go home."
+  },
+  "forms": {
+   "ich": "ich will",
+   "du": "du willst",
+   "er": "er/sie/es will",
+   "perfekt": "hat gewollt",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "false-friend",
+   "text": "'ich will' means 'I want', not 'I will'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A person reaching eagerly for a cake",
+  "speak": "wollen"
+ },
+ {
+  "id": "u10-moechten",
+  "unit": 10,
+  "type": "verb",
+  "de": "möchten",
+  "article": null,
+  "plural": null,
+  "en": "would like",
+  "ipa": "ˈmœçtn̩",
+  "say": "MOEHY-ten",
+  "sentence": {
+   "de": "Ich möchte einen Kaffee.",
+   "en": "I would like a coffee."
+  },
+  "forms": {
+   "ich": "ich möchte",
+   "du": "du möchtest",
+   "er": "er/sie/es möchte",
+   "perfekt": "hat gemocht",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'might'."
+  },
+  "family": null,
+  "note": "A polite form of 'mögen' (to like); 'gemocht' is the Perfekt of mögen.",
+  "alt": "A polite person dreaming of a cup of coffee",
+  "speak": "möchten"
+ },
+ {
+  "id": "u10-duerfen",
+  "unit": 10,
+  "type": "verb",
+  "de": "dürfen",
+  "article": null,
+  "plural": null,
+  "en": "may, to be allowed to",
+  "ipa": "ˈdʏʁfn̩",
+  "say": "DUER-fen",
+  "sentence": {
+   "de": "Darf ich hier parken?",
+   "en": "May I park here?"
+  },
+  "forms": {
+   "ich": "ich darf",
+   "du": "du darfst",
+   "er": "er/sie/es darf",
+   "perfekt": "hat gedurft",
+   "separable": false
+  },
+  "bridge": null,
+  "family": null,
+  "note": "'du darfst nicht' means 'you must not'.",
+  "alt": "A guard opening a barrier to let a person through",
+  "speak": "dürfen"
+ }
+]

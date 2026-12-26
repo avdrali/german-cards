@@ -1,0 +1,626 @@
+[
+ {
+  "id": "u04-brot",
+  "unit": 4,
+  "type": "noun",
+  "de": "Brot",
+  "article": "das",
+  "plural": "die Brote",
+  "en": "bread",
+  "ipa": "bʁoːt",
+  "say": "BROHT",
+  "sentence": {
+   "de": "Ich esse Brot zum Frühstück.",
+   "en": "I eat bread for breakfast."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'bread'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A loaf of bread with a cut slice",
+  "speak": "das Brot"
+ },
+ {
+  "id": "u04-wasser",
+  "unit": 4,
+  "type": "noun",
+  "de": "Wasser",
+  "article": "das",
+  "plural": null,
+  "en": "water",
+  "ipa": "ˈvasɐ",
+  "say": "VAHS-er",
+  "sentence": {
+   "de": "Ein Glas Wasser, bitte.",
+   "en": "A glass of water, please."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'water': German ss often matches English t."
+  },
+  "family": null,
+  "note": "Usually no plural in everyday use.",
+  "alt": "A glass of water under a running tap",
+  "speak": "das Wasser"
+ },
+ {
+  "id": "u04-kaffee",
+  "unit": 4,
+  "type": "noun",
+  "de": "Kaffee",
+  "article": "der",
+  "plural": null,
+  "en": "coffee",
+  "ipa": "ˈkafe",
+  "say": "KAH-fay",
+  "sentence": {
+   "de": "Möchtest du einen Kaffee?",
+   "en": "Would you like a coffee?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'coffee'."
+  },
+  "family": null,
+  "note": "Usually no plural; in a café you can order 'zwei Kaffee'.",
+  "alt": "A cup of dark coffee with coffee beans",
+  "speak": "der Kaffee"
+ },
+ {
+  "id": "u04-tee",
+  "unit": 4,
+  "type": "noun",
+  "de": "Tee",
+  "article": "der",
+  "plural": "die Tees",
+  "en": "tea",
+  "ipa": "teː",
+  "say": "TAY",
+  "sentence": {
+   "de": "Der Tee ist heiß.",
+   "en": "The tea is hot."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'tea'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A cup of tea with a tea bag",
+  "speak": "der Tee"
+ },
+ {
+  "id": "u04-milch",
+  "unit": 4,
+  "type": "noun",
+  "de": "Milch",
+  "article": "die",
+  "plural": null,
+  "en": "milk",
+  "ipa": "mɪlç",
+  "say": "MILHY",
+  "sentence": {
+   "de": "Ich trinke Kaffee mit Milch.",
+   "en": "I drink coffee with milk."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'milk'."
+  },
+  "family": null,
+  "note": "No plural in everyday use.",
+  "alt": "A milk carton beside a cow spot pattern",
+  "speak": "die Milch"
+ },
+ {
+  "id": "u04-kaese",
+  "unit": 4,
+  "type": "noun",
+  "de": "Käse",
+  "article": "der",
+  "plural": "die Käse",
+  "en": "cheese",
+  "ipa": "ˈkɛːzə",
+  "say": "KAY-zuh",
+  "sentence": {
+   "de": "Der Käse ist sehr gut.",
+   "en": "The cheese is very good."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "'Käse' and 'cheese' both come from Latin 'caseus'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A wedge of cheese with holes",
+  "speak": "der Käse"
+ },
+ {
+  "id": "u04-ei",
+  "unit": 4,
+  "type": "noun",
+  "de": "Ei",
+  "article": "das",
+  "plural": "die Eier",
+  "en": "egg",
+  "ipa": "aɪ̯",
+  "say": "AI",
+  "sentence": {
+   "de": "Ich möchte ein Ei.",
+   "en": "I would like an egg."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "Sounds like English 'eye'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A boiled egg in an egg cup",
+  "speak": "das Ei"
+ },
+ {
+  "id": "u04-apfel",
+  "unit": 4,
+  "type": "noun",
+  "de": "Apfel",
+  "article": "der",
+  "plural": "die Äpfel",
+  "en": "apple",
+  "ipa": "ˈapfl̩",
+  "say": "AHP-fel",
+  "sentence": {
+   "de": "Ich esse einen Apfel.",
+   "en": "I am eating an apple."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'apple': German pf often matches English p."
+  },
+  "family": [
+   "der Apfelsaft (apple juice)",
+   "der Apfelbaum (apple tree)"
+  ],
+  "note": null,
+  "alt": "A red apple with one leaf",
+  "speak": "der Apfel"
+ },
+ {
+  "id": "u04-obst",
+  "unit": 4,
+  "type": "noun",
+  "de": "Obst",
+  "article": "das",
+  "plural": null,
+  "en": "fruit",
+  "ipa": "oːpst",
+  "say": "OHPST",
+  "sentence": {
+   "de": "Obst ist gesund.",
+   "en": "Fruit is healthy."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": "A group word without a plural.",
+  "alt": "A bowl with a banana, grapes and an apple",
+  "speak": "das Obst"
+ },
+ {
+  "id": "u04-gemuese",
+  "unit": 4,
+  "type": "noun",
+  "de": "Gemüse",
+  "article": "das",
+  "plural": null,
+  "en": "vegetables",
+  "ipa": "ɡəˈmyːzə",
+  "say": "guh-MUE-zuh",
+  "sentence": {
+   "de": "Ich kaufe Gemüse.",
+   "en": "I am buying vegetables."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": "A group word; singular in German even for many vegetables.",
+  "alt": "A carrot, broccoli and tomato together",
+  "speak": "das Gemüse"
+ },
+ {
+  "id": "u04-kartoffel",
+  "unit": 4,
+  "type": "noun",
+  "de": "Kartoffel",
+  "article": "die",
+  "plural": "die Kartoffeln",
+  "en": "potato",
+  "ipa": "kaʁˈtɔfl̩",
+  "say": "kar-TOF-el",
+  "sentence": {
+   "de": "Die Suppe hat Kartoffeln.",
+   "en": "The soup has potatoes in it."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": [
+   "der Kartoffelsalat (potato salad)"
+  ],
+  "note": null,
+  "alt": "Three brown potatoes",
+  "speak": "die Kartoffel"
+ },
+ {
+  "id": "u04-fleisch",
+  "unit": 4,
+  "type": "noun",
+  "de": "Fleisch",
+  "article": "das",
+  "plural": null,
+  "en": "meat",
+  "ipa": "flaɪ̯ʃ",
+  "say": "FLAISH",
+  "sentence": {
+   "de": "Ich esse kein Fleisch.",
+   "en": "I don't eat meat."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'flesh'."
+  },
+  "family": null,
+  "note": "No plural in everyday use.",
+  "alt": "A steak with a bone",
+  "speak": "das Fleisch"
+ },
+ {
+  "id": "u04-fisch",
+  "unit": 4,
+  "type": "noun",
+  "de": "Fisch",
+  "article": "der",
+  "plural": "die Fische",
+  "en": "fish",
+  "ipa": "fɪʃ",
+  "say": "FISH",
+  "sentence": {
+   "de": "Freitags essen wir Fisch.",
+   "en": "On Fridays we eat fish."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'fish'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A whole fish on a plate",
+  "speak": "der Fisch"
+ },
+ {
+  "id": "u04-suppe",
+  "unit": 4,
+  "type": "noun",
+  "de": "Suppe",
+  "article": "die",
+  "plural": "die Suppen",
+  "en": "soup",
+  "ipa": "ˈzʊpə",
+  "say": "ZOOP-uh",
+  "sentence": {
+   "de": "Die Suppe ist heiß.",
+   "en": "The soup is hot."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'soup'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A steaming bowl of soup with a spoon",
+  "speak": "die Suppe"
+ },
+ {
+  "id": "u04-kuchen",
+  "unit": 4,
+  "type": "noun",
+  "de": "Kuchen",
+  "article": "der",
+  "plural": "die Kuchen",
+  "en": "cake",
+  "ipa": "ˈkuːxn̩",
+  "say": "KOO-khen",
+  "sentence": {
+   "de": "Der Kuchen ist lecker.",
+   "en": "The cake is delicious."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'cake'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A slice of layered cake with a cherry",
+  "speak": "der Kuchen"
+ },
+ {
+  "id": "u04-salz",
+  "unit": 4,
+  "type": "noun",
+  "de": "Salz",
+  "article": "das",
+  "plural": null,
+  "en": "salt",
+  "ipa": "zalts",
+  "say": "ZAHLTS",
+  "sentence": {
+   "de": "Die Suppe braucht Salz.",
+   "en": "The soup needs salt."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'salt'."
+  },
+  "family": null,
+  "note": "No plural in everyday use.",
+  "alt": "A salt shaker with grains falling out",
+  "speak": "das Salz"
+ },
+ {
+  "id": "u04-zucker",
+  "unit": 4,
+  "type": "noun",
+  "de": "Zucker",
+  "article": "der",
+  "plural": null,
+  "en": "sugar",
+  "ipa": "ˈtsʊkɐ",
+  "say": "TSOOK-er",
+  "sentence": {
+   "de": "Ich trinke Tee ohne Zucker.",
+   "en": "I drink tea without sugar."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "'Zucker' and 'sugar' come from the same word."
+  },
+  "family": null,
+  "note": "No plural in everyday use.",
+  "alt": "A bowl of sugar cubes",
+  "speak": "der Zucker"
+ },
+ {
+  "id": "u04-fruehstueck",
+  "unit": 4,
+  "type": "noun",
+  "de": "Frühstück",
+  "article": "das",
+  "plural": "die Frühstücke",
+  "en": "breakfast",
+  "ipa": "ˈfʁyːʃtʏk",
+  "say": "FRUE-shtuek",
+  "sentence": {
+   "de": "Das Frühstück ist um acht.",
+   "en": "Breakfast is at eight."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "früh = early, Stück = piece: the early bite."
+  },
+  "family": [
+   "früh (early)",
+   "frühstücken (to have breakfast)"
+  ],
+  "note": null,
+  "alt": "A breakfast tray with egg, bread and coffee under a rising sun",
+  "speak": "das Frühstück"
+ },
+ {
+  "id": "u04-restaurant",
+  "unit": 4,
+  "type": "noun",
+  "de": "Restaurant",
+  "article": "das",
+  "plural": "die Restaurants",
+  "en": "restaurant",
+  "ipa": "ʁɛstoˈʁãː",
+  "say": "res-toh-RAHNG",
+  "sentence": {
+   "de": "Das Restaurant ist sehr gut.",
+   "en": "The restaurant is very good."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "The same word as in English, said the French way."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A laid table for two with a waiter's cloche",
+  "speak": "das Restaurant"
+ },
+ {
+  "id": "u04-rechnung",
+  "unit": 4,
+  "type": "noun",
+  "de": "Rechnung",
+  "article": "die",
+  "plural": "die Rechnungen",
+  "en": "bill",
+  "ipa": "ˈʁɛçnʊŋ",
+  "say": "REHY-noong",
+  "sentence": {
+   "de": "Die Rechnung, bitte!",
+   "en": "The bill, please!"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'reckoning'."
+  },
+  "family": [
+   "rechnen (to calculate)",
+   "der Rechner (calculator)"
+  ],
+  "note": null,
+  "alt": "A long paper receipt with coins",
+  "speak": "die Rechnung"
+ },
+ {
+  "id": "u04-essen",
+  "unit": 4,
+  "type": "verb",
+  "de": "essen",
+  "article": null,
+  "plural": null,
+  "en": "to eat",
+  "ipa": "ˈɛsn̩",
+  "say": "ESS-en",
+  "sentence": {
+   "de": "Wir essen um sieben.",
+   "en": "We eat at seven."
+  },
+  "forms": {
+   "ich": "ich esse",
+   "du": "du isst",
+   "er": "er/sie/es isst",
+   "perfekt": "hat gegessen",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'eat': German ss often matches English t."
+  },
+  "family": [
+   "das Essen (food, meal)",
+   "das Mittagessen (lunch)"
+  ],
+  "note": null,
+  "alt": "A person putting a forkful of food in their mouth",
+  "speak": "essen"
+ },
+ {
+  "id": "u04-trinken",
+  "unit": 4,
+  "type": "verb",
+  "de": "trinken",
+  "article": null,
+  "plural": null,
+  "en": "to drink",
+  "ipa": "ˈtʁɪŋkn̩",
+  "say": "TRING-ken",
+  "sentence": {
+   "de": "Was möchtest du trinken?",
+   "en": "What would you like to drink?"
+  },
+  "forms": {
+   "ich": "ich trinke",
+   "du": "du trinkst",
+   "er": "er/sie/es trinkt",
+   "perfekt": "hat getrunken",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'drink': German t often matches English d."
+  },
+  "family": [
+   "das Getränk (drink)"
+  ],
+  "note": null,
+  "alt": "A person drinking from a glass",
+  "speak": "trinken"
+ },
+ {
+  "id": "u04-bestellen",
+  "unit": 4,
+  "type": "verb",
+  "de": "bestellen",
+  "article": null,
+  "plural": null,
+  "en": "to order",
+  "ipa": "bəˈʃtɛlən",
+  "say": "buh-SHTEL-en",
+  "sentence": {
+   "de": "Ich möchte eine Suppe bestellen.",
+   "en": "I would like to order a soup."
+  },
+  "forms": {
+   "ich": "ich bestelle",
+   "du": "du bestellst",
+   "er": "er/sie/es bestellt",
+   "perfekt": "hat bestellt",
+   "separable": false
+  },
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A guest telling a waiter with a notepad what they want",
+  "speak": "bestellen"
+ },
+ {
+  "id": "u04-hunger",
+  "unit": 4,
+  "type": "noun",
+  "de": "Hunger",
+  "article": "der",
+  "plural": null,
+  "en": "hunger",
+  "ipa": "ˈhʊŋɐ",
+  "say": "HOONG-er",
+  "sentence": {
+   "de": "Ich habe Hunger.",
+   "en": "I am hungry."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'hunger'."
+  },
+  "family": [
+   "hungrig (hungry)"
+  ],
+  "note": "No plural. German says 'I have hunger'.",
+  "alt": "A hungry person holding their stomach, thinking of food",
+  "speak": "der Hunger"
+ },
+ {
+  "id": "u04-lecker",
+  "unit": 4,
+  "type": "adjective",
+  "de": "lecker",
+  "article": null,
+  "plural": null,
+  "en": "delicious, tasty",
+  "ipa": "ˈlɛkɐ",
+  "say": "LEK-er",
+  "sentence": {
+   "de": "Das Brot ist lecker.",
+   "en": "The bread is tasty."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "Think of 'lick': so good you lick your lips."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A happy face licking its lips beside a cake",
+  "speak": "lecker"
+ }
+]

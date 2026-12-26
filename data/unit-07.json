@@ -1,0 +1,613 @@
+[
+ {
+  "id": "u07-supermarkt",
+  "unit": 7,
+  "type": "noun",
+  "de": "Supermarkt",
+  "article": "der",
+  "plural": "die Supermärkte",
+  "en": "supermarket",
+  "ipa": "ˈzuːpɐˌmaʁkt",
+  "say": "ZOO-per-markt",
+  "sentence": {
+   "de": "Der Supermarkt ist groß.",
+   "en": "The supermarket is big."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'supermarket'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A full shopping trolley in front of shelves",
+  "speak": "der Supermarkt"
+ },
+ {
+  "id": "u07-geschaeft",
+  "unit": 7,
+  "type": "noun",
+  "de": "Geschäft",
+  "article": "das",
+  "plural": "die Geschäfte",
+  "en": "shop; business",
+  "ipa": "ɡəˈʃɛft",
+  "say": "guh-SHEFT",
+  "sentence": {
+   "de": "Das Geschäft ist neu.",
+   "en": "The shop is new."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": [
+   "geschäftlich (business-related)"
+  ],
+  "note": null,
+  "alt": "A small shop with a striped awning",
+  "speak": "das Geschäft"
+ },
+ {
+  "id": "u07-geld",
+  "unit": 7,
+  "type": "noun",
+  "de": "Geld",
+  "article": "das",
+  "plural": null,
+  "en": "money",
+  "ipa": "ɡɛlt",
+  "say": "GELT",
+  "sentence": {
+   "de": "Ich habe kein Geld.",
+   "en": "I have no money."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "Think of gold: Geld is money."
+  },
+  "family": [
+   "der Geldautomat (cash machine)"
+  ],
+  "note": "Usually no plural.",
+  "alt": "Banknotes and a stack of coins",
+  "speak": "das Geld"
+ },
+ {
+  "id": "u07-preis",
+  "unit": 7,
+  "type": "noun",
+  "de": "Preis",
+  "article": "der",
+  "plural": "die Preise",
+  "en": "price",
+  "ipa": "pʁaɪ̯s",
+  "say": "PRAIS",
+  "sentence": {
+   "de": "Der Preis ist gut.",
+   "en": "The price is good."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'price'."
+  },
+  "family": null,
+  "note": "'der Preis' can also mean a prize.",
+  "alt": "A price tag on a string",
+  "speak": "der Preis"
+ },
+ {
+  "id": "u07-tasche",
+  "unit": 7,
+  "type": "noun",
+  "de": "Tasche",
+  "article": "die",
+  "plural": "die Taschen",
+  "en": "bag; pocket",
+  "ipa": "ˈtaʃə",
+  "say": "TAHSH-uh",
+  "sentence": {
+   "de": "Die Tasche ist schwer.",
+   "en": "The bag is heavy."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A handbag with two handles",
+  "speak": "die Tasche"
+ },
+ {
+  "id": "u07-kleidung",
+  "unit": 7,
+  "type": "noun",
+  "de": "Kleidung",
+  "article": "die",
+  "plural": null,
+  "en": "clothing",
+  "ipa": "ˈklaɪ̯dʊŋ",
+  "say": "KLAI-doong",
+  "sentence": {
+   "de": "Die Kleidung ist hier billig.",
+   "en": "Clothes are cheap here."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'clothing'."
+  },
+  "family": null,
+  "note": "A group word, usually without a plural.",
+  "alt": "A rail of different clothes on hangers",
+  "speak": "die Kleidung"
+ },
+ {
+  "id": "u07-hose",
+  "unit": 7,
+  "type": "noun",
+  "de": "Hose",
+  "article": "die",
+  "plural": "die Hosen",
+  "en": "trousers",
+  "ipa": "ˈhoːzə",
+  "say": "HOH-zuh",
+  "sentence": {
+   "de": "Die Hose ist zu lang.",
+   "en": "The trousers are too long."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Not a water 'hose': die Hose means trousers, and it is singular."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A pair of trousers",
+  "speak": "die Hose"
+ },
+ {
+  "id": "u07-hemd",
+  "unit": 7,
+  "type": "noun",
+  "de": "Hemd",
+  "article": "das",
+  "plural": "die Hemden",
+  "en": "shirt",
+  "ipa": "hɛmt",
+  "say": "HEMT",
+  "sentence": {
+   "de": "Mein Hemd ist weiß.",
+   "en": "My shirt is white."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A buttoned shirt with a collar",
+  "speak": "das Hemd"
+ },
+ {
+  "id": "u07-schuh",
+  "unit": 7,
+  "type": "noun",
+  "de": "Schuh",
+  "article": "der",
+  "plural": "die Schuhe",
+  "en": "shoe",
+  "ipa": "ʃuː",
+  "say": "SHOO",
+  "sentence": {
+   "de": "Wo sind meine Schuhe?",
+   "en": "Where are my shoes?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'shoe'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A pair of shoes",
+  "speak": "der Schuh"
+ },
+ {
+  "id": "u07-jacke",
+  "unit": 7,
+  "type": "noun",
+  "de": "Jacke",
+  "article": "die",
+  "plural": "die Jacken",
+  "en": "jacket",
+  "ipa": "ˈjakə",
+  "say": "YAHK-uh",
+  "sentence": {
+   "de": "Nimm deine Jacke mit.",
+   "en": "Take your jacket with you."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'jacket'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A zipped jacket",
+  "speak": "die Jacke"
+ },
+ {
+  "id": "u07-kaufen",
+  "unit": 7,
+  "type": "verb",
+  "de": "kaufen",
+  "article": null,
+  "plural": null,
+  "en": "to buy",
+  "ipa": "ˈkaʊ̯fn̩",
+  "say": "KOW-fen",
+  "sentence": {
+   "de": "Ich kaufe eine Jacke.",
+   "en": "I am buying a jacket."
+  },
+  "forms": {
+   "ich": "ich kaufe",
+   "du": "du kaufst",
+   "er": "er/sie/es kauft",
+   "perfekt": "hat gekauft",
+   "separable": false
+  },
+  "bridge": null,
+  "family": [
+   "einkaufen (to go shopping)",
+   "verkaufen (to sell)",
+   "der Käufer (buyer)"
+  ],
+  "note": null,
+  "alt": "A person taking a shopping bag from a shop counter",
+  "speak": "kaufen"
+ },
+ {
+  "id": "u07-bezahlen",
+  "unit": 7,
+  "type": "verb",
+  "de": "bezahlen",
+  "article": null,
+  "plural": null,
+  "en": "to pay",
+  "ipa": "bəˈtsaːlən",
+  "say": "buh-TSAH-len",
+  "sentence": {
+   "de": "Kann ich mit Karte bezahlen?",
+   "en": "Can I pay by card?"
+  },
+  "forms": {
+   "ich": "ich bezahle",
+   "du": "du bezahlst",
+   "er": "er/sie/es bezahlt",
+   "perfekt": "hat bezahlt",
+   "separable": false
+  },
+  "bridge": null,
+  "family": [
+   "die Zahl (number)",
+   "die Zahlung (payment)"
+  ],
+  "note": null,
+  "alt": "A hand holding a card against a payment terminal",
+  "speak": "bezahlen"
+ },
+ {
+  "id": "u07-kosten",
+  "unit": 7,
+  "type": "verb",
+  "de": "kosten",
+  "article": null,
+  "plural": null,
+  "en": "to cost",
+  "ipa": "ˈkɔstn̩",
+  "say": "KOS-ten",
+  "sentence": {
+   "de": "Wie viel kostet das?",
+   "en": "How much does that cost?"
+  },
+  "forms": {
+   "ich": "ich koste",
+   "du": "du kostest",
+   "er": "er/sie/es kostet",
+   "perfekt": "hat gekostet",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'cost'."
+  },
+  "family": [
+   "die Kosten (costs)",
+   "kostenlos (free of charge)"
+  ],
+  "note": null,
+  "alt": "A bag with a price tag and coins",
+  "speak": "kosten"
+ },
+ {
+  "id": "u07-brauchen",
+  "unit": 7,
+  "type": "verb",
+  "de": "brauchen",
+  "article": null,
+  "plural": null,
+  "en": "to need",
+  "ipa": "ˈbʁaʊ̯xn̩",
+  "say": "BROW-khen",
+  "sentence": {
+   "de": "Ich brauche neue Schuhe.",
+   "en": "I need new shoes."
+  },
+  "forms": {
+   "ich": "ich brauche",
+   "du": "du brauchst",
+   "er": "er/sie/es braucht",
+   "perfekt": "hat gebraucht",
+   "separable": false
+  },
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A barefoot person thinking of a pair of shoes",
+  "speak": "brauchen"
+ },
+ {
+  "id": "u07-teuer",
+  "unit": 7,
+  "type": "adjective",
+  "de": "teuer",
+  "article": null,
+  "plural": null,
+  "en": "expensive",
+  "ipa": "ˈtɔɪ̯ɐ",
+  "say": "TOY-er",
+  "sentence": {
+   "de": "Das Hotel ist teuer.",
+   "en": "The hotel is expensive."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'dear' in the sense 'costly'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A tag next to a tall stack of coins",
+  "speak": "teuer"
+ },
+ {
+  "id": "u07-billig",
+  "unit": 7,
+  "type": "adjective",
+  "de": "billig",
+  "article": null,
+  "plural": null,
+  "en": "cheap",
+  "ipa": "ˈbɪlɪç",
+  "say": "BIL-ihy",
+  "sentence": {
+   "de": "Das Brot ist billig.",
+   "en": "The bread is cheap."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A tag next to a single small coin",
+  "speak": "billig"
+ },
+ {
+  "id": "u07-neu",
+  "unit": 7,
+  "type": "adjective",
+  "de": "neu",
+  "article": null,
+  "plural": null,
+  "en": "new",
+  "ipa": "nɔɪ̯",
+  "say": "NOY",
+  "sentence": {
+   "de": "Ist das Handy neu?",
+   "en": "Is the phone new?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'new'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A sparkling new shoe with its tag",
+  "speak": "neu"
+ },
+ {
+  "id": "u07-farbe",
+  "unit": 7,
+  "type": "noun",
+  "de": "Farbe",
+  "article": "die",
+  "plural": "die Farben",
+  "en": "colour; paint",
+  "ipa": "ˈfaʁbə",
+  "say": "FAR-buh",
+  "sentence": {
+   "de": "Welche Farbe magst du?",
+   "en": "Which colour do you like?"
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A painter's palette with several colours",
+  "speak": "die Farbe"
+ },
+ {
+  "id": "u07-rot",
+  "unit": 7,
+  "type": "adjective",
+  "de": "rot",
+  "article": null,
+  "plural": null,
+  "en": "red",
+  "ipa": "ʁoːt",
+  "say": "ROHT",
+  "sentence": {
+   "de": "Der Apfel ist rot.",
+   "en": "The apple is red."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'red'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A large red paint splash",
+  "speak": "rot"
+ },
+ {
+  "id": "u07-blau",
+  "unit": 7,
+  "type": "adjective",
+  "de": "blau",
+  "article": null,
+  "plural": null,
+  "en": "blue",
+  "ipa": "blaʊ̯",
+  "say": "BLOW",
+  "sentence": {
+   "de": "Der Himmel ist blau.",
+   "en": "The sky is blue."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'blue'. It rhymes with 'now'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A large blue paint splash",
+  "speak": "blau"
+ },
+ {
+  "id": "u07-gruen",
+  "unit": 7,
+  "type": "adjective",
+  "de": "grün",
+  "article": null,
+  "plural": null,
+  "en": "green",
+  "ipa": "ɡʁyːn",
+  "say": "GRUEN",
+  "sentence": {
+   "de": "Das Gemüse ist grün.",
+   "en": "The vegetables are green."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'green'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A large green paint splash",
+  "speak": "grün"
+ },
+ {
+  "id": "u07-gelb",
+  "unit": 7,
+  "type": "adjective",
+  "de": "gelb",
+  "article": null,
+  "plural": null,
+  "en": "yellow",
+  "ipa": "ɡɛlp",
+  "say": "GELP",
+  "sentence": {
+   "de": "Der Käse ist gelb.",
+   "en": "The cheese is yellow."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'yellow'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A large yellow paint splash",
+  "speak": "gelb"
+ },
+ {
+  "id": "u07-schwarz",
+  "unit": 7,
+  "type": "adjective",
+  "de": "schwarz",
+  "article": null,
+  "plural": null,
+  "en": "black",
+  "ipa": "ʃvaʁts",
+  "say": "SHVARTS",
+  "sentence": {
+   "de": "Mein Kaffee ist schwarz.",
+   "en": "My coffee is black."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to 'swarthy': dark."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A large black paint splash",
+  "speak": "schwarz"
+ },
+ {
+  "id": "u07-weiss",
+  "unit": 7,
+  "type": "adjective",
+  "de": "weiß",
+  "article": null,
+  "plural": null,
+  "en": "white",
+  "ipa": "vaɪ̯s",
+  "say": "VAIS",
+  "sentence": {
+   "de": "Die Milch ist weiß.",
+   "en": "Milk is white."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'white'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A large white paint splash on a dark ground",
+  "speak": "weiß"
+ },
+ {
+  "id": "u07-wie-viel",
+  "unit": 7,
+  "type": "phrase",
+  "de": "wie viel",
+  "article": null,
+  "plural": null,
+  "en": "how much",
+  "ipa": "ˌviː ˈfiːl",
+  "say": "vee FEEL",
+  "sentence": {
+   "de": "Wie viel Geld hast du?",
+   "en": "How much money do you have?"
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": "For things you can count, use 'wie viele': wie viele Äpfel?",
+  "alt": "Coins next to a question mark and measuring jar",
+  "speak": "wie viel"
+ }
+]

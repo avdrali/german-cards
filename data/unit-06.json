@@ -1,0 +1,623 @@
+[
+ {
+  "id": "u06-stadt",
+  "unit": 6,
+  "type": "noun",
+  "de": "Stadt",
+  "article": "die",
+  "plural": "die Städte",
+  "en": "city, town",
+  "ipa": "ʃtat",
+  "say": "SHTAHT",
+  "sentence": {
+   "de": "Die Stadt ist sehr schön.",
+   "en": "The city is very beautiful."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": [
+   "der Stadtplan (city map)",
+   "die Hauptstadt (capital)"
+  ],
+  "note": null,
+  "alt": "A skyline of several buildings",
+  "speak": "die Stadt"
+ },
+ {
+  "id": "u06-strasse",
+  "unit": 6,
+  "type": "noun",
+  "de": "Straße",
+  "article": "die",
+  "plural": "die Straßen",
+  "en": "street, road",
+  "ipa": "ˈʃtʁaːsə",
+  "say": "SHTRAH-suh",
+  "sentence": {
+   "de": "Die Straße ist lang.",
+   "en": "The street is long."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'street'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A road running between two rows of houses",
+  "speak": "die Straße"
+ },
+ {
+  "id": "u06-bahnhof",
+  "unit": 6,
+  "type": "noun",
+  "de": "Bahnhof",
+  "article": "der",
+  "plural": "die Bahnhöfe",
+  "en": "railway station",
+  "ipa": "ˈbaːnˌhoːf",
+  "say": "BAHN-hohf",
+  "sentence": {
+   "de": "Wo ist der Bahnhof?",
+   "en": "Where is the station?"
+  },
+  "forms": null,
+  "bridge": null,
+  "family": [
+   "die Bahn (railway)",
+   "der Hauptbahnhof (central station)"
+  ],
+  "note": "Literally 'rail yard'.",
+  "alt": "A station building with a clock beside the rails",
+  "speak": "der Bahnhof"
+ },
+ {
+  "id": "u06-zug",
+  "unit": 6,
+  "type": "noun",
+  "de": "Zug",
+  "article": "der",
+  "plural": "die Züge",
+  "en": "train",
+  "ipa": "tsuːk",
+  "say": "TSOOK",
+  "sentence": {
+   "de": "Der Zug kommt um acht.",
+   "en": "The train comes at eight."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A train on rails",
+  "speak": "der Zug"
+ },
+ {
+  "id": "u06-bus",
+  "unit": 6,
+  "type": "noun",
+  "de": "Bus",
+  "article": "der",
+  "plural": "die Busse",
+  "en": "bus",
+  "ipa": "bʊs",
+  "say": "BOOS",
+  "sentence": {
+   "de": "Ich warte auf den Bus.",
+   "en": "I am waiting for the bus."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'bus'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A bus with a row of windows",
+  "speak": "der Bus"
+ },
+ {
+  "id": "u06-auto",
+  "unit": 6,
+  "type": "noun",
+  "de": "Auto",
+  "article": "das",
+  "plural": "die Autos",
+  "en": "car",
+  "ipa": "ˈaʊ̯to",
+  "say": "OW-toh",
+  "sentence": {
+   "de": "Unser Auto ist alt.",
+   "en": "Our car is old."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Short for 'Automobil'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A small car seen from the side",
+  "speak": "das Auto"
+ },
+ {
+  "id": "u06-fahrrad",
+  "unit": 6,
+  "type": "noun",
+  "de": "Fahrrad",
+  "article": "das",
+  "plural": "die Fahrräder",
+  "en": "bicycle",
+  "ipa": "ˈfaːɐ̯ˌʁaːt",
+  "say": "FAHR-raht",
+  "sentence": {
+   "de": "Ich fahre mit dem Fahrrad.",
+   "en": "I go by bicycle."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "fahren = to ride, Rad = wheel: a riding wheel."
+  },
+  "family": [
+   "das Rad (wheel, bike)",
+   "der Radfahrer (cyclist)"
+  ],
+  "note": null,
+  "alt": "A bicycle",
+  "speak": "das Fahrrad"
+ },
+ {
+  "id": "u06-flugzeug",
+  "unit": 6,
+  "type": "noun",
+  "de": "Flugzeug",
+  "article": "das",
+  "plural": "die Flugzeuge",
+  "en": "aeroplane",
+  "ipa": "ˈfluːkˌtsɔɪ̯k",
+  "say": "FLOOK-tsoyk",
+  "sentence": {
+   "de": "Das Flugzeug ist groß.",
+   "en": "The plane is big."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "Flug = flight, Zeug = thing: a flight thing."
+  },
+  "family": [
+   "der Flug (flight)",
+   "fliegen (to fly)"
+  ],
+  "note": null,
+  "alt": "An aeroplane flying among clouds",
+  "speak": "das Flugzeug"
+ },
+ {
+  "id": "u06-flughafen",
+  "unit": 6,
+  "type": "noun",
+  "de": "Flughafen",
+  "article": "der",
+  "plural": "die Flughäfen",
+  "en": "airport",
+  "ipa": "ˈfluːkˌhaːfn̩",
+  "say": "FLOOK-hah-fen",
+  "sentence": {
+   "de": "Wir fahren zum Flughafen.",
+   "en": "We are going to the airport."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "Flug = flight, Hafen = harbour: a harbour for flights."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A control tower, runway and a plane taking off",
+  "speak": "der Flughafen"
+ },
+ {
+  "id": "u06-haltestelle",
+  "unit": 6,
+  "type": "noun",
+  "de": "Haltestelle",
+  "article": "die",
+  "plural": "die Haltestellen",
+  "en": "stop (bus, tram)",
+  "ipa": "ˈhaltəˌʃtɛlə",
+  "say": "HAHL-tuh-shtel-uh",
+  "sentence": {
+   "de": "Die Haltestelle ist dort.",
+   "en": "The stop is over there."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": [
+   "halten (to stop, hold)",
+   "die Stelle (place)"
+  ],
+  "note": null,
+  "alt": "A bus stop sign with a shelter and a person waiting",
+  "speak": "die Haltestelle"
+ },
+ {
+  "id": "u06-fahrkarte",
+  "unit": 6,
+  "type": "noun",
+  "de": "Fahrkarte",
+  "article": "die",
+  "plural": "die Fahrkarten",
+  "en": "ticket (travel)",
+  "ipa": "ˈfaːɐ̯ˌkaʁtə",
+  "say": "FAHR-kar-tuh",
+  "sentence": {
+   "de": "Ich brauche eine Fahrkarte.",
+   "en": "I need a ticket."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A travel ticket with a small train on it",
+  "speak": "die Fahrkarte"
+ },
+ {
+  "id": "u06-hotel",
+  "unit": 6,
+  "type": "noun",
+  "de": "Hotel",
+  "article": "das",
+  "plural": "die Hotels",
+  "en": "hotel",
+  "ipa": "hoˈtɛl",
+  "say": "hoh-TEL",
+  "sentence": {
+   "de": "Das Hotel ist am Bahnhof.",
+   "en": "The hotel is by the station."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'hotel'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A tall building with a bed sign and stars",
+  "speak": "das Hotel"
+ },
+ {
+  "id": "u06-bank",
+  "unit": 6,
+  "type": "noun",
+  "de": "Bank",
+  "article": "die",
+  "plural": "die Banken",
+  "en": "bank",
+  "ipa": "baŋk",
+  "say": "BAHNGK",
+  "sentence": {
+   "de": "Die Bank ist heute geschlossen.",
+   "en": "The bank is closed today."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'bank'."
+  },
+  "family": null,
+  "note": "A bench is also 'die Bank', plural 'die Bänke'.",
+  "alt": "A building with columns and a coin on the front",
+  "speak": "die Bank"
+ },
+ {
+  "id": "u06-post",
+  "unit": 6,
+  "type": "noun",
+  "de": "Post",
+  "article": "die",
+  "plural": null,
+  "en": "post office; mail",
+  "ipa": "pɔst",
+  "say": "POST",
+  "sentence": {
+   "de": "Die Post ist links.",
+   "en": "The post office is on the left."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'post'."
+  },
+  "family": null,
+  "note": "Usually no plural.",
+  "alt": "A letter going into a yellow post box",
+  "speak": "die Post"
+ },
+ {
+  "id": "u06-park",
+  "unit": 6,
+  "type": "noun",
+  "de": "Park",
+  "article": "der",
+  "plural": "die Parks",
+  "en": "park",
+  "ipa": "paʁk",
+  "say": "PARK",
+  "sentence": {
+   "de": "Wir gehen in den Park.",
+   "en": "We are going to the park."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'park'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A park with trees, a bench and a path",
+  "speak": "der Park"
+ },
+ {
+  "id": "u06-karte",
+  "unit": 6,
+  "type": "noun",
+  "de": "Karte",
+  "article": "die",
+  "plural": "die Karten",
+  "en": "map; card",
+  "ipa": "ˈkaʁtə",
+  "say": "KAR-tuh",
+  "sentence": {
+   "de": "Hast du eine Karte?",
+   "en": "Do you have a map?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'card' and 'chart'."
+  },
+  "family": [
+   "die Speisekarte (menu)",
+   "die Postkarte (postcard)"
+  ],
+  "note": null,
+  "alt": "A folded map with a route and a pin",
+  "speak": "die Karte"
+ },
+ {
+  "id": "u06-gehen",
+  "unit": 6,
+  "type": "verb",
+  "de": "gehen",
+  "article": null,
+  "plural": null,
+  "en": "to go, walk",
+  "ipa": "ˈɡeːən",
+  "say": "GAY-en",
+  "sentence": {
+   "de": "Ich gehe nach Hause.",
+   "en": "I am going home."
+  },
+  "forms": {
+   "ich": "ich gehe",
+   "du": "du gehst",
+   "er": "er/sie/es geht",
+   "perfekt": "ist gegangen",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'go'."
+  },
+  "family": null,
+  "note": "Mostly means going on foot. 'Wie geht's?' = How are you?",
+  "alt": "A person walking on foot",
+  "speak": "gehen"
+ },
+ {
+  "id": "u06-fahren",
+  "unit": 6,
+  "type": "verb",
+  "de": "fahren",
+  "article": null,
+  "plural": null,
+  "en": "to drive, go by vehicle",
+  "ipa": "ˈfaːʁən",
+  "say": "FAH-ren",
+  "sentence": {
+   "de": "Wir fahren mit dem Bus.",
+   "en": "We are going by bus."
+  },
+  "forms": {
+   "ich": "ich fahre",
+   "du": "du fährst",
+   "er": "er/sie/es fährt",
+   "perfekt": "ist gefahren",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'fare'."
+  },
+  "family": [
+   "die Fahrt (journey)",
+   "der Fahrer (driver)"
+  ],
+  "note": null,
+  "alt": "A person driving a car along a road",
+  "speak": "fahren"
+ },
+ {
+  "id": "u06-suchen",
+  "unit": 6,
+  "type": "verb",
+  "de": "suchen",
+  "article": null,
+  "plural": null,
+  "en": "to look for",
+  "ipa": "ˈzuːxn̩",
+  "say": "ZOO-khen",
+  "sentence": {
+   "de": "Ich suche den Bahnhof.",
+   "en": "I am looking for the station."
+  },
+  "forms": {
+   "ich": "ich suche",
+   "du": "du suchst",
+   "er": "er/sie/es sucht",
+   "perfekt": "hat gesucht",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'seek'."
+  },
+  "family": [
+   "die Suche (search)",
+   "besuchen (to visit)"
+  ],
+  "note": null,
+  "alt": "A person looking around with a magnifying glass",
+  "speak": "suchen"
+ },
+ {
+  "id": "u06-links",
+  "unit": 6,
+  "type": "adverb",
+  "de": "links",
+  "article": null,
+  "plural": null,
+  "en": "left",
+  "ipa": "lɪŋks",
+  "say": "LINKS",
+  "sentence": {
+   "de": "Gehen Sie links.",
+   "en": "Go left."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A road sign arrow pointing left",
+  "speak": "links"
+ },
+ {
+  "id": "u06-rechts",
+  "unit": 6,
+  "type": "adverb",
+  "de": "rechts",
+  "article": null,
+  "plural": null,
+  "en": "right",
+  "ipa": "ʁɛçts",
+  "say": "REHYTS",
+  "sentence": {
+   "de": "Die Bank ist rechts.",
+   "en": "The bank is on the right."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'right'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A road sign arrow pointing right",
+  "speak": "rechts"
+ },
+ {
+  "id": "u06-geradeaus",
+  "unit": 6,
+  "type": "adverb",
+  "de": "geradeaus",
+  "article": null,
+  "plural": null,
+  "en": "straight ahead",
+  "ipa": "ɡəˌʁaːdəˈʔaʊ̯s",
+  "say": "guh-rah-duh-OWS",
+  "sentence": {
+   "de": "Gehen Sie immer geradeaus.",
+   "en": "Keep going straight ahead."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "gerade = straight, aus = out."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A road with an arrow pointing straight up",
+  "speak": "geradeaus"
+ },
+ {
+  "id": "u06-hier",
+  "unit": 6,
+  "type": "adverb",
+  "de": "hier",
+  "article": null,
+  "plural": null,
+  "en": "here",
+  "ipa": "hiːɐ̯",
+  "say": "HEER",
+  "sentence": {
+   "de": "Ich wohne hier.",
+   "en": "I live here."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'here'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A person pointing down to a marker at their feet",
+  "speak": "hier"
+ },
+ {
+  "id": "u06-dort",
+  "unit": 6,
+  "type": "adverb",
+  "de": "dort",
+  "article": null,
+  "plural": null,
+  "en": "there",
+  "ipa": "dɔʁt",
+  "say": "DORT",
+  "sentence": {
+   "de": "Der Park ist dort.",
+   "en": "The park is there."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": "'da' is very common in speech with the same meaning.",
+  "alt": "A person pointing to a marker far away",
+  "speak": "dort"
+ },
+ {
+  "id": "u06-weit",
+  "unit": 6,
+  "type": "adjective",
+  "de": "weit",
+  "article": null,
+  "plural": null,
+  "en": "far",
+  "ipa": "vaɪ̯t",
+  "say": "VAIT",
+  "sentence": {
+   "de": "Ist der Flughafen weit?",
+   "en": "Is the airport far?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Related to 'wide', but usually means 'far'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A long winding route to a tiny house far away",
+  "speak": "weit"
+ }
+]

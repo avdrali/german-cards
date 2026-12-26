@@ -1,0 +1,597 @@
+[
+ {
+  "id": "u03-eins",
+  "unit": 3,
+  "type": "number",
+  "de": "eins",
+  "article": null,
+  "plural": null,
+  "en": "one",
+  "ipa": "aɪ̯ns",
+  "say": "AINTS",
+  "sentence": {
+   "de": "Ich habe nur eins.",
+   "en": "I only have one."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'one'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "The digit 1 and one apple",
+  "speak": "eins"
+ },
+ {
+  "id": "u03-zwei",
+  "unit": 3,
+  "type": "number",
+  "de": "zwei",
+  "article": null,
+  "plural": null,
+  "en": "two",
+  "ipa": "tsvaɪ̯",
+  "say": "TSVAI",
+  "sentence": {
+   "de": "Wir haben zwei Kinder.",
+   "en": "We have two children."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'two': German z often matches English t."
+  },
+  "family": null,
+  "note": null,
+  "alt": "The digit 2 and two apples",
+  "speak": "zwei"
+ },
+ {
+  "id": "u03-drei",
+  "unit": 3,
+  "type": "number",
+  "de": "drei",
+  "article": null,
+  "plural": null,
+  "en": "three",
+  "ipa": "dʁaɪ̯",
+  "say": "DRAI",
+  "sentence": {
+   "de": "Er hat drei Schwestern.",
+   "en": "He has three sisters."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'three'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "The digit 3 and three apples",
+  "speak": "drei"
+ },
+ {
+  "id": "u03-vier",
+  "unit": 3,
+  "type": "number",
+  "de": "vier",
+  "article": null,
+  "plural": null,
+  "en": "four",
+  "ipa": "fiːɐ̯",
+  "say": "FEER",
+  "sentence": {
+   "de": "Das Kind ist vier.",
+   "en": "The child is four."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Sounds like English 'fear'; it means 'four'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "The digit 4 and four apples",
+  "speak": "vier"
+ },
+ {
+  "id": "u03-fuenf",
+  "unit": 3,
+  "type": "number",
+  "de": "fünf",
+  "article": null,
+  "plural": null,
+  "en": "five",
+  "ipa": "fʏnf",
+  "say": "FUENF",
+  "sentence": {
+   "de": "Ich komme um fünf.",
+   "en": "I'm coming at five."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'five'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "The digit 5 and five apples",
+  "speak": "fünf"
+ },
+ {
+  "id": "u03-sechs",
+  "unit": 3,
+  "type": "number",
+  "de": "sechs",
+  "article": null,
+  "plural": null,
+  "en": "six",
+  "ipa": "zɛks",
+  "say": "ZEKS",
+  "sentence": {
+   "de": "Es ist sechs Uhr.",
+   "en": "It is six o'clock."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'six'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "The digit 6 and six apples",
+  "speak": "sechs"
+ },
+ {
+  "id": "u03-sieben",
+  "unit": 3,
+  "type": "number",
+  "de": "sieben",
+  "article": null,
+  "plural": null,
+  "en": "seven",
+  "ipa": "ˈziːbn̩",
+  "say": "ZEE-ben",
+  "sentence": {
+   "de": "Die Woche hat sieben Tage.",
+   "en": "The week has seven days."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'seven'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "The digit 7 and seven apples",
+  "speak": "sieben"
+ },
+ {
+  "id": "u03-acht",
+  "unit": 3,
+  "type": "number",
+  "de": "acht",
+  "article": null,
+  "plural": null,
+  "en": "eight",
+  "ipa": "axt",
+  "say": "AHKHT",
+  "sentence": {
+   "de": "Ich schlafe acht Stunden.",
+   "en": "I sleep eight hours."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'eight'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "The digit 8 and eight apples",
+  "speak": "acht"
+ },
+ {
+  "id": "u03-neun",
+  "unit": 3,
+  "type": "number",
+  "de": "neun",
+  "article": null,
+  "plural": null,
+  "en": "nine",
+  "ipa": "nɔɪ̯n",
+  "say": "NOYN",
+  "sentence": {
+   "de": "Mein Sohn ist neun.",
+   "en": "My son is nine."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'nine'. Do not confuse with 'nein' (no)."
+  },
+  "family": null,
+  "note": null,
+  "alt": "The digit 9 and nine apples",
+  "speak": "neun"
+ },
+ {
+  "id": "u03-zehn",
+  "unit": 3,
+  "type": "number",
+  "de": "zehn",
+  "article": null,
+  "plural": null,
+  "en": "ten",
+  "ipa": "tseːn",
+  "say": "TSAYN",
+  "sentence": {
+   "de": "Warte zehn Minuten.",
+   "en": "Wait ten minutes."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'ten'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "The digit 10 and ten apples",
+  "speak": "zehn"
+ },
+ {
+  "id": "u03-zwanzig",
+  "unit": 3,
+  "type": "number",
+  "de": "zwanzig",
+  "article": null,
+  "plural": null,
+  "en": "twenty",
+  "ipa": "ˈtsvantsɪç",
+  "say": "TSVAHN-tsihy",
+  "sentence": {
+   "de": "Sie ist zwanzig Jahre alt.",
+   "en": "She is twenty years old."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'twenty'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "The digits 20 and two rows of ten dots",
+  "speak": "zwanzig"
+ },
+ {
+  "id": "u03-hundert",
+  "unit": 3,
+  "type": "number",
+  "de": "hundert",
+  "article": null,
+  "plural": null,
+  "en": "hundred",
+  "ipa": "ˈhʊndɐt",
+  "say": "HOON-dert",
+  "sentence": {
+   "de": "Das Buch hat hundert Seiten.",
+   "en": "The book has a hundred pages."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'hundred'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "The digits 100 and a grid of a hundred dots",
+  "speak": "hundert"
+ },
+ {
+  "id": "u03-zahl",
+  "unit": 3,
+  "type": "noun",
+  "de": "Zahl",
+  "article": "die",
+  "plural": "die Zahlen",
+  "en": "number",
+  "ipa": "tsaːl",
+  "say": "TSAHL",
+  "sentence": {
+   "de": "Sieben ist eine schöne Zahl.",
+   "en": "Seven is a nice number."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": [
+   "zählen (to count)",
+   "bezahlen (to pay)"
+  ],
+  "note": null,
+  "alt": "Three number tiles",
+  "speak": "die Zahl"
+ },
+ {
+  "id": "u03-uhr",
+  "unit": 3,
+  "type": "noun",
+  "de": "Uhr",
+  "article": "die",
+  "plural": "die Uhren",
+  "en": "clock, watch; o'clock",
+  "ipa": "uːɐ̯",
+  "say": "OOR",
+  "sentence": {
+   "de": "Wie viel Uhr ist es?",
+   "en": "What time is it?"
+  },
+  "forms": null,
+  "bridge": null,
+  "family": [
+   "die Uhrzeit (time of day)"
+  ],
+  "note": null,
+  "alt": "A wall clock",
+  "speak": "die Uhr"
+ },
+ {
+  "id": "u03-stunde",
+  "unit": 3,
+  "type": "noun",
+  "de": "Stunde",
+  "article": "die",
+  "plural": "die Stunden",
+  "en": "hour",
+  "ipa": "ˈʃtʊndə",
+  "say": "SHTOON-duh",
+  "sentence": {
+   "de": "Ich komme in einer Stunde.",
+   "en": "I'm coming in an hour."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": "'Uhr' is the clock or clock time; 'Stunde' is a length of 60 minutes.",
+  "alt": "A clock face with a whole circle shaded",
+  "speak": "die Stunde"
+ },
+ {
+  "id": "u03-minute",
+  "unit": 3,
+  "type": "noun",
+  "de": "Minute",
+  "article": "die",
+  "plural": "die Minuten",
+  "en": "minute",
+  "ipa": "miˈnuːtə",
+  "say": "mee-NOO-tuh",
+  "sentence": {
+   "de": "Eine Minute, bitte!",
+   "en": "One minute, please!"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'minute'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A stopwatch with one small slice shaded",
+  "speak": "die Minute"
+ },
+ {
+  "id": "u03-tag",
+  "unit": 3,
+  "type": "noun",
+  "de": "Tag",
+  "article": "der",
+  "plural": "die Tage",
+  "en": "day",
+  "ipa": "taːk",
+  "say": "TAHK",
+  "sentence": {
+   "de": "Heute ist ein schöner Tag.",
+   "en": "Today is a lovely day."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'day'."
+  },
+  "family": [
+   "der Alltag (everyday life)",
+   "täglich (daily)"
+  ],
+  "note": null,
+  "alt": "One calendar page with a sun",
+  "speak": "der Tag"
+ },
+ {
+  "id": "u03-woche",
+  "unit": 3,
+  "type": "noun",
+  "de": "Woche",
+  "article": "die",
+  "plural": "die Wochen",
+  "en": "week",
+  "ipa": "ˈvɔxə",
+  "say": "VOKH-uh",
+  "sentence": {
+   "de": "Ich lerne jede Woche Deutsch.",
+   "en": "I learn German every week."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'week'."
+  },
+  "family": [
+   "das Wochenende (weekend)"
+  ],
+  "note": null,
+  "alt": "A calendar row of seven days",
+  "speak": "die Woche"
+ },
+ {
+  "id": "u03-monat",
+  "unit": 3,
+  "type": "noun",
+  "de": "Monat",
+  "article": "der",
+  "plural": "die Monate",
+  "en": "month",
+  "ipa": "ˈmoːnat",
+  "say": "MOH-naht",
+  "sentence": {
+   "de": "Der Januar ist ein Monat.",
+   "en": "January is a month."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'month': both come from 'moon'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A calendar grid of a whole month with a moon",
+  "speak": "der Monat"
+ },
+ {
+  "id": "u03-jahr",
+  "unit": 3,
+  "type": "noun",
+  "de": "Jahr",
+  "article": "das",
+  "plural": "die Jahre",
+  "en": "year",
+  "ipa": "jaːɐ̯",
+  "say": "YAHR",
+  "sentence": {
+   "de": "Das neue Jahr beginnt bald.",
+   "en": "The new year begins soon."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'year'. German j sounds like y."
+  },
+  "family": [
+   "das Jahrzehnt (decade)",
+   "jährlich (yearly)"
+  ],
+  "note": null,
+  "alt": "The earth circling once around the sun",
+  "speak": "das Jahr"
+ },
+ {
+  "id": "u03-heute",
+  "unit": 3,
+  "type": "adverb",
+  "de": "heute",
+  "article": null,
+  "plural": null,
+  "en": "today",
+  "ipa": "ˈhɔɪ̯tə",
+  "say": "HOY-tuh",
+  "sentence": {
+   "de": "Was machst du heute?",
+   "en": "What are you doing today?"
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "Three calendar pages with the middle one highlighted",
+  "speak": "heute"
+ },
+ {
+  "id": "u03-morgen",
+  "unit": 3,
+  "type": "adverb",
+  "de": "morgen",
+  "article": null,
+  "plural": null,
+  "en": "tomorrow",
+  "ipa": "ˈmɔʁɡn̩",
+  "say": "MOR-gen",
+  "sentence": {
+   "de": "Bis morgen!",
+   "en": "See you tomorrow!"
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": "With a capital, der Morgen is 'the morning'.",
+  "alt": "Three calendar pages with the right one highlighted",
+  "speak": "morgen"
+ },
+ {
+  "id": "u03-gestern",
+  "unit": 3,
+  "type": "adverb",
+  "de": "gestern",
+  "article": null,
+  "plural": null,
+  "en": "yesterday",
+  "ipa": "ˈɡɛstɐn",
+  "say": "GES-tern",
+  "sentence": {
+   "de": "Gestern war ich krank.",
+   "en": "Yesterday I was ill."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to the 'yester' in 'yesterday'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "Three calendar pages with the left one highlighted",
+  "speak": "gestern"
+ },
+ {
+  "id": "u03-jetzt",
+  "unit": 3,
+  "type": "adverb",
+  "de": "jetzt",
+  "article": null,
+  "plural": null,
+  "en": "now",
+  "ipa": "jɛtst",
+  "say": "YETST",
+  "sentence": {
+   "de": "Ich muss jetzt gehen.",
+   "en": "I have to go now."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A finger pressing at a point in front of a clock",
+  "speak": "jetzt"
+ },
+ {
+  "id": "u03-wann",
+  "unit": 3,
+  "type": "adverb",
+  "de": "wann",
+  "article": null,
+  "plural": null,
+  "en": "when",
+  "ipa": "van",
+  "say": "VAHN",
+  "sentence": {
+   "de": "Wann kommst du?",
+   "en": "When are you coming?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'when'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A calendar and clock with a question mark",
+  "speak": "wann"
+ }
+]

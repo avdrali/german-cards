@@ -1,0 +1,626 @@
+[
+ {
+  "id": "u08-kopf",
+  "unit": 8,
+  "type": "noun",
+  "de": "Kopf",
+  "article": "der",
+  "plural": "die Köpfe",
+  "en": "head",
+  "ipa": "kɔpf",
+  "say": "KOPF",
+  "sentence": {
+   "de": "Mein Kopf tut weh.",
+   "en": "My head hurts."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": [
+   "die Kopfschmerzen (headache)"
+  ],
+  "note": null,
+  "alt": "A head with an arrow pointing to it",
+  "speak": "der Kopf"
+ },
+ {
+  "id": "u08-auge",
+  "unit": 8,
+  "type": "noun",
+  "de": "Auge",
+  "article": "das",
+  "plural": "die Augen",
+  "en": "eye",
+  "ipa": "ˈaʊ̯ɡə",
+  "say": "OW-guh",
+  "sentence": {
+   "de": "Er hat blaue Augen.",
+   "en": "He has blue eyes."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'eye'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A single large eye",
+  "speak": "das Auge"
+ },
+ {
+  "id": "u08-ohr",
+  "unit": 8,
+  "type": "noun",
+  "de": "Ohr",
+  "article": "das",
+  "plural": "die Ohren",
+  "en": "ear",
+  "ipa": "oːɐ̯",
+  "say": "OHR",
+  "sentence": {
+   "de": "Mein Ohr tut weh.",
+   "en": "My ear hurts."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'ear'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A large ear with sound waves",
+  "speak": "das Ohr"
+ },
+ {
+  "id": "u08-mund",
+  "unit": 8,
+  "type": "noun",
+  "de": "Mund",
+  "article": "der",
+  "plural": "die Münder",
+  "en": "mouth",
+  "ipa": "mʊnt",
+  "say": "MOONT",
+  "sentence": {
+   "de": "Öffnen Sie den Mund.",
+   "en": "Open your mouth."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'mouth'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A large open mouth",
+  "speak": "der Mund"
+ },
+ {
+  "id": "u08-nase",
+  "unit": 8,
+  "type": "noun",
+  "de": "Nase",
+  "article": "die",
+  "plural": "die Nasen",
+  "en": "nose",
+  "ipa": "ˈnaːzə",
+  "say": "NAH-zuh",
+  "sentence": {
+   "de": "Meine Nase ist kalt.",
+   "en": "My nose is cold."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'nose'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A large nose on a face",
+  "speak": "die Nase"
+ },
+ {
+  "id": "u08-hand",
+  "unit": 8,
+  "type": "noun",
+  "de": "Hand",
+  "article": "die",
+  "plural": "die Hände",
+  "en": "hand",
+  "ipa": "hant",
+  "say": "HAHNT",
+  "sentence": {
+   "de": "Meine Hand ist warm.",
+   "en": "My hand is warm."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'hand'."
+  },
+  "family": [
+   "das Handtuch (towel)",
+   "der Handschuh (glove)"
+  ],
+  "note": null,
+  "alt": "An open hand",
+  "speak": "die Hand"
+ },
+ {
+  "id": "u08-arm",
+  "unit": 8,
+  "type": "noun",
+  "de": "Arm",
+  "article": "der",
+  "plural": "die Arme",
+  "en": "arm",
+  "ipa": "aʁm",
+  "say": "AHRM",
+  "sentence": {
+   "de": "Mein Arm tut weh.",
+   "en": "My arm hurts."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'arm'."
+  },
+  "family": null,
+  "note": "'arm' with a small letter means 'poor'.",
+  "alt": "A bent arm with a muscle",
+  "speak": "der Arm"
+ },
+ {
+  "id": "u08-bein",
+  "unit": 8,
+  "type": "noun",
+  "de": "Bein",
+  "article": "das",
+  "plural": "die Beine",
+  "en": "leg",
+  "ipa": "baɪ̯n",
+  "say": "BAIN",
+  "sentence": {
+   "de": "Er hat lange Beine.",
+   "en": "He has long legs."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Related to English 'bone', but means 'leg'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A whole leg from hip to foot",
+  "speak": "das Bein"
+ },
+ {
+  "id": "u08-fuss",
+  "unit": 8,
+  "type": "noun",
+  "de": "Fuß",
+  "article": "der",
+  "plural": "die Füße",
+  "en": "foot",
+  "ipa": "fuːs",
+  "say": "FOOS",
+  "sentence": {
+   "de": "Mein Fuß ist kalt.",
+   "en": "My foot is cold."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'foot': German ß often matches English t."
+  },
+  "family": [
+   "zu Fuß (on foot)",
+   "der Fußball (football)"
+  ],
+  "note": null,
+  "alt": "A bare foot",
+  "speak": "der Fuß"
+ },
+ {
+  "id": "u08-herz",
+  "unit": 8,
+  "type": "noun",
+  "de": "Herz",
+  "article": "das",
+  "plural": "die Herzen",
+  "en": "heart",
+  "ipa": "hɛʁts",
+  "say": "HERTS",
+  "sentence": {
+   "de": "Mein Herz ist gesund.",
+   "en": "My heart is healthy."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'heart'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A heart with a heartbeat line",
+  "speak": "das Herz"
+ },
+ {
+  "id": "u08-arzt",
+  "unit": 8,
+  "type": "noun",
+  "de": "Arzt",
+  "article": "der",
+  "plural": "die Ärzte",
+  "en": "doctor",
+  "ipa": "aːɐ̯tst",
+  "say": "AHRTST",
+  "sentence": {
+   "de": "Ich gehe zum Arzt.",
+   "en": "I am going to the doctor."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A doctor in a white coat with a stethoscope",
+  "speak": "der Arzt"
+ },
+ {
+  "id": "u08-apotheke",
+  "unit": 8,
+  "type": "noun",
+  "de": "Apotheke",
+  "article": "die",
+  "plural": "die Apotheken",
+  "en": "pharmacy",
+  "ipa": "ˌapoˈteːkə",
+  "say": "ah-poh-TAY-kuh",
+  "sentence": {
+   "de": "Die Apotheke ist neben der Post.",
+   "en": "The pharmacy is next to the post office."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to 'apothecary'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A shop with a green cross and medicine bottles",
+  "speak": "die Apotheke"
+ },
+ {
+  "id": "u08-krankenhaus",
+  "unit": 8,
+  "type": "noun",
+  "de": "Krankenhaus",
+  "article": "das",
+  "plural": "die Krankenhäuser",
+  "en": "hospital",
+  "ipa": "ˈkʁaŋkn̩ˌhaʊ̯s",
+  "say": "KRAHNG-ken-hows",
+  "sentence": {
+   "de": "Das Krankenhaus ist weit.",
+   "en": "The hospital is far."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "Kranken = sick people, Haus = house."
+  },
+  "family": [
+   "krank (ill)",
+   "das Haus (house)"
+  ],
+  "note": null,
+  "alt": "A large building with a red cross",
+  "speak": "das Krankenhaus"
+ },
+ {
+  "id": "u08-medikament",
+  "unit": 8,
+  "type": "noun",
+  "de": "Medikament",
+  "article": "das",
+  "plural": "die Medikamente",
+  "en": "medicine",
+  "ipa": "medikaˈmɛnt",
+  "say": "may-dee-kah-MENT",
+  "sentence": {
+   "de": "Nehmen Sie das Medikament.",
+   "en": "Take the medicine."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'medicament'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A pill bottle with pills",
+  "speak": "das Medikament"
+ },
+ {
+  "id": "u08-schmerz",
+  "unit": 8,
+  "type": "noun",
+  "de": "Schmerz",
+  "article": "der",
+  "plural": "die Schmerzen",
+  "en": "pain",
+  "ipa": "ʃmɛʁts",
+  "say": "SHMERTS",
+  "sentence": {
+   "de": "Ich habe Schmerzen.",
+   "en": "I am in pain."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'smart' (to sting)."
+  },
+  "family": [
+   "die Kopfschmerzen (headache)",
+   "schmerzhaft (painful)"
+  ],
+  "note": null,
+  "alt": "A person holding their head with pain lines",
+  "speak": "der Schmerz"
+ },
+ {
+  "id": "u08-hilfe",
+  "unit": 8,
+  "type": "noun",
+  "de": "Hilfe",
+  "article": "die",
+  "plural": null,
+  "en": "help",
+  "ipa": "ˈhɪlfə",
+  "say": "HIL-fuh",
+  "sentence": {
+   "de": "Ich brauche Hilfe.",
+   "en": "I need help."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'help': German f often matches English p."
+  },
+  "family": null,
+  "note": "Usually no plural.",
+  "alt": "A hand reaching down to pull up another hand",
+  "speak": "die Hilfe"
+ },
+ {
+  "id": "u08-angst",
+  "unit": 8,
+  "type": "noun",
+  "de": "Angst",
+  "article": "die",
+  "plural": "die Ängste",
+  "en": "fear",
+  "ipa": "aŋst",
+  "say": "AHNGST",
+  "sentence": {
+   "de": "Das Kind hat Angst.",
+   "en": "The child is afraid."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English borrowed 'angst' from German."
+  },
+  "family": [
+   "ängstlich (anxious)"
+  ],
+  "note": "German says 'I have fear': Ich habe Angst.",
+  "alt": "A frightened person facing a large shadow",
+  "speak": "die Angst"
+ },
+ {
+  "id": "u08-helfen",
+  "unit": 8,
+  "type": "verb",
+  "de": "helfen",
+  "article": null,
+  "plural": null,
+  "en": "to help",
+  "ipa": "ˈhɛlfn̩",
+  "say": "HEL-fen",
+  "sentence": {
+   "de": "Kannst du mir helfen?",
+   "en": "Can you help me?"
+  },
+  "forms": {
+   "ich": "ich helfe",
+   "du": "du hilfst",
+   "er": "er/sie/es hilft",
+   "perfekt": "hat geholfen",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'help'."
+  },
+  "family": [
+   "die Hilfe (help)",
+   "der Helfer (helper)"
+  ],
+  "note": "Takes the dative: Ich helfe dir.",
+  "alt": "A person helping an old man carry a bag",
+  "speak": "helfen"
+ },
+ {
+  "id": "u08-fuehlen",
+  "unit": 8,
+  "type": "verb",
+  "de": "fühlen",
+  "article": null,
+  "plural": null,
+  "en": "to feel",
+  "ipa": "ˈfyːlən",
+  "say": "FUE-len",
+  "sentence": {
+   "de": "Ich fühle mich gut.",
+   "en": "I feel good."
+  },
+  "forms": {
+   "ich": "ich fühle",
+   "du": "du fühlst",
+   "er": "er/sie/es fühlt",
+   "perfekt": "hat gefühlt",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'feel'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A person with their hand on their heart",
+  "speak": "fühlen"
+ },
+ {
+  "id": "u08-krank",
+  "unit": 8,
+  "type": "adjective",
+  "de": "krank",
+  "article": null,
+  "plural": null,
+  "en": "ill, sick",
+  "ipa": "kʁaŋk",
+  "say": "KRAHNGK",
+  "sentence": {
+   "de": "Heute bin ich krank.",
+   "en": "Today I am ill."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Sounds like English 'cranky', but means 'ill'."
+  },
+  "family": [
+   "die Krankheit (illness)",
+   "das Krankenhaus (hospital)"
+  ],
+  "note": null,
+  "alt": "A person in bed with a thermometer",
+  "speak": "krank"
+ },
+ {
+  "id": "u08-gesund",
+  "unit": 8,
+  "type": "adjective",
+  "de": "gesund",
+  "article": null,
+  "plural": null,
+  "en": "healthy",
+  "ipa": "ɡəˈzʊnt",
+  "say": "guh-ZOONT",
+  "sentence": {
+   "de": "Obst ist gesund.",
+   "en": "Fruit is healthy."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'sound', as in 'safe and sound'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A strong person jumping with an apple",
+  "speak": "gesund"
+ },
+ {
+  "id": "u08-muede",
+  "unit": 8,
+  "type": "adjective",
+  "de": "müde",
+  "article": null,
+  "plural": null,
+  "en": "tired",
+  "ipa": "ˈmyːdə",
+  "say": "MUE-duh",
+  "sentence": {
+   "de": "Ich bin sehr müde.",
+   "en": "I am very tired."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A yawning person with half-closed eyes",
+  "speak": "müde"
+ },
+ {
+  "id": "u08-gluecklich",
+  "unit": 8,
+  "type": "adjective",
+  "de": "glücklich",
+  "article": null,
+  "plural": null,
+  "en": "happy",
+  "ipa": "ˈɡlʏklɪç",
+  "say": "GLUEK-lihy",
+  "sentence": {
+   "de": "Wir sind sehr glücklich.",
+   "en": "We are very happy."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'lucky'."
+  },
+  "family": [
+   "das Glück (luck, happiness)"
+  ],
+  "note": null,
+  "alt": "A person jumping with joy",
+  "speak": "glücklich"
+ },
+ {
+  "id": "u08-traurig",
+  "unit": 8,
+  "type": "adjective",
+  "de": "traurig",
+  "article": null,
+  "plural": null,
+  "en": "sad",
+  "ipa": "ˈtʁaʊ̯ʁɪç",
+  "say": "TROW-rihy",
+  "sentence": {
+   "de": "Warum bist du traurig?",
+   "en": "Why are you sad?"
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A crying face",
+  "speak": "traurig"
+ },
+ {
+  "id": "u08-schlecht",
+  "unit": 8,
+  "type": "adjective",
+  "de": "schlecht",
+  "article": null,
+  "plural": null,
+  "en": "bad",
+  "ipa": "ʃlɛçt",
+  "say": "SHLEHYT",
+  "sentence": {
+   "de": "Das Wetter ist schlecht.",
+   "en": "The weather is bad."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Related to English 'slight', but means 'bad'."
+  },
+  "family": null,
+  "note": "'Mir ist schlecht' means 'I feel sick'.",
+  "alt": "A hand giving a thumbs down",
+  "speak": "schlecht"
+ }
+]

@@ -1,0 +1,2752 @@
+{
+ "files": {
+  "words/u01-hallo": {
+   "text": "Hallo",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "d591378825d8"
+  },
+  "words/u01-guten-morgen": {
+   "text": "Guten Morgen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "af05b39c51a2"
+  },
+  "words/u01-guten-tag": {
+   "text": "Guten Tag",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "1dbd8d119be2"
+  },
+  "words/u01-guten-abend": {
+   "text": "Guten Abend",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "d6e0c53f7f6a"
+  },
+  "words/u01-gute-nacht": {
+   "text": "Gute Nacht",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "782d2753fefa"
+  },
+  "words/u01-tschuess": {
+   "text": "Tschüss",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "bceb51466ec7"
+  },
+  "words/u01-auf-wiedersehen": {
+   "text": "Auf Wiedersehen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "f988c19659b0"
+  },
+  "words/u01-bitte": {
+   "text": "bitte",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "6590c9ea99a6"
+  },
+  "words/u01-danke": {
+   "text": "danke",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "5a00d7afd7e0"
+  },
+  "words/u01-entschuldigung": {
+   "text": "Entschuldigung",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e257a9ac69f3"
+  },
+  "words/u01-ja": {
+   "text": "ja",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "9dbfa2e75af5"
+  },
+  "words/u01-nein": {
+   "text": "nein",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "6adc4db1eea4"
+  },
+  "words/u01-vielleicht": {
+   "text": "vielleicht",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "6c0062fbb1a0"
+  },
+  "words/u01-ich": {
+   "text": "ich",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4ea94d6777d1"
+  },
+  "words/u01-du": {
+   "text": "du",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "d9acb86224ae"
+  },
+  "words/u01-sie-formal": {
+   "text": "Sie",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "9c7f8568e053"
+  },
+  "words/u01-heissen": {
+   "text": "heißen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ca1de740fce6"
+  },
+  "words/u01-name": {
+   "text": "der Name",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "a8b980fc8d7f"
+  },
+  "words/u01-sein": {
+   "text": "sein",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "452e1af0145a"
+  },
+  "words/u01-kommen": {
+   "text": "kommen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "9b0ecb107eef"
+  },
+  "words/u01-sprechen": {
+   "text": "sprechen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "66cfa62680cd"
+  },
+  "words/u01-verstehen": {
+   "text": "verstehen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "069b80eb1937"
+  },
+  "words/u01-woher": {
+   "text": "woher",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "2fc6c0e2166b"
+  },
+  "words/u01-wie": {
+   "text": "wie",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "7e1c10e302b2"
+  },
+  "words/u01-gut": {
+   "text": "gut",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "00b78005efb7"
+  },
+  "words/u02-familie": {
+   "text": "die Familie",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "834df4cc5812"
+  },
+  "words/u02-mutter": {
+   "text": "die Mutter",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "9005f960b755"
+  },
+  "words/u02-vater": {
+   "text": "der Vater",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "46782b39ba54"
+  },
+  "words/u02-eltern": {
+   "text": "die Eltern",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "bc12881c66d1"
+  },
+  "words/u02-bruder": {
+   "text": "der Bruder",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "284077c9f5a4"
+  },
+  "words/u02-schwester": {
+   "text": "die Schwester",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "af5eb9edff95"
+  },
+  "words/u02-kind": {
+   "text": "das Kind",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "00d4191bfd85"
+  },
+  "words/u02-sohn": {
+   "text": "der Sohn",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "924cb3a4d468"
+  },
+  "words/u02-tochter": {
+   "text": "die Tochter",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "52804c6838b5"
+  },
+  "words/u02-frau": {
+   "text": "die Frau",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ab21a4a2ab39"
+  },
+  "words/u02-mann": {
+   "text": "der Mann",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "f464ac0e0557"
+  },
+  "words/u02-freund": {
+   "text": "der Freund",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "aaa291db4708"
+  },
+  "words/u02-freundin": {
+   "text": "die Freundin",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "dc5e1d1f968c"
+  },
+  "words/u02-baby": {
+   "text": "das Baby",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "81dfaf773be6"
+  },
+  "words/u02-mensch": {
+   "text": "der Mensch",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "6036cb2cf768"
+  },
+  "words/u02-nachbar": {
+   "text": "der Nachbar",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b3944e2475f3"
+  },
+  "words/u02-er": {
+   "text": "er",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "d850a7b9be2c"
+  },
+  "words/u02-sie": {
+   "text": "sie",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "cdbbae2a98b8"
+  },
+  "words/u02-wir": {
+   "text": "wir",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "309595567ffc"
+  },
+  "words/u02-haben": {
+   "text": "haben",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "04ff681622cc"
+  },
+  "words/u02-lieben": {
+   "text": "lieben",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "dce87eb91506"
+  },
+  "words/u02-wohnen": {
+   "text": "wohnen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "860cbbd0f259"
+  },
+  "words/u02-jung": {
+   "text": "jung",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "0710440feb8e"
+  },
+  "words/u02-alt": {
+   "text": "alt",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e1f5b2ae864b"
+  },
+  "words/u02-wer": {
+   "text": "wer",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "5c59a4ad8a86"
+  },
+  "words/u03-eins": {
+   "text": "eins",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "2e1cb8c73281"
+  },
+  "words/u03-zwei": {
+   "text": "zwei",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "931035e645b9"
+  },
+  "words/u03-drei": {
+   "text": "drei",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "2c4e48587cbf"
+  },
+  "words/u03-vier": {
+   "text": "vier",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "05f2e6f2e82e"
+  },
+  "words/u03-fuenf": {
+   "text": "fünf",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "9d4170f7b16c"
+  },
+  "words/u03-sechs": {
+   "text": "sechs",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "1ee965669782"
+  },
+  "words/u03-sieben": {
+   "text": "sieben",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "14b44d019ec8"
+  },
+  "words/u03-acht": {
+   "text": "acht",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ac408a9564d5"
+  },
+  "words/u03-neun": {
+   "text": "neun",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "71e9cef4cbb9"
+  },
+  "words/u03-zehn": {
+   "text": "zehn",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4f109a8e3386"
+  },
+  "words/u03-zwanzig": {
+   "text": "zwanzig",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "f2e2fefe94d1"
+  },
+  "words/u03-hundert": {
+   "text": "hundert",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "fadfa3ef6cb2"
+  },
+  "words/u03-zahl": {
+   "text": "die Zahl",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "a25c8523fbb0"
+  },
+  "words/u03-uhr": {
+   "text": "die Uhr",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b23a5b3facff"
+  },
+  "words/u03-stunde": {
+   "text": "die Stunde",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "45e6346353d4"
+  },
+  "words/u03-minute": {
+   "text": "die Minute",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "36da47125182"
+  },
+  "words/u03-tag": {
+   "text": "der Tag",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "adb1420f05c6"
+  },
+  "words/u03-woche": {
+   "text": "die Woche",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "079845f1dd5c"
+  },
+  "words/u03-monat": {
+   "text": "der Monat",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "6370ba7a080d"
+  },
+  "words/u03-jahr": {
+   "text": "das Jahr",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b0b392d7e124"
+  },
+  "words/u03-heute": {
+   "text": "heute",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c3a170f97cc1"
+  },
+  "words/u03-morgen": {
+   "text": "morgen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "a98a0b1e133f"
+  },
+  "words/u03-gestern": {
+   "text": "gestern",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "cd78293e41ed"
+  },
+  "words/u03-jetzt": {
+   "text": "jetzt",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "db991800cc58"
+  },
+  "words/u03-wann": {
+   "text": "wann",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4377e9982c51"
+  },
+  "words/u04-brot": {
+   "text": "das Brot",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "87ec00873678"
+  },
+  "words/u04-wasser": {
+   "text": "das Wasser",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "673470fbd5e6"
+  },
+  "words/u04-kaffee": {
+   "text": "der Kaffee",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "1365eb144267"
+  },
+  "words/u04-tee": {
+   "text": "der Tee",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "f4426a2c3a85"
+  },
+  "words/u04-milch": {
+   "text": "die Milch",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "32d53521b437"
+  },
+  "words/u04-kaese": {
+   "text": "der Käse",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "6be45c24d97b"
+  },
+  "words/u04-ei": {
+   "text": "das Ei",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "5dca42c10c13"
+  },
+  "words/u04-apfel": {
+   "text": "der Apfel",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "6f16063aa5c9"
+  },
+  "words/u04-obst": {
+   "text": "das Obst",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "8d9b34cea5dc"
+  },
+  "words/u04-gemuese": {
+   "text": "das Gemüse",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "8b6e959541ee"
+  },
+  "words/u04-kartoffel": {
+   "text": "die Kartoffel",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "54ba4f3fde40"
+  },
+  "words/u04-fleisch": {
+   "text": "das Fleisch",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "0dcd4984c230"
+  },
+  "words/u04-fisch": {
+   "text": "der Fisch",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e7dddb1fd447"
+  },
+  "words/u04-suppe": {
+   "text": "die Suppe",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "2bea89ac2a07"
+  },
+  "words/u04-kuchen": {
+   "text": "der Kuchen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c4a2c41be07a"
+  },
+  "words/u04-salz": {
+   "text": "das Salz",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "74911a04197f"
+  },
+  "words/u04-zucker": {
+   "text": "der Zucker",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "285b767712ab"
+  },
+  "words/u04-fruehstueck": {
+   "text": "das Frühstück",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "fe70b70b96d5"
+  },
+  "words/u04-restaurant": {
+   "text": "das Restaurant",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e8b6758c79c0"
+  },
+  "words/u04-rechnung": {
+   "text": "die Rechnung",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "540102186ad0"
+  },
+  "words/u04-essen": {
+   "text": "essen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "768335a6662d"
+  },
+  "words/u04-trinken": {
+   "text": "trinken",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e90d172bff70"
+  },
+  "words/u04-bestellen": {
+   "text": "bestellen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c0d79a2c60cd"
+  },
+  "words/u04-hunger": {
+   "text": "der Hunger",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "cbb8a99b18c9"
+  },
+  "words/u04-lecker": {
+   "text": "lecker",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "cb0c3b11a980"
+  },
+  "words/u05-haus": {
+   "text": "das Haus",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "5e1a13bb60bc"
+  },
+  "words/u05-wohnung": {
+   "text": "die Wohnung",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "5eae0cc140cb"
+  },
+  "words/u05-zimmer": {
+   "text": "das Zimmer",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "2d160bb66afb"
+  },
+  "words/u05-kueche": {
+   "text": "die Küche",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "1e48edd8bc1e"
+  },
+  "words/u05-bad": {
+   "text": "das Bad",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c4f1febc9550"
+  },
+  "words/u05-bett": {
+   "text": "das Bett",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "bf9432c3b4ba"
+  },
+  "words/u05-tisch": {
+   "text": "der Tisch",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b53aafd3327d"
+  },
+  "words/u05-stuhl": {
+   "text": "der Stuhl",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "6d082c996935"
+  },
+  "words/u05-tuer": {
+   "text": "die Tür",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "822d04cb4b84"
+  },
+  "words/u05-fenster": {
+   "text": "das Fenster",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "0fd95ea78ee5"
+  },
+  "words/u05-lampe": {
+   "text": "die Lampe",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "fd129b316c7c"
+  },
+  "words/u05-schrank": {
+   "text": "der Schrank",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "0f661f95ebad"
+  },
+  "words/u05-schluessel": {
+   "text": "der Schlüssel",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "9c4553d5080e"
+  },
+  "words/u05-handy": {
+   "text": "das Handy",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "012c094b4918"
+  },
+  "words/u05-computer": {
+   "text": "der Computer",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "00394fdc832e"
+  },
+  "words/u05-tasse": {
+   "text": "die Tasse",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4e2d47820fef"
+  },
+  "words/u05-loeffel": {
+   "text": "der Löffel",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "88c62114bbb6"
+  },
+  "words/u05-schlafen": {
+   "text": "schlafen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "309d7b3e0309"
+  },
+  "words/u05-kochen": {
+   "text": "kochen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "37f24d618ae2"
+  },
+  "words/u05-putzen": {
+   "text": "putzen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b9a239289ea4"
+  },
+  "words/u05-oeffnen": {
+   "text": "öffnen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c69848f6a0a1"
+  },
+  "words/u05-schliessen": {
+   "text": "schließen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c53d6c084888"
+  },
+  "words/u05-gross": {
+   "text": "groß",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "a37fcbaf065d"
+  },
+  "words/u05-klein": {
+   "text": "klein",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "9b8ec5fc2737"
+  },
+  "words/u05-wo": {
+   "text": "wo",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "47637ac103c1"
+  },
+  "words/u06-stadt": {
+   "text": "die Stadt",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "8715ca1e1413"
+  },
+  "words/u06-strasse": {
+   "text": "die Straße",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "9fca69dabf66"
+  },
+  "words/u06-bahnhof": {
+   "text": "der Bahnhof",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "0b59b398456a"
+  },
+  "words/u06-zug": {
+   "text": "der Zug",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "bdeb2af99882"
+  },
+  "words/u06-bus": {
+   "text": "der Bus",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "74c534734b10"
+  },
+  "words/u06-auto": {
+   "text": "das Auto",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "777cf7a45069"
+  },
+  "words/u06-fahrrad": {
+   "text": "das Fahrrad",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "580efa18d707"
+  },
+  "words/u06-flugzeug": {
+   "text": "das Flugzeug",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "74a21f3c6e1b"
+  },
+  "words/u06-flughafen": {
+   "text": "der Flughafen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4b05f9b22e04"
+  },
+  "words/u06-haltestelle": {
+   "text": "die Haltestelle",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "493b53786b2e"
+  },
+  "words/u06-fahrkarte": {
+   "text": "die Fahrkarte",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e8805c91359a"
+  },
+  "words/u06-hotel": {
+   "text": "das Hotel",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "58d86d657551"
+  },
+  "words/u06-bank": {
+   "text": "die Bank",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c19a2802ab9e"
+  },
+  "words/u06-post": {
+   "text": "die Post",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b718c13afbfc"
+  },
+  "words/u06-park": {
+   "text": "der Park",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "3b84b89fc1a2"
+  },
+  "words/u06-karte": {
+   "text": "die Karte",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "7acbbe243111"
+  },
+  "words/u06-gehen": {
+   "text": "gehen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "942e7d35ce20"
+  },
+  "words/u06-fahren": {
+   "text": "fahren",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "2e58e4f5e074"
+  },
+  "words/u06-suchen": {
+   "text": "suchen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "2bce9eb20dc9"
+  },
+  "words/u06-links": {
+   "text": "links",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "90d17d2df14a"
+  },
+  "words/u06-rechts": {
+   "text": "rechts",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b9de9c8e3ddc"
+  },
+  "words/u06-geradeaus": {
+   "text": "geradeaus",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "00e22bf70797"
+  },
+  "words/u06-hier": {
+   "text": "hier",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ead9795429fe"
+  },
+  "words/u06-dort": {
+   "text": "dort",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4dec13be61df"
+  },
+  "words/u06-weit": {
+   "text": "weit",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ea03a5c95660"
+  },
+  "words/u07-supermarkt": {
+   "text": "der Supermarkt",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "36042ea1da08"
+  },
+  "words/u07-geschaeft": {
+   "text": "das Geschäft",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4acba4e840f6"
+  },
+  "words/u07-geld": {
+   "text": "das Geld",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "f89553ed2f1a"
+  },
+  "words/u07-preis": {
+   "text": "der Preis",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "87a3ea5a9abf"
+  },
+  "words/u07-tasche": {
+   "text": "die Tasche",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "1d7e46e5a8d0"
+  },
+  "words/u07-kleidung": {
+   "text": "die Kleidung",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4ec35aa76948"
+  },
+  "words/u07-hose": {
+   "text": "die Hose",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "7597f75b2413"
+  },
+  "words/u07-hemd": {
+   "text": "das Hemd",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "710888c3636d"
+  },
+  "words/u07-schuh": {
+   "text": "der Schuh",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ffb54eed4a2d"
+  },
+  "words/u07-jacke": {
+   "text": "die Jacke",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "9f0968922269"
+  },
+  "words/u07-kaufen": {
+   "text": "kaufen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ce39b0b095cd"
+  },
+  "words/u07-bezahlen": {
+   "text": "bezahlen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c47c2b15b118"
+  },
+  "words/u07-kosten": {
+   "text": "kosten",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "80576b519c3e"
+  },
+  "words/u07-brauchen": {
+   "text": "brauchen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ceb0a49d703b"
+  },
+  "words/u07-teuer": {
+   "text": "teuer",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e7520d1cfeeb"
+  },
+  "words/u07-billig": {
+   "text": "billig",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "7f38e0aabc1d"
+  },
+  "words/u07-neu": {
+   "text": "neu",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "04459f42365b"
+  },
+  "words/u07-farbe": {
+   "text": "die Farbe",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "dcf735416177"
+  },
+  "words/u07-rot": {
+   "text": "rot",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "843ee04e03ba"
+  },
+  "words/u07-blau": {
+   "text": "blau",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "30066b129eff"
+  },
+  "words/u07-gruen": {
+   "text": "grün",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "1fcce3014cc8"
+  },
+  "words/u07-gelb": {
+   "text": "gelb",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "3029bf801318"
+  },
+  "words/u07-schwarz": {
+   "text": "schwarz",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "a5d9067ee13a"
+  },
+  "words/u07-weiss": {
+   "text": "weiß",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "321974f6e4da"
+  },
+  "words/u07-wie-viel": {
+   "text": "wie viel",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4d23430ab27c"
+  },
+  "words/u08-kopf": {
+   "text": "der Kopf",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "5f27ea102d0c"
+  },
+  "words/u08-auge": {
+   "text": "das Auge",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "6f175800e169"
+  },
+  "words/u08-ohr": {
+   "text": "das Ohr",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "f560f49c0466"
+  },
+  "words/u08-mund": {
+   "text": "der Mund",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "bc618eb42766"
+  },
+  "words/u08-nase": {
+   "text": "die Nase",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "3bf110be76c4"
+  },
+  "words/u08-hand": {
+   "text": "die Hand",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "f717b55a1f62"
+  },
+  "words/u08-arm": {
+   "text": "der Arm",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "db9e16b686b0"
+  },
+  "words/u08-bein": {
+   "text": "das Bein",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e1c9b66f2f26"
+  },
+  "words/u08-fuss": {
+   "text": "der Fuß",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "97b5f1e8d4a7"
+  },
+  "words/u08-herz": {
+   "text": "das Herz",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "035065d693d6"
+  },
+  "words/u08-arzt": {
+   "text": "der Arzt",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "aa356a615046"
+  },
+  "words/u08-apotheke": {
+   "text": "die Apotheke",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "5a432b45ff8b"
+  },
+  "words/u08-krankenhaus": {
+   "text": "das Krankenhaus",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "51faf31fc58b"
+  },
+  "words/u08-medikament": {
+   "text": "das Medikament",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "422066c82f62"
+  },
+  "words/u08-schmerz": {
+   "text": "der Schmerz",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "253d0c6b98f1"
+  },
+  "words/u08-hilfe": {
+   "text": "die Hilfe",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "bd61e2a3bcfa"
+  },
+  "words/u08-angst": {
+   "text": "die Angst",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "cb41a7f5c190"
+  },
+  "words/u08-helfen": {
+   "text": "helfen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "3c4f42245827"
+  },
+  "words/u08-fuehlen": {
+   "text": "fühlen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "230ef924dc03"
+  },
+  "words/u08-krank": {
+   "text": "krank",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "04158c053b19"
+  },
+  "words/u08-gesund": {
+   "text": "gesund",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "64158b782700"
+  },
+  "words/u08-muede": {
+   "text": "müde",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "7caaee5e6330"
+  },
+  "words/u08-gluecklich": {
+   "text": "glücklich",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "1ba571bc0fd8"
+  },
+  "words/u08-traurig": {
+   "text": "traurig",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "1fb4da3b7278"
+  },
+  "words/u08-schlecht": {
+   "text": "schlecht",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c586e12d6ef3"
+  },
+  "words/u09-wetter": {
+   "text": "das Wetter",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "18168304822a"
+  },
+  "words/u09-sonne": {
+   "text": "die Sonne",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "be3a547f1c82"
+  },
+  "words/u09-regen": {
+   "text": "der Regen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "8927cf2ec0a3"
+  },
+  "words/u09-schnee": {
+   "text": "der Schnee",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "3697b065a8a9"
+  },
+  "words/u09-wind": {
+   "text": "der Wind",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "35ef0fc5e12c"
+  },
+  "words/u09-himmel": {
+   "text": "der Himmel",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "bac8e1438bd4"
+  },
+  "words/u09-baum": {
+   "text": "der Baum",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "9dc8e5ad678a"
+  },
+  "words/u09-blume": {
+   "text": "die Blume",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "20a7316f210e"
+  },
+  "words/u09-berg": {
+   "text": "der Berg",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b54e3b0fef1c"
+  },
+  "words/u09-meer": {
+   "text": "das Meer",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "8d53d0ca0293"
+  },
+  "words/u09-fluss": {
+   "text": "der Fluss",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "406535d38444"
+  },
+  "words/u09-hund": {
+   "text": "der Hund",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "5336d6cfe56d"
+  },
+  "words/u09-katze": {
+   "text": "die Katze",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "cb673fba5a41"
+  },
+  "words/u09-vogel": {
+   "text": "der Vogel",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "d8765c9ec441"
+  },
+  "words/u09-fruehling": {
+   "text": "der Frühling",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "063e0d66e338"
+  },
+  "words/u09-sommer": {
+   "text": "der Sommer",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c47d1f1e64ab"
+  },
+  "words/u09-herbst": {
+   "text": "der Herbst",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "10c9ee5150ed"
+  },
+  "words/u09-winter": {
+   "text": "der Winter",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "9a0f7b47f648"
+  },
+  "words/u09-warm": {
+   "text": "warm",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e4d0884d4e15"
+  },
+  "words/u09-kalt": {
+   "text": "kalt",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "07111371c63e"
+  },
+  "words/u09-schoen": {
+   "text": "schön",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b45604ad5c72"
+  },
+  "words/u09-regnen": {
+   "text": "regnen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "68893f1635e4"
+  },
+  "words/u09-scheinen": {
+   "text": "scheinen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "46ed9d45ed82"
+  },
+  "words/u09-draussen": {
+   "text": "draußen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "a5afd28f5cfa"
+  },
+  "words/u09-immer": {
+   "text": "immer",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "0a427de2b63f"
+  },
+  "words/u10-machen": {
+   "text": "machen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "8a8ae340c633"
+  },
+  "words/u10-sehen": {
+   "text": "sehen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "7714e1a67523"
+  },
+  "words/u10-hoeren": {
+   "text": "hören",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "8a87072385af"
+  },
+  "words/u10-sagen": {
+   "text": "sagen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "7d5a81b87bdd"
+  },
+  "words/u10-fragen": {
+   "text": "fragen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "75f6fe00c8ae"
+  },
+  "words/u10-antworten": {
+   "text": "antworten",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "3fc1a2d91689"
+  },
+  "words/u10-geben": {
+   "text": "geben",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "74a5c1a03e53"
+  },
+  "words/u10-nehmen": {
+   "text": "nehmen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e457edbd02dc"
+  },
+  "words/u10-finden": {
+   "text": "finden",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "86e31393af94"
+  },
+  "words/u10-bringen": {
+   "text": "bringen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "046dcc495115"
+  },
+  "words/u10-bekommen": {
+   "text": "bekommen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "69a48f1bbab1"
+  },
+  "words/u10-warten": {
+   "text": "warten",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "a80bd5b46079"
+  },
+  "words/u10-beginnen": {
+   "text": "beginnen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4cf4b9722b36"
+  },
+  "words/u10-aufstehen": {
+   "text": "aufstehen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "0785f4268b63"
+  },
+  "words/u10-arbeiten": {
+   "text": "arbeiten",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ff9c21b4901e"
+  },
+  "words/u10-spielen": {
+   "text": "spielen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "28073755889d"
+  },
+  "words/u10-lesen": {
+   "text": "lesen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "98edeaab217a"
+  },
+  "words/u10-schreiben": {
+   "text": "schreiben",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "27b902b8d408"
+  },
+  "words/u10-denken": {
+   "text": "denken",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "1062bd42afe5"
+  },
+  "words/u10-wissen": {
+   "text": "wissen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "139122b1807d"
+  },
+  "words/u10-koennen": {
+   "text": "können",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "0710163ee817"
+  },
+  "words/u10-muessen": {
+   "text": "müssen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "3096d533b9dc"
+  },
+  "words/u10-wollen": {
+   "text": "wollen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "13777b2cae27"
+  },
+  "words/u10-moechten": {
+   "text": "möchten",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b0a5aaec0e25"
+  },
+  "words/u10-duerfen": {
+   "text": "dürfen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "55c6b0d73ff7"
+  },
+  "words/u11-und": {
+   "text": "und",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "3d061825e953"
+  },
+  "words/u11-oder": {
+   "text": "oder",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "21fc336b2307"
+  },
+  "words/u11-aber": {
+   "text": "aber",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b221bf96015e"
+  },
+  "words/u11-weil": {
+   "text": "weil",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "62b85d11a6b5"
+  },
+  "words/u11-wenn": {
+   "text": "wenn",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "73173e020178"
+  },
+  "words/u11-dass": {
+   "text": "dass",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "dad066b6fa29"
+  },
+  "words/u11-nicht": {
+   "text": "nicht",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "2f6ab07147b6"
+  },
+  "words/u11-kein": {
+   "text": "kein",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ef2a040769d8"
+  },
+  "words/u11-auch": {
+   "text": "auch",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b48d3fdc078d"
+  },
+  "words/u11-nur": {
+   "text": "nur",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "fa374cd6a0fe"
+  },
+  "words/u11-sehr": {
+   "text": "sehr",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4a081af2aee3"
+  },
+  "words/u11-mit": {
+   "text": "mit",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "13672ba7d24e"
+  },
+  "words/u11-ohne": {
+   "text": "ohne",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "351cd771ac88"
+  },
+  "words/u11-fuer": {
+   "text": "für",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "5c7544de204a"
+  },
+  "words/u11-in": {
+   "text": "in",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c79844b75b9c"
+  },
+  "words/u11-auf": {
+   "text": "auf",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "a82a0c2ca0d5"
+  },
+  "words/u11-unter": {
+   "text": "unter",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "338f650f1218"
+  },
+  "words/u11-vor": {
+   "text": "vor",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c725dbf69625"
+  },
+  "words/u11-nach": {
+   "text": "nach",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b8f70762348b"
+  },
+  "words/u11-zwischen": {
+   "text": "zwischen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "a28de876f66c"
+  },
+  "words/u11-was": {
+   "text": "was",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e7627203dabf"
+  },
+  "words/u11-warum": {
+   "text": "warum",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "f5d5e075967a"
+  },
+  "words/u11-viel": {
+   "text": "viel",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "21fbbf170df1"
+  },
+  "words/u11-wenig": {
+   "text": "wenig",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4e7b456ab4db"
+  },
+  "words/u11-etwas": {
+   "text": "etwas",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "23e99db6b3b6"
+  },
+  "words/u12-universitaet": {
+   "text": "die Universität",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "d5217342eedb"
+  },
+  "words/u12-student": {
+   "text": "der Student",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "907b7b7ba73e"
+  },
+  "words/u12-studentin": {
+   "text": "die Studentin",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "1e7c820f4581"
+  },
+  "words/u12-professor": {
+   "text": "der Professor",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "94d62f38ef31"
+  },
+  "words/u12-vorlesung": {
+   "text": "die Vorlesung",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "33c3f141a1db"
+  },
+  "words/u12-seminar": {
+   "text": "das Seminar",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "fde8a21b037e"
+  },
+  "words/u12-bibliothek": {
+   "text": "die Bibliothek",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b8dd36e223d6"
+  },
+  "words/u12-buch": {
+   "text": "das Buch",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "3b463ac3872b"
+  },
+  "words/u12-wort": {
+   "text": "das Wort",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "627fe5731512"
+  },
+  "words/u12-sprache": {
+   "text": "die Sprache",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ff0cec3372ad"
+  },
+  "words/u12-frage": {
+   "text": "die Frage",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "003f29508cb0"
+  },
+  "words/u12-antwort": {
+   "text": "die Antwort",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "9bc1c4aaa69a"
+  },
+  "words/u12-pruefung": {
+   "text": "die Prüfung",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "3089bc7dc691"
+  },
+  "words/u12-ergebnis": {
+   "text": "das Ergebnis",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "14eb572fba51"
+  },
+  "words/u12-beispiel": {
+   "text": "das Beispiel",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "586c8e2428cb"
+  },
+  "words/u12-forschung": {
+   "text": "die Forschung",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "107ba665a1fe"
+  },
+  "words/u12-wissenschaft": {
+   "text": "die Wissenschaft",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "f56884ccf03e"
+  },
+  "words/u12-thema": {
+   "text": "das Thema",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "8a7bf8ad0274"
+  },
+  "words/u12-text": {
+   "text": "der Text",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "8a592c5ee1f3"
+  },
+  "words/u12-unterschied": {
+   "text": "der Unterschied",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "717ce1e216ae"
+  },
+  "words/u12-studieren": {
+   "text": "studieren",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "29c1c64daaab"
+  },
+  "words/u12-lernen": {
+   "text": "lernen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "f36f4d7f5a8d"
+  },
+  "words/u12-erklaeren": {
+   "text": "erklären",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "9b2e1997d0b5"
+  },
+  "words/u12-vergleichen": {
+   "text": "vergleichen",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e7df6cabdfde"
+  },
+  "words/u12-wichtig": {
+   "text": "wichtig",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c7ebfa13e711"
+  },
+  "sentences/u01-hallo": {
+   "text": "Hallo, wie heißt du?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ebdb9c82ef56"
+  },
+  "sentences/u01-guten-morgen": {
+   "text": "Guten Morgen! Gut geschlafen?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "43af013c40aa"
+  },
+  "sentences/u01-guten-tag": {
+   "text": "Guten Tag, ich heiße Anna.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "5351e19170d9"
+  },
+  "sentences/u01-guten-abend": {
+   "text": "Guten Abend! Woher kommen Sie?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c714a7cd54c3"
+  },
+  "sentences/u01-gute-nacht": {
+   "text": "Gute Nacht, bis morgen!",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "052fb9737a62"
+  },
+  "sentences/u01-tschuess": {
+   "text": "Tschüss, bis morgen!",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "8aee3a74a872"
+  },
+  "sentences/u01-auf-wiedersehen": {
+   "text": "Auf Wiedersehen und einen schönen Tag!",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "dc4346ee0ae5"
+  },
+  "sentences/u01-bitte": {
+   "text": "Ein Wasser, bitte.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "3905700fcc4d"
+  },
+  "sentences/u01-danke": {
+   "text": "Danke, sehr gut!",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "56e35f8be75f"
+  },
+  "sentences/u01-entschuldigung": {
+   "text": "Entschuldigung, sprechen Sie Englisch?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e52e12677a24"
+  },
+  "sentences/u01-ja": {
+   "text": "Ja, ich spreche Englisch.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "a76807711b95"
+  },
+  "sentences/u01-nein": {
+   "text": "Nein, danke.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "634cbda39d1b"
+  },
+  "sentences/u01-vielleicht": {
+   "text": "Vielleicht komme ich morgen.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b09a3a0c0853"
+  },
+  "sentences/u01-ich": {
+   "text": "Ich verstehe das nicht.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ac8869d8b2ef"
+  },
+  "sentences/u01-du": {
+   "text": "Sprichst du Deutsch?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "0c7c460bfc18"
+  },
+  "sentences/u01-sie-formal": {
+   "text": "Kommen Sie aus England?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "3184495fbe59"
+  },
+  "sentences/u01-heissen": {
+   "text": "Wie heißen Sie?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "eba2edd700d2"
+  },
+  "sentences/u01-name": {
+   "text": "Mein Name ist Tom.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "318416d4e838"
+  },
+  "sentences/u01-sein": {
+   "text": "Ich bin müde.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "5027786f4c29"
+  },
+  "sentences/u01-kommen": {
+   "text": "Ich komme aus Spanien.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "83dd0c7347e7"
+  },
+  "sentences/u01-sprechen": {
+   "text": "Wir sprechen Deutsch.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "154292e82381"
+  },
+  "sentences/u01-verstehen": {
+   "text": "Verstehen Sie mich?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "1af620f4cded"
+  },
+  "sentences/u01-woher": {
+   "text": "Woher kommst du?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "f3910544480c"
+  },
+  "sentences/u01-wie": {
+   "text": "Wie ist dein Name?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "5abe495dcbfa"
+  },
+  "sentences/u01-gut": {
+   "text": "Das Essen ist gut.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "97bd50fc8fb2"
+  },
+  "sentences/u02-familie": {
+   "text": "Meine Familie ist groß.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "5047fd758461"
+  },
+  "sentences/u02-mutter": {
+   "text": "Meine Mutter heißt Anna.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "04d2d0842db6"
+  },
+  "sentences/u02-vater": {
+   "text": "Mein Vater kommt morgen.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "56a6b6938575"
+  },
+  "sentences/u02-eltern": {
+   "text": "Meine Eltern wohnen in Berlin.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c2472fd430e8"
+  },
+  "sentences/u02-bruder": {
+   "text": "Mein Bruder ist zehn.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4bf5ed1e182c"
+  },
+  "sentences/u02-schwester": {
+   "text": "Hast du eine Schwester?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "f6555fdf9d0a"
+  },
+  "sentences/u02-kind": {
+   "text": "Das Kind ist jung.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e318204ddc75"
+  },
+  "sentences/u02-sohn": {
+   "text": "Ihr Sohn heißt Paul.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "0a482f96c7a1"
+  },
+  "sentences/u02-tochter": {
+   "text": "Unsere Tochter lernt Deutsch.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "d9916315959f"
+  },
+  "sentences/u02-frau": {
+   "text": "Die Frau spricht Englisch.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "60268c315b60"
+  },
+  "sentences/u02-mann": {
+   "text": "Der Mann ist mein Vater.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "8d67a628ac85"
+  },
+  "sentences/u02-freund": {
+   "text": "Er ist mein Freund.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c9b45f547761"
+  },
+  "sentences/u02-freundin": {
+   "text": "Meine Freundin kommt aus Wien.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "6b117651bbe5"
+  },
+  "sentences/u02-baby": {
+   "text": "Das Baby schläft.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ee18a5a025eb"
+  },
+  "sentences/u02-mensch": {
+   "text": "Jeder Mensch braucht Freunde.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "7466f9409163"
+  },
+  "sentences/u02-nachbar": {
+   "text": "Unser Nachbar ist sehr nett.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "054a05450dcb"
+  },
+  "sentences/u02-er": {
+   "text": "Er heißt Tom.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "879e70157e1b"
+  },
+  "sentences/u02-sie": {
+   "text": "Sie kommt aus Köln.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "bc5819da3824"
+  },
+  "sentences/u02-wir": {
+   "text": "Wir haben ein Kind.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "19b662ee10d2"
+  },
+  "sentences/u02-haben": {
+   "text": "Ich habe zwei Brüder.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4e512e8cd905"
+  },
+  "sentences/u02-lieben": {
+   "text": "Ich liebe meine Familie.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "09c60c8b64ed"
+  },
+  "sentences/u02-wohnen": {
+   "text": "Wo wohnst du?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "566c165462c3"
+  },
+  "sentences/u02-jung": {
+   "text": "Meine Mutter ist noch jung.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "30cf3bd81eb9"
+  },
+  "sentences/u02-alt": {
+   "text": "Wie alt bist du?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "6f92812ab9dd"
+  },
+  "sentences/u02-wer": {
+   "text": "Wer ist das?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "46f73e8d18a1"
+  },
+  "sentences/u03-eins": {
+   "text": "Ich habe nur eins.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ef981fc7e1f5"
+  },
+  "sentences/u03-zwei": {
+   "text": "Wir haben zwei Kinder.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "7f7312a2a0c0"
+  },
+  "sentences/u03-drei": {
+   "text": "Er hat drei Schwestern.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e3cc296572d2"
+  },
+  "sentences/u03-vier": {
+   "text": "Das Kind ist vier.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "0f027d33601d"
+  },
+  "sentences/u03-fuenf": {
+   "text": "Ich komme um fünf.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4999a27703ad"
+  },
+  "sentences/u03-sechs": {
+   "text": "Es ist sechs Uhr.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "a58625f98af1"
+  },
+  "sentences/u03-sieben": {
+   "text": "Die Woche hat sieben Tage.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "53244190c0a5"
+  },
+  "sentences/u03-acht": {
+   "text": "Ich schlafe acht Stunden.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "71f933b5e1d4"
+  },
+  "sentences/u03-neun": {
+   "text": "Mein Sohn ist neun.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "6c711437a501"
+  },
+  "sentences/u03-zehn": {
+   "text": "Warte zehn Minuten.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b33d35c504ed"
+  },
+  "sentences/u03-zwanzig": {
+   "text": "Sie ist zwanzig Jahre alt.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "3f9ef44674f0"
+  },
+  "sentences/u03-hundert": {
+   "text": "Das Buch hat hundert Seiten.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "0028e2aba31b"
+  },
+  "sentences/u03-zahl": {
+   "text": "Sieben ist eine schöne Zahl.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c8eec8820941"
+  },
+  "sentences/u03-uhr": {
+   "text": "Wie viel Uhr ist es?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "bc8919e3528b"
+  },
+  "sentences/u03-stunde": {
+   "text": "Ich komme in einer Stunde.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "f12e3fde58be"
+  },
+  "sentences/u03-minute": {
+   "text": "Eine Minute, bitte!",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "73792fbc7ec1"
+  },
+  "sentences/u03-tag": {
+   "text": "Heute ist ein schöner Tag.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "dbe158d4d7ce"
+  },
+  "sentences/u03-woche": {
+   "text": "Ich lerne jede Woche Deutsch.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "a4b9231dc799"
+  },
+  "sentences/u03-monat": {
+   "text": "Der Januar ist ein Monat.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "19e933abd5f4"
+  },
+  "sentences/u03-jahr": {
+   "text": "Das neue Jahr beginnt bald.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "d7e623d4e78b"
+  },
+  "sentences/u03-heute": {
+   "text": "Was machst du heute?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "90187149530e"
+  },
+  "sentences/u03-morgen": {
+   "text": "Bis morgen!",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "87bfd3163060"
+  },
+  "sentences/u03-gestern": {
+   "text": "Gestern war ich krank.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b84ad36f6879"
+  },
+  "sentences/u03-jetzt": {
+   "text": "Ich muss jetzt gehen.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "d800910600bc"
+  },
+  "sentences/u03-wann": {
+   "text": "Wann kommst du?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "479895d3eca7"
+  },
+  "sentences/u04-brot": {
+   "text": "Ich esse Brot zum Frühstück.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "838a003d7494"
+  },
+  "sentences/u04-wasser": {
+   "text": "Ein Glas Wasser, bitte.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "2c2b132eae3b"
+  },
+  "sentences/u04-kaffee": {
+   "text": "Möchtest du einen Kaffee?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b5db1caabe9a"
+  },
+  "sentences/u04-tee": {
+   "text": "Der Tee ist heiß.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "bfb7ec89b72f"
+  },
+  "sentences/u04-milch": {
+   "text": "Ich trinke Kaffee mit Milch.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ca5615009bab"
+  },
+  "sentences/u04-kaese": {
+   "text": "Der Käse ist sehr gut.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b8764cd60743"
+  },
+  "sentences/u04-ei": {
+   "text": "Ich möchte ein Ei.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "7dd9cb807ac7"
+  },
+  "sentences/u04-apfel": {
+   "text": "Ich esse einen Apfel.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4530e0ddbab1"
+  },
+  "sentences/u04-obst": {
+   "text": "Obst ist gesund.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "98649e33c0f2"
+  },
+  "sentences/u04-gemuese": {
+   "text": "Ich kaufe Gemüse.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "3252a72d198e"
+  },
+  "sentences/u04-kartoffel": {
+   "text": "Die Suppe hat Kartoffeln.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "18059034f094"
+  },
+  "sentences/u04-fleisch": {
+   "text": "Ich esse kein Fleisch.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4600a31a4f95"
+  },
+  "sentences/u04-fisch": {
+   "text": "Freitags essen wir Fisch.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "7a426e0d4632"
+  },
+  "sentences/u04-suppe": {
+   "text": "Die Suppe ist heiß.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ac43d8eaa54b"
+  },
+  "sentences/u04-kuchen": {
+   "text": "Der Kuchen ist lecker.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4e7bff661987"
+  },
+  "sentences/u04-salz": {
+   "text": "Die Suppe braucht Salz.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "6cf44897f9ef"
+  },
+  "sentences/u04-zucker": {
+   "text": "Ich trinke Tee ohne Zucker.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "903be78a4e14"
+  },
+  "sentences/u04-fruehstueck": {
+   "text": "Das Frühstück ist um acht.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "53066d397b80"
+  },
+  "sentences/u04-restaurant": {
+   "text": "Das Restaurant ist sehr gut.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "db3f29b08b0b"
+  },
+  "sentences/u04-rechnung": {
+   "text": "Die Rechnung, bitte!",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "2b6800a46c3a"
+  },
+  "sentences/u04-essen": {
+   "text": "Wir essen um sieben.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e2c2e140760a"
+  },
+  "sentences/u04-trinken": {
+   "text": "Was möchtest du trinken?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "52641b11e834"
+  },
+  "sentences/u04-bestellen": {
+   "text": "Ich möchte eine Suppe bestellen.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "da03c1bcc180"
+  },
+  "sentences/u04-hunger": {
+   "text": "Ich habe Hunger.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "068d720166aa"
+  },
+  "sentences/u04-lecker": {
+   "text": "Das Brot ist lecker.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "437afabc8d7e"
+  },
+  "sentences/u05-haus": {
+   "text": "Unser Haus ist alt.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "26c5ad9eaaba"
+  },
+  "sentences/u05-wohnung": {
+   "text": "Die Wohnung ist klein.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "346eab3edff1"
+  },
+  "sentences/u05-zimmer": {
+   "text": "Mein Zimmer ist groß.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "a235124c2c53"
+  },
+  "sentences/u05-kueche": {
+   "text": "Ich koche in der Küche.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "cb2c49bbff0d"
+  },
+  "sentences/u05-bad": {
+   "text": "Das Bad ist sehr klein.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "d8d28f69598e"
+  },
+  "sentences/u05-bett": {
+   "text": "Das Kind ist im Bett.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "223986f870ee"
+  },
+  "sentences/u05-tisch": {
+   "text": "Das Brot ist auf dem Tisch.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "c0fccc579bf3"
+  },
+  "sentences/u05-stuhl": {
+   "text": "Der Stuhl ist neu.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ab628119f3d6"
+  },
+  "sentences/u05-tuer": {
+   "text": "Die Tür ist offen.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "dd3c7b380989"
+  },
+  "sentences/u05-fenster": {
+   "text": "Öffne bitte das Fenster.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "dc169c75465c"
+  },
+  "sentences/u05-lampe": {
+   "text": "Die Lampe ist kaputt.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "07f86d1f1e63"
+  },
+  "sentences/u05-schrank": {
+   "text": "Die Tasse ist im Schrank.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "05af411d54be"
+  },
+  "sentences/u05-schluessel": {
+   "text": "Wo ist mein Schlüssel?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "580a4f65c62f"
+  },
+  "sentences/u05-handy": {
+   "text": "Mein Handy ist neu.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "1af4b7701c2d"
+  },
+  "sentences/u05-computer": {
+   "text": "Ich arbeite am Computer.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "1fc5a5dcffc1"
+  },
+  "sentences/u05-tasse": {
+   "text": "Eine Tasse Tee, bitte.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "39a77793cfc7"
+  },
+  "sentences/u05-loeffel": {
+   "text": "Ich brauche einen Löffel.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "87d06a1d659d"
+  },
+  "sentences/u05-schlafen": {
+   "text": "Das Baby schläft jetzt.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "00a42bf4e695"
+  },
+  "sentences/u05-kochen": {
+   "text": "Er kocht eine Suppe.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b07243ebe02b"
+  },
+  "sentences/u05-putzen": {
+   "text": "Heute putze ich die Wohnung.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b0d1185007b2"
+  },
+  "sentences/u05-oeffnen": {
+   "text": "Ich öffne die Tür.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "a8bdea2d0026"
+  },
+  "sentences/u05-schliessen": {
+   "text": "Bitte schließen Sie das Fenster.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "f9477c4ef450"
+  },
+  "sentences/u05-gross": {
+   "text": "Das Haus ist sehr groß.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "891732c47d61"
+  },
+  "sentences/u05-klein": {
+   "text": "Die Küche ist klein.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "9aa6e6f15729"
+  },
+  "sentences/u05-wo": {
+   "text": "Wo ist das Bad?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "18028718ecba"
+  },
+  "sentences/u06-stadt": {
+   "text": "Die Stadt ist sehr schön.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "d9d4a19f6c7f"
+  },
+  "sentences/u06-strasse": {
+   "text": "Die Straße ist lang.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "d94065d561d5"
+  },
+  "sentences/u06-bahnhof": {
+   "text": "Wo ist der Bahnhof?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "7870f5271c1a"
+  },
+  "sentences/u06-zug": {
+   "text": "Der Zug kommt um acht.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "0fe58c653f44"
+  },
+  "sentences/u06-bus": {
+   "text": "Ich warte auf den Bus.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "303e04b905e0"
+  },
+  "sentences/u06-auto": {
+   "text": "Unser Auto ist alt.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e38dd5f69166"
+  },
+  "sentences/u06-fahrrad": {
+   "text": "Ich fahre mit dem Fahrrad.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b29f055daf26"
+  },
+  "sentences/u06-flugzeug": {
+   "text": "Das Flugzeug ist groß.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "8e856723f319"
+  },
+  "sentences/u06-flughafen": {
+   "text": "Wir fahren zum Flughafen.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "cfc9b0e5596b"
+  },
+  "sentences/u06-haltestelle": {
+   "text": "Die Haltestelle ist dort.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b5ca76ef0d0d"
+  },
+  "sentences/u06-fahrkarte": {
+   "text": "Ich brauche eine Fahrkarte.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "567716968cd8"
+  },
+  "sentences/u06-hotel": {
+   "text": "Das Hotel ist am Bahnhof.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "e4a9d426394b"
+  },
+  "sentences/u06-bank": {
+   "text": "Die Bank ist heute geschlossen.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "4cc4a6944acd"
+  },
+  "sentences/u06-post": {
+   "text": "Die Post ist links.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "45ea49106e6b"
+  },
+  "sentences/u06-park": {
+   "text": "Wir gehen in den Park.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "2d657e7f707d"
+  },
+  "sentences/u06-karte": {
+   "text": "Hast du eine Karte?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "740d80da659c"
+  },
+  "sentences/u06-gehen": {
+   "text": "Ich gehe nach Hause.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "83b96592f97a"
+  },
+  "sentences/u06-fahren": {
+   "text": "Wir fahren mit dem Bus.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "9408b7d5d66b"
+  },
+  "sentences/u06-suchen": {
+   "text": "Ich suche den Bahnhof.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "ae4d2712105a"
+  },
+  "sentences/u06-links": {
+   "text": "Gehen Sie links.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "01b3ca926f0c"
+  },
+  "sentences/u06-rechts": {
+   "text": "Die Bank ist rechts.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "775e6c007164"
+  },
+  "sentences/u06-geradeaus": {
+   "text": "Gehen Sie immer geradeaus.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "d07071217e04"
+  },
+  "sentences/u06-hier": {
+   "text": "Ich wohne hier.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "17dbab47097d"
+  },
+  "sentences/u06-dort": {
+   "text": "Der Park ist dort.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "5a587b5fbaf6"
+  },
+  "sentences/u06-weit": {
+   "text": "Ist der Flughafen weit?",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "3f977c0b63dc"
+  },
+  "sentences/u07-supermarkt": {
+   "text": "Der Supermarkt ist groß.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "b99030807d22"
+  },
+  "sentences/u07-geschaeft": {
+   "text": "Das Geschäft ist neu.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "f99e0166c462"
+  },
+  "sentences/u07-geld": {
+   "text": "Ich habe kein Geld.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "43d237513c72"
+  },
+  "sentences/u07-preis": {
+   "text": "Der Preis ist gut.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "35f468dcf607"
+  },
+  "sentences/u07-tasche": {
+   "text": "Die Tasche ist schwer.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "336e1ffe555d"
+  },
+  "sentences/u07-kleidung": {
+   "text": "Die Kleidung ist hier billig.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "a773878ebed6"
+  },
+  "sentences/u07-hose": {
+   "text": "Die Hose ist zu lang.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "2a58dbb68ea3"
+  },
+  "sentences/u07-hemd": {
+   "text": "Mein Hemd ist weiß.",
+   "voice": "TUKJhQmz3RPYBNAgC5A1",
+   "model": "eleven_v4",
+   "hash": "0f82185ab71e"
+  }
+ }
+}

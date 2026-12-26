@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Contact sheet</title>
+<style>body{font:13px system-ui;margin:12px;background:#ddd}body.dark{background:#1d1b19;color:#eee}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}figure{margin:0;text-align:center}img{width:100%}
+body.quiz figcaption{visibility:hidden}</style></head>
+<body><p>Unit <select id="u"></select> <label><input type="checkbox" id="q"> hide words</label> <label><input type="checkbox" id="d"> dark</label></p><main></main>
+<script>
+const sel = document.getElementById('u'), main = document.querySelector('main');
+const params = new URLSearchParams(location.search);
+for (let n = 1; n <= 12; n++) sel.add(new Option(n, n));
+sel.value = params.get('unit') || 1;
+async function show() {
+  const res = await fetch(`../data/unit-${sel.value.padStart(2, '0')}.json`);
+  if (!res.ok) { main.textContent = 'No data for this unit yet.'; return; }
+  main.replaceChildren(...(await res.json()).map((c) => {
+    const f = document.createElement('figure'), i = new Image(), t = document.createElement('figcaption');
+    i.src = `../img/${c.id}.svg`; t.textContent = c.speak; f.append(i, t); return f;
+  }));
+}
+sel.onchange = show;
+document.getElementById('q').onchange = (e) => document.body.classList.toggle('quiz', e.target.checked);
+document.getElementById('d').onchange = (e) => document.body.classList.toggle('dark', e.target.checked);
+show();
+</script></body></html>

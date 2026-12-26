@@ -1,0 +1,629 @@
+[
+ {
+  "id": "u02-familie",
+  "unit": 2,
+  "type": "noun",
+  "de": "Familie",
+  "article": "die",
+  "plural": "die Familien",
+  "en": "family",
+  "ipa": "faˈmiːli̯ə",
+  "say": "fa-MEE-lee-uh",
+  "sentence": {
+   "de": "Meine Familie ist groß.",
+   "en": "My family is big."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'family'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "Two parents and two children together under a heart",
+  "speak": "die Familie"
+ },
+ {
+  "id": "u02-mutter",
+  "unit": 2,
+  "type": "noun",
+  "de": "Mutter",
+  "article": "die",
+  "plural": "die Mütter",
+  "en": "mother",
+  "ipa": "ˈmʊtɐ",
+  "say": "MOOT-er",
+  "sentence": {
+   "de": "Meine Mutter heißt Anna.",
+   "en": "My mother is called Anna."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "'Mutter' and 'mother': German tt often matches English th."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A woman holding a baby",
+  "speak": "die Mutter"
+ },
+ {
+  "id": "u02-vater",
+  "unit": 2,
+  "type": "noun",
+  "de": "Vater",
+  "article": "der",
+  "plural": "die Väter",
+  "en": "father",
+  "ipa": "ˈfaːtɐ",
+  "say": "FAH-ter",
+  "sentence": {
+   "de": "Mein Vater kommt morgen.",
+   "en": "My father is coming tomorrow."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'father'. German v here sounds like f."
+  },
+  "family": [
+   "die Vaterschaft (fatherhood)",
+   "väterlich (fatherly)"
+  ],
+  "note": null,
+  "alt": "A man carrying a child on his shoulders",
+  "speak": "der Vater"
+ },
+ {
+  "id": "u02-eltern",
+  "unit": 2,
+  "type": "noun",
+  "de": "Eltern",
+  "article": "die",
+  "plural": null,
+  "en": "parents",
+  "ipa": "ˈɛltɐn",
+  "say": "EL-tern",
+  "sentence": {
+   "de": "Meine Eltern wohnen in Berlin.",
+   "en": "My parents live in Berlin."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "Related to 'älter' (older): the older ones."
+  },
+  "family": null,
+  "note": "Only used in the plural.",
+  "alt": "A mother and father highlighted beside their child",
+  "speak": "die Eltern"
+ },
+ {
+  "id": "u02-bruder",
+  "unit": 2,
+  "type": "noun",
+  "de": "Bruder",
+  "article": "der",
+  "plural": "die Brüder",
+  "en": "brother",
+  "ipa": "ˈbʁuːdɐ",
+  "say": "BROO-der",
+  "sentence": {
+   "de": "Mein Bruder ist zehn.",
+   "en": "My brother is ten."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'brother'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A girl and a highlighted boy of the same family",
+  "speak": "der Bruder"
+ },
+ {
+  "id": "u02-schwester",
+  "unit": 2,
+  "type": "noun",
+  "de": "Schwester",
+  "article": "die",
+  "plural": "die Schwestern",
+  "en": "sister",
+  "ipa": "ˈʃvɛstɐ",
+  "say": "SHVES-ter",
+  "sentence": {
+   "de": "Hast du eine Schwester?",
+   "en": "Do you have a sister?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'sister'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A boy and a highlighted girl of the same family",
+  "speak": "die Schwester"
+ },
+ {
+  "id": "u02-kind",
+  "unit": 2,
+  "type": "noun",
+  "de": "Kind",
+  "article": "das",
+  "plural": "die Kinder",
+  "en": "child",
+  "ipa": "kɪnt",
+  "say": "KINT",
+  "sentence": {
+   "de": "Das Kind ist jung.",
+   "en": "The child is young."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "As in 'kindergarten', a children's garden."
+  },
+  "family": [
+   "der Kindergarten (nursery school)",
+   "die Kindheit (childhood)"
+  ],
+  "note": null,
+  "alt": "A child playing with a balloon",
+  "speak": "das Kind"
+ },
+ {
+  "id": "u02-sohn",
+  "unit": 2,
+  "type": "noun",
+  "de": "Sohn",
+  "article": "der",
+  "plural": "die Söhne",
+  "en": "son",
+  "ipa": "zoːn",
+  "say": "ZOHN",
+  "sentence": {
+   "de": "Ihr Sohn heißt Paul.",
+   "en": "Her son is called Paul."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'son'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "Parents with their highlighted boy",
+  "speak": "der Sohn"
+ },
+ {
+  "id": "u02-tochter",
+  "unit": 2,
+  "type": "noun",
+  "de": "Tochter",
+  "article": "die",
+  "plural": "die Töchter",
+  "en": "daughter",
+  "ipa": "ˈtɔxtɐ",
+  "say": "TOKH-ter",
+  "sentence": {
+   "de": "Unsere Tochter lernt Deutsch.",
+   "en": "Our daughter is learning German."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'daughter'. The 'gh' was once a sound like this ch."
+  },
+  "family": null,
+  "note": null,
+  "alt": "Parents with their highlighted girl",
+  "speak": "die Tochter"
+ },
+ {
+  "id": "u02-frau",
+  "unit": 2,
+  "type": "noun",
+  "de": "Frau",
+  "article": "die",
+  "plural": "die Frauen",
+  "en": "woman; wife; Mrs",
+  "ipa": "fʁaʊ̯",
+  "say": "FROW",
+  "sentence": {
+   "de": "Die Frau spricht Englisch.",
+   "en": "The woman speaks English."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": "'Frau Weber' means 'Ms Weber'; 'meine Frau' means 'my wife'.",
+  "alt": "An adult woman",
+  "speak": "die Frau"
+ },
+ {
+  "id": "u02-mann",
+  "unit": 2,
+  "type": "noun",
+  "de": "Mann",
+  "article": "der",
+  "plural": "die Männer",
+  "en": "man; husband",
+  "ipa": "man",
+  "say": "MAHN",
+  "sentence": {
+   "de": "Der Mann ist mein Vater.",
+   "en": "The man is my father."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'man'."
+  },
+  "family": null,
+  "note": "'mein Mann' means 'my husband'.",
+  "alt": "An adult man with a beard",
+  "speak": "der Mann"
+ },
+ {
+  "id": "u02-freund",
+  "unit": 2,
+  "type": "noun",
+  "de": "Freund",
+  "article": "der",
+  "plural": "die Freunde",
+  "en": "friend (male); boyfriend",
+  "ipa": "fʁɔɪ̯nt",
+  "say": "FROYNT",
+  "sentence": {
+   "de": "Er ist mein Freund.",
+   "en": "He is my friend."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'friend'."
+  },
+  "family": [
+   "die Freundschaft (friendship)",
+   "freundlich (friendly)"
+  ],
+  "note": null,
+  "alt": "Two friends side by side, the man highlighted",
+  "speak": "der Freund"
+ },
+ {
+  "id": "u02-freundin",
+  "unit": 2,
+  "type": "noun",
+  "de": "Freundin",
+  "article": "die",
+  "plural": "die Freundinnen",
+  "en": "friend (female); girlfriend",
+  "ipa": "ˈfʁɔɪ̯ndɪn",
+  "say": "FROYN-din",
+  "sentence": {
+   "de": "Meine Freundin kommt aus Wien.",
+   "en": "My friend comes from Vienna."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": "Add -in to make the female form of many people words.",
+  "alt": "Two friends side by side, the woman highlighted",
+  "speak": "die Freundin"
+ },
+ {
+  "id": "u02-baby",
+  "unit": 2,
+  "type": "noun",
+  "de": "Baby",
+  "article": "das",
+  "plural": "die Babys",
+  "en": "baby",
+  "ipa": "ˈbeːbi",
+  "say": "BAY-bee",
+  "sentence": {
+   "de": "Das Baby schläft.",
+   "en": "The baby is sleeping."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Borrowed from English."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A baby in a cradle",
+  "speak": "das Baby"
+ },
+ {
+  "id": "u02-mensch",
+  "unit": 2,
+  "type": "noun",
+  "de": "Mensch",
+  "article": "der",
+  "plural": "die Menschen",
+  "en": "human being, person",
+  "ipa": "mɛnʃ",
+  "say": "MENSH",
+  "sentence": {
+   "de": "Jeder Mensch braucht Freunde.",
+   "en": "Every person needs friends."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": [
+   "die Menschheit (humankind)",
+   "menschlich (human)"
+  ],
+  "note": null,
+  "alt": "A human figure with arms and legs spread inside a circle",
+  "speak": "der Mensch"
+ },
+ {
+  "id": "u02-nachbar",
+  "unit": 2,
+  "type": "noun",
+  "de": "Nachbar",
+  "article": "der",
+  "plural": "die Nachbarn",
+  "en": "neighbour",
+  "ipa": "ˈnaxbaːɐ̯",
+  "say": "NAHKH-bar",
+  "sentence": {
+   "de": "Unser Nachbar ist sehr nett.",
+   "en": "Our neighbour is very nice."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to 'neighbour': both mean 'near dweller'."
+  },
+  "family": [
+   "die Nachbarschaft (neighbourhood)"
+  ],
+  "note": null,
+  "alt": "A man waving over the fence between two houses",
+  "speak": "der Nachbar"
+ },
+ {
+  "id": "u02-er",
+  "unit": 2,
+  "type": "pronoun",
+  "de": "er",
+  "article": null,
+  "plural": null,
+  "en": "he",
+  "ipa": "eːɐ̯",
+  "say": "AYR",
+  "sentence": {
+   "de": "Er heißt Tom.",
+   "en": "His name is Tom."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Sounds like English 'air'; it means 'he'."
+  },
+  "family": null,
+  "note": "Also 'it' for der-nouns.",
+  "alt": "A speaker pointing at a highlighted man",
+  "speak": "er"
+ },
+ {
+  "id": "u02-sie",
+  "unit": 2,
+  "type": "pronoun",
+  "de": "sie",
+  "article": null,
+  "plural": null,
+  "en": "she; they",
+  "ipa": "ziː",
+  "say": "ZEE",
+  "sentence": {
+   "de": "Sie kommt aus Köln.",
+   "en": "She comes from Cologne."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": "The verb shows which: sie ist (she is), sie sind (they are). Also 'it' for die-nouns.",
+  "alt": "A speaker pointing at a highlighted woman",
+  "speak": "sie"
+ },
+ {
+  "id": "u02-wir",
+  "unit": 2,
+  "type": "pronoun",
+  "de": "wir",
+  "article": null,
+  "plural": null,
+  "en": "we",
+  "ipa": "viːɐ̯",
+  "say": "VEER",
+  "sentence": {
+   "de": "Wir haben ein Kind.",
+   "en": "We have a child."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'we'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A group highlighted together, one pointing at themself",
+  "speak": "wir"
+ },
+ {
+  "id": "u02-haben",
+  "unit": 2,
+  "type": "verb",
+  "de": "haben",
+  "article": null,
+  "plural": null,
+  "en": "to have",
+  "ipa": "ˈhaːbn̩",
+  "say": "HAH-ben",
+  "sentence": {
+   "de": "Ich habe zwei Brüder.",
+   "en": "I have two brothers."
+  },
+  "forms": {
+   "ich": "ich habe",
+   "du": "du hast",
+   "er": "er/sie/es hat",
+   "perfekt": "hat gehabt",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'have'."
+  },
+  "family": null,
+  "note": "Irregular in 'du hast' and 'er hat'. Also used to form the Perfekt.",
+  "alt": "A person holding tightly on to a ball of their own",
+  "speak": "haben"
+ },
+ {
+  "id": "u02-lieben",
+  "unit": 2,
+  "type": "verb",
+  "de": "lieben",
+  "article": null,
+  "plural": null,
+  "en": "to love",
+  "ipa": "ˈliːbn̩",
+  "say": "LEE-ben",
+  "sentence": {
+   "de": "Ich liebe meine Familie.",
+   "en": "I love my family."
+  },
+  "forms": {
+   "ich": "ich liebe",
+   "du": "du liebst",
+   "er": "er/sie/es liebt",
+   "perfekt": "hat geliebt",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'love'."
+  },
+  "family": [
+   "die Liebe (love)",
+   "lieb (dear, kind)"
+  ],
+  "note": null,
+  "alt": "Two people with a big heart between them",
+  "speak": "lieben"
+ },
+ {
+  "id": "u02-wohnen",
+  "unit": 2,
+  "type": "verb",
+  "de": "wohnen",
+  "article": null,
+  "plural": null,
+  "en": "to live, reside",
+  "ipa": "ˈvoːnən",
+  "say": "VOH-nen",
+  "sentence": {
+   "de": "Wo wohnst du?",
+   "en": "Where do you live?"
+  },
+  "forms": {
+   "ich": "ich wohne",
+   "du": "du wohnst",
+   "er": "er/sie/es wohnt",
+   "perfekt": "hat gewohnt",
+   "separable": false
+  },
+  "bridge": null,
+  "family": [
+   "die Wohnung (flat)",
+   "das Wohnzimmer (living room)",
+   "der Bewohner (resident)"
+  ],
+  "note": "'wohnen' is where you live; 'leben' is to be alive.",
+  "alt": "A person at home inside a house",
+  "speak": "wohnen"
+ },
+ {
+  "id": "u02-jung",
+  "unit": 2,
+  "type": "adjective",
+  "de": "jung",
+  "article": null,
+  "plural": null,
+  "en": "young",
+  "ipa": "jʊŋ",
+  "say": "YOONG",
+  "sentence": {
+   "de": "Meine Mutter ist noch jung.",
+   "en": "My mother is still young."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'young'. German j sounds like y."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A highlighted child next to an old man",
+  "speak": "jung"
+ },
+ {
+  "id": "u02-alt",
+  "unit": 2,
+  "type": "adjective",
+  "de": "alt",
+  "article": null,
+  "plural": null,
+  "en": "old",
+  "ipa": "alt",
+  "say": "AHLT",
+  "sentence": {
+   "de": "Wie alt bist du?",
+   "en": "How old are you?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'old'."
+  },
+  "family": [
+   "das Alter (age)",
+   "die Eltern (parents)"
+  ],
+  "note": null,
+  "alt": "A highlighted old man with a stick next to a child",
+  "speak": "alt"
+ },
+ {
+  "id": "u02-wer",
+  "unit": 2,
+  "type": "pronoun",
+  "de": "wer",
+  "article": null,
+  "plural": null,
+  "en": "who",
+  "ipa": "veːɐ̯",
+  "say": "VAYR",
+  "sentence": {
+   "de": "Wer ist das?",
+   "en": "Who is that?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Looks like 'where', but means 'who'. 'Where' is 'wo'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A faceless figure with a question mark",
+  "speak": "wer"
+ }
+]

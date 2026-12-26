@@ -1,0 +1,638 @@
+[
+ {
+  "id": "u01-hallo",
+  "unit": 1,
+  "type": "phrase",
+  "de": "Hallo",
+  "article": null,
+  "plural": null,
+  "en": "hello",
+  "ipa": "ˈhalo",
+  "say": "HAH-loh",
+  "sentence": {
+   "de": "Hallo, wie heißt du?",
+   "en": "Hello, what's your name?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Looks and works like English 'hello'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A person waving in greeting",
+  "speak": "Hallo"
+ },
+ {
+  "id": "u01-guten-morgen",
+  "unit": 1,
+  "type": "phrase",
+  "de": "Guten Morgen",
+  "article": null,
+  "plural": null,
+  "en": "good morning",
+  "ipa": "ˌɡuːtn̩ ˈmɔʁɡn̩",
+  "say": "goo-ten MOR-gen",
+  "sentence": {
+   "de": "Guten Morgen! Gut geschlafen?",
+   "en": "Good morning! Did you sleep well?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "'gut' = good, 'Morgen' = morning."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A rooster crowing as the sun rises",
+  "speak": "Guten Morgen"
+ },
+ {
+  "id": "u01-guten-tag",
+  "unit": 1,
+  "type": "phrase",
+  "de": "Guten Tag",
+  "article": null,
+  "plural": null,
+  "en": "good day, hello",
+  "ipa": "ˌɡuːtn̩ ˈtaːk",
+  "say": "goo-ten TAHK",
+  "sentence": {
+   "de": "Guten Tag, ich heiße Anna.",
+   "en": "Hello, my name is Anna."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "'Tag' is related to English 'day'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "Two people greeting under a high midday sun",
+  "speak": "Guten Tag"
+ },
+ {
+  "id": "u01-guten-abend",
+  "unit": 1,
+  "type": "phrase",
+  "de": "Guten Abend",
+  "article": null,
+  "plural": null,
+  "en": "good evening",
+  "ipa": "ˌɡuːtn̩ ˈaːbn̩t",
+  "say": "goo-ten AH-bent",
+  "sentence": {
+   "de": "Guten Abend! Woher kommen Sie?",
+   "en": "Good evening! Where are you from?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "'Abend' is related to English 'eve', as in 'Christmas Eve'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "The sun setting beside a lit street lamp",
+  "speak": "Guten Abend"
+ },
+ {
+  "id": "u01-gute-nacht",
+  "unit": 1,
+  "type": "phrase",
+  "de": "Gute Nacht",
+  "article": null,
+  "plural": null,
+  "en": "good night",
+  "ipa": "ˌɡuːtə ˈnaxt",
+  "say": "goo-tuh NAHKHT",
+  "sentence": {
+   "de": "Gute Nacht, bis morgen!",
+   "en": "Good night, see you tomorrow!"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "'Nacht' and 'night' are the same old word."
+  },
+  "family": null,
+  "note": "Said when someone is going to bed. It is 'Gute', not 'Guten', because Nacht is feminine.",
+  "alt": "A person asleep in bed under the moon and stars",
+  "speak": "Gute Nacht"
+ },
+ {
+  "id": "u01-tschuess",
+  "unit": 1,
+  "type": "phrase",
+  "de": "Tschüss",
+  "article": null,
+  "plural": null,
+  "en": "bye",
+  "ipa": "tʃʏs",
+  "say": "CHUES",
+  "sentence": {
+   "de": "Tschüss, bis morgen!",
+   "en": "Bye, see you tomorrow!"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "Say 'choose' with tightly rounded lips and cut it short."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A person with a backpack walking off and waving",
+  "speak": "Tschüss"
+ },
+ {
+  "id": "u01-auf-wiedersehen",
+  "unit": 1,
+  "type": "phrase",
+  "de": "Auf Wiedersehen",
+  "article": null,
+  "plural": null,
+  "en": "goodbye (formal)",
+  "ipa": "aʊ̯f ˈviːdɐˌzeːən",
+  "say": "owf VEE-der-zay-en",
+  "sentence": {
+   "de": "Auf Wiedersehen und einen schönen Tag!",
+   "en": "Goodbye and have a nice day!"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "wieder = again, sehen = see: 'until we see again'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A person in a hat with a briefcase saying a formal goodbye",
+  "speak": "Auf Wiedersehen"
+ },
+ {
+  "id": "u01-bitte",
+  "unit": 1,
+  "type": "phrase",
+  "de": "bitte",
+  "article": null,
+  "plural": null,
+  "en": "please; you're welcome",
+  "ipa": "ˈbɪtə",
+  "say": "BIT-uh",
+  "sentence": {
+   "de": "Ein Wasser, bitte.",
+   "en": "A water, please."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": "Also means 'here you are' and, as a question, 'pardon?'.",
+  "alt": "One hand politely offering a cup to another",
+  "speak": "bitte"
+ },
+ {
+  "id": "u01-danke",
+  "unit": 1,
+  "type": "phrase",
+  "de": "danke",
+  "article": null,
+  "plural": null,
+  "en": "thank you",
+  "ipa": "ˈdaŋkə",
+  "say": "DAHNG-kuh",
+  "sentence": {
+   "de": "Danke, sehr gut!",
+   "en": "Thanks, very good!"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "German d often matches English th: danke, thank."
+  },
+  "family": [
+   "der Dank (thanks)",
+   "danken (to thank)",
+   "dankbar (grateful)"
+  ],
+  "note": null,
+  "alt": "A happy person receiving a present",
+  "speak": "danke"
+ },
+ {
+  "id": "u01-entschuldigung",
+  "unit": 1,
+  "type": "phrase",
+  "de": "Entschuldigung",
+  "article": null,
+  "plural": null,
+  "en": "excuse me; sorry",
+  "ipa": "ɛntˈʃʊldɪɡʊŋ",
+  "say": "ent-SHOOL-di-goong",
+  "sentence": {
+   "de": "Entschuldigung, sprechen Sie Englisch?",
+   "en": "Excuse me, do you speak English?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "Inside is 'Schuld' (guilt, debt): you ask to have it taken off you."
+  },
+  "family": [
+   "entschuldigen (to excuse)",
+   "die Schuld (guilt, debt)"
+  ],
+  "note": null,
+  "alt": "A person who has spilled a drink, apologising",
+  "speak": "Entschuldigung"
+ },
+ {
+  "id": "u01-ja",
+  "unit": 1,
+  "type": "phrase",
+  "de": "ja",
+  "article": null,
+  "plural": null,
+  "en": "yes",
+  "ipa": "jaː",
+  "say": "YAH",
+  "sentence": {
+   "de": "Ja, ich spreche Englisch.",
+   "en": "Yes, I speak English."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Like English 'yeah'. German j sounds like English y."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A smiling face beside a large tick",
+  "speak": "ja"
+ },
+ {
+  "id": "u01-nein",
+  "unit": 1,
+  "type": "phrase",
+  "de": "nein",
+  "article": null,
+  "plural": null,
+  "en": "no",
+  "ipa": "naɪ̯n",
+  "say": "NAIN",
+  "sentence": {
+   "de": "Nein, danke.",
+   "en": "No, thank you."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Sounds like English 'nine', but it means 'no'. Nine is 'neun'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A face shaking its head beside a large cross",
+  "speak": "nein"
+ },
+ {
+  "id": "u01-vielleicht",
+  "unit": 1,
+  "type": "adverb",
+  "de": "vielleicht",
+  "article": null,
+  "plural": null,
+  "en": "maybe, perhaps",
+  "ipa": "fiˈlaɪ̯çt",
+  "say": "fee-LAIHYT",
+  "sentence": {
+   "de": "Vielleicht komme ich morgen.",
+   "en": "Maybe I'll come tomorrow."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A person shrugging between a tick and a cross",
+  "speak": "vielleicht"
+ },
+ {
+  "id": "u01-ich",
+  "unit": 1,
+  "type": "pronoun",
+  "de": "ich",
+  "article": null,
+  "plural": null,
+  "en": "I",
+  "ipa": "ɪç",
+  "say": "IHY",
+  "sentence": {
+   "de": "Ich verstehe das nicht.",
+   "en": "I don't understand that."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Old relative of English 'I'."
+  },
+  "family": null,
+  "note": "Only capitalised at the start of a sentence.",
+  "alt": "A person pointing at themself",
+  "speak": "ich"
+ },
+ {
+  "id": "u01-du",
+  "unit": 1,
+  "type": "pronoun",
+  "de": "du",
+  "article": null,
+  "plural": null,
+  "en": "you (informal, one person)",
+  "ipa": "duː",
+  "say": "DOO",
+  "sentence": {
+   "de": "Sprichst du Deutsch?",
+   "en": "Do you speak German?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Same word as old English 'thou'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "One person pointing at a friend, who is highlighted",
+  "speak": "du"
+ },
+ {
+  "id": "u01-sie-formal",
+  "unit": 1,
+  "type": "pronoun",
+  "de": "Sie",
+  "article": null,
+  "plural": null,
+  "en": "you (formal)",
+  "ipa": "ziː",
+  "say": "ZEE",
+  "sentence": {
+   "de": "Kommen Sie aus England?",
+   "en": "Are you from England?"
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": "Always capitalised. Lower-case 'sie' means 'she' or 'they'.",
+  "alt": "A handshake with a highlighted person in a suit and tie",
+  "speak": "Sie"
+ },
+ {
+  "id": "u01-heissen",
+  "unit": 1,
+  "type": "verb",
+  "de": "heißen",
+  "article": null,
+  "plural": null,
+  "en": "to be called",
+  "ipa": "ˈhaɪ̯sn̩",
+  "say": "HAI-sen",
+  "sentence": {
+   "de": "Wie heißen Sie?",
+   "en": "What is your name?"
+  },
+  "forms": {
+   "ich": "ich heiße",
+   "du": "du heißt",
+   "er": "er/sie/es heißt",
+   "perfekt": "hat geheißen",
+   "separable": false
+  },
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A person pointing to the name badge they wear",
+  "speak": "heißen"
+ },
+ {
+  "id": "u01-name",
+  "unit": 1,
+  "type": "noun",
+  "de": "Name",
+  "article": "der",
+  "plural": "die Namen",
+  "en": "name",
+  "ipa": "ˈnaːmə",
+  "say": "NAH-muh",
+  "sentence": {
+   "de": "Mein Name ist Tom.",
+   "en": "My name is Tom."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'name', but with two syllables."
+  },
+  "family": [
+   "der Vorname (first name)",
+   "der Nachname (surname)"
+  ],
+  "note": null,
+  "alt": "A name card with a portrait and a signature line",
+  "speak": "der Name"
+ },
+ {
+  "id": "u01-sein",
+  "unit": 1,
+  "type": "verb",
+  "de": "sein",
+  "article": null,
+  "plural": null,
+  "en": "to be",
+  "ipa": "zaɪ̯n",
+  "say": "ZAIN",
+  "sentence": {
+   "de": "Ich bin müde.",
+   "en": "I am tired."
+  },
+  "forms": {
+   "ich": "ich bin",
+   "du": "du bist",
+   "er": "er/sie/es ist",
+   "perfekt": "ist gewesen",
+   "separable": false
+  },
+  "bridge": null,
+  "family": null,
+  "note": "Very irregular. 'sein' also means 'his'.",
+  "alt": "A person, an equals sign and the same person described by symbols",
+  "speak": "sein"
+ },
+ {
+  "id": "u01-kommen",
+  "unit": 1,
+  "type": "verb",
+  "de": "kommen",
+  "article": null,
+  "plural": null,
+  "en": "to come",
+  "ipa": "ˈkɔmən",
+  "say": "KOM-en",
+  "sentence": {
+   "de": "Ich komme aus Spanien.",
+   "en": "I come from Spain."
+  },
+  "forms": {
+   "ich": "ich komme",
+   "du": "du kommst",
+   "er": "er/sie/es kommt",
+   "perfekt": "ist gekommen",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'come'."
+  },
+  "family": [
+   "ankommen (to arrive)",
+   "die Herkunft (origin)",
+   "das Einkommen (income)"
+  ],
+  "note": null,
+  "alt": "A person walking toward a friend at an open door",
+  "speak": "kommen"
+ },
+ {
+  "id": "u01-sprechen",
+  "unit": 1,
+  "type": "verb",
+  "de": "sprechen",
+  "article": null,
+  "plural": null,
+  "en": "to speak",
+  "ipa": "ˈʃpʁɛçn̩",
+  "say": "SHPREHY-en",
+  "sentence": {
+   "de": "Wir sprechen Deutsch.",
+   "en": "We speak German."
+  },
+  "forms": {
+   "ich": "ich spreche",
+   "du": "du sprichst",
+   "er": "er/sie/es spricht",
+   "perfekt": "hat gesprochen",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'speak' has lost the r that German keeps."
+  },
+  "family": [
+   "die Sprache (language)",
+   "das Gespräch (conversation)",
+   "der Sprecher (speaker)"
+  ],
+  "note": null,
+  "alt": "Two people talking with speech bubbles",
+  "speak": "sprechen"
+ },
+ {
+  "id": "u01-verstehen",
+  "unit": 1,
+  "type": "verb",
+  "de": "verstehen",
+  "article": null,
+  "plural": null,
+  "en": "to understand",
+  "ipa": "fɛɐ̯ˈʃteːən",
+  "say": "fer-SHTAY-en",
+  "sentence": {
+   "de": "Verstehen Sie mich?",
+   "en": "Do you understand me?"
+  },
+  "forms": {
+   "ich": "ich verstehe",
+   "du": "du verstehst",
+   "er": "er/sie/es versteht",
+   "perfekt": "hat verstanden",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "-stehen is related to 'stand', as in 'under-stand'."
+  },
+  "family": [
+   "das Verständnis (understanding)",
+   "verständlich (understandable)"
+  ],
+  "note": null,
+  "alt": "A head with a lit light bulb above it",
+  "speak": "verstehen"
+ },
+ {
+  "id": "u01-woher",
+  "unit": 1,
+  "type": "adverb",
+  "de": "woher",
+  "article": null,
+  "plural": null,
+  "en": "where from",
+  "ipa": "voˈheːɐ̯",
+  "say": "voh-HAYR",
+  "sentence": {
+   "de": "Woher kommst du?",
+   "en": "Where are you from?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "wo = where, her = towards here: 'from where to here'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A traveller with a suitcase and a route back to an unknown map pin",
+  "speak": "woher"
+ },
+ {
+  "id": "u01-wie",
+  "unit": 1,
+  "type": "adverb",
+  "de": "wie",
+  "article": null,
+  "plural": null,
+  "en": "how",
+  "ipa": "viː",
+  "say": "VEE",
+  "sentence": {
+   "de": "Wie ist dein Name?",
+   "en": "What is your name?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Sounds like 'vee', looks a bit like 'why', but means 'how'. 'Why' is 'warum'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A person puzzling over how two parts fit together",
+  "speak": "wie"
+ },
+ {
+  "id": "u01-gut",
+  "unit": 1,
+  "type": "adjective",
+  "de": "gut",
+  "article": null,
+  "plural": null,
+  "en": "good, well",
+  "ipa": "ɡuːt",
+  "say": "GOOT",
+  "sentence": {
+   "de": "Das Essen ist gut.",
+   "en": "The food is good."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'good': German t often matches English d."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A hand giving a thumbs up",
+  "speak": "gut"
+ }
+]

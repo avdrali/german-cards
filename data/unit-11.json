@@ -1,0 +1,581 @@
+[
+ {
+  "id": "u11-und",
+  "unit": 11,
+  "type": "conjunction",
+  "de": "und",
+  "article": null,
+  "plural": null,
+  "en": "and",
+  "ipa": "ʊnt",
+  "say": "OONT",
+  "sentence": {
+   "de": "Ich trinke Kaffee und Tee.",
+   "en": "I drink coffee and tea."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'and'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "An apple and a cup joined by a plus sign",
+  "speak": "und"
+ },
+ {
+  "id": "u11-oder",
+  "unit": 11,
+  "type": "conjunction",
+  "de": "oder",
+  "article": null,
+  "plural": null,
+  "en": "or",
+  "ipa": "ˈoːdɐ",
+  "say": "OH-der",
+  "sentence": {
+   "de": "Tee oder Kaffee?",
+   "en": "Tea or coffee?"
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A fork in a path leading to an apple or a cup",
+  "speak": "oder"
+ },
+ {
+  "id": "u11-aber",
+  "unit": 11,
+  "type": "conjunction",
+  "de": "aber",
+  "article": null,
+  "plural": null,
+  "en": "but",
+  "ipa": "ˈaːbɐ",
+  "say": "AH-ber",
+  "sentence": {
+   "de": "Es ist schön, aber kalt.",
+   "en": "It is lovely, but cold."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A bright sun followed by a zigzag and a snowflake",
+  "speak": "aber"
+ },
+ {
+  "id": "u11-weil",
+  "unit": 11,
+  "type": "conjunction",
+  "de": "weil",
+  "article": null,
+  "plural": null,
+  "en": "because",
+  "ipa": "vaɪ̯l",
+  "say": "VAIL",
+  "sentence": {
+   "de": "Ich esse, weil ich Hunger habe.",
+   "en": "I eat because I am hungry."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Looks like 'while', but means 'because'."
+  },
+  "family": null,
+  "note": "Sends the verb to the end of its clause.",
+  "alt": "An arrow from rain back to a person opening an umbrella",
+  "speak": "weil"
+ },
+ {
+  "id": "u11-wenn",
+  "unit": 11,
+  "type": "conjunction",
+  "de": "wenn",
+  "article": null,
+  "plural": null,
+  "en": "if; when",
+  "ipa": "vɛn",
+  "say": "VEN",
+  "sentence": {
+   "de": "Wenn es regnet, lese ich.",
+   "en": "When it rains, I read."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Looks like 'when', but the question 'when?' is 'wann'. 'wenn' means 'if' or 'whenever'."
+  },
+  "family": null,
+  "note": "Sends the verb to the end of its clause.",
+  "alt": "A switch that, when on, lights a lamp",
+  "speak": "wenn"
+ },
+ {
+  "id": "u11-dass",
+  "unit": 11,
+  "type": "conjunction",
+  "de": "dass",
+  "article": null,
+  "plural": null,
+  "en": "that",
+  "ipa": "das",
+  "say": "DAHSS",
+  "sentence": {
+   "de": "Ich weiß, dass du kommst.",
+   "en": "I know that you are coming."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'that': German d often matches English th."
+  },
+  "family": null,
+  "note": "Sends the verb to the end of its clause. 'das' with one s is 'the' or 'that one'.",
+  "alt": "A person with a thought bubble containing another scene",
+  "speak": "dass"
+ },
+ {
+  "id": "u11-nicht",
+  "unit": 11,
+  "type": "adverb",
+  "de": "nicht",
+  "article": null,
+  "plural": null,
+  "en": "not",
+  "ipa": "nɪçt",
+  "say": "NIHYT",
+  "sentence": {
+   "de": "Ich komme heute nicht.",
+   "en": "I am not coming today."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'not' and 'nought'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A walking person crossed out",
+  "speak": "nicht"
+ },
+ {
+  "id": "u11-kein",
+  "unit": 11,
+  "type": "determiner",
+  "de": "kein",
+  "article": null,
+  "plural": null,
+  "en": "no, not a",
+  "ipa": "kaɪ̯n",
+  "say": "KAIN",
+  "sentence": {
+   "de": "Ich habe kein Auto.",
+   "en": "I have no car."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "k + ein: 'not one'."
+  },
+  "family": null,
+  "note": "Takes the same endings as 'ein': keine, keinen.",
+  "alt": "An empty plate with a crossed-out apple above it",
+  "speak": "kein"
+ },
+ {
+  "id": "u11-auch",
+  "unit": 11,
+  "type": "adverb",
+  "de": "auch",
+  "article": null,
+  "plural": null,
+  "en": "also, too",
+  "ipa": "aʊ̯x",
+  "say": "OWKH",
+  "sentence": {
+   "de": "Ich komme auch.",
+   "en": "I'm coming too."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to old English 'eke' (also)."
+  },
+  "family": null,
+  "note": null,
+  "alt": "Two people with cups and then a third joining with a plus",
+  "speak": "auch"
+ },
+ {
+  "id": "u11-nur",
+  "unit": 11,
+  "type": "adverb",
+  "de": "nur",
+  "article": null,
+  "plural": null,
+  "en": "only",
+  "ipa": "nuːɐ̯",
+  "say": "NOOR",
+  "sentence": {
+   "de": "Ich habe nur zwei Euro.",
+   "en": "I only have two euros."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A single highlighted apple in an otherwise empty row",
+  "speak": "nur"
+ },
+ {
+  "id": "u11-sehr",
+  "unit": 11,
+  "type": "adverb",
+  "de": "sehr",
+  "article": null,
+  "plural": null,
+  "en": "very",
+  "ipa": "zeːɐ̯",
+  "say": "ZAYR",
+  "sentence": {
+   "de": "Das ist sehr gut.",
+   "en": "That is very good."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Related to English 'sore' as in 'sore afraid': it means 'very'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A meter pushed almost to the top",
+  "speak": "sehr"
+ },
+ {
+  "id": "u11-mit",
+  "unit": 11,
+  "type": "preposition",
+  "de": "mit",
+  "article": null,
+  "plural": null,
+  "en": "with",
+  "ipa": "mɪt",
+  "say": "MIT",
+  "sentence": {
+   "de": "Kaffee mit Milch, bitte.",
+   "en": "Coffee with milk, please."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": "Always followed by the dative: mit dem Bus.",
+  "alt": "A cup with a milk jug pouring into it",
+  "speak": "mit"
+ },
+ {
+  "id": "u11-ohne",
+  "unit": 11,
+  "type": "preposition",
+  "de": "ohne",
+  "article": null,
+  "plural": null,
+  "en": "without",
+  "ipa": "ˈoːnə",
+  "say": "OH-nuh",
+  "sentence": {
+   "de": "Tee ohne Zucker, bitte.",
+   "en": "Tea without sugar, please."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": "Always followed by the accusative.",
+  "alt": "A cup next to crossed-out sugar cubes",
+  "speak": "ohne"
+ },
+ {
+  "id": "u11-fuer",
+  "unit": 11,
+  "type": "preposition",
+  "de": "für",
+  "article": null,
+  "plural": null,
+  "en": "for",
+  "ipa": "fyːɐ̯",
+  "say": "FUER",
+  "sentence": {
+   "de": "Das ist für dich.",
+   "en": "That is for you."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'for'."
+  },
+  "family": null,
+  "note": "Always followed by the accusative.",
+  "alt": "A gift with an arrow to a person",
+  "speak": "für"
+ },
+ {
+  "id": "u11-in",
+  "unit": 11,
+  "type": "preposition",
+  "de": "in",
+  "article": null,
+  "plural": null,
+  "en": "in, into",
+  "ipa": "ɪn",
+  "say": "IN",
+  "sentence": {
+   "de": "Die Katze ist in der Tasche.",
+   "en": "The cat is in the bag."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'in'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A ball inside an open box",
+  "speak": "in"
+ },
+ {
+  "id": "u11-auf",
+  "unit": 11,
+  "type": "preposition",
+  "de": "auf",
+  "article": null,
+  "plural": null,
+  "en": "on, on top of",
+  "ipa": "aʊ̯f",
+  "say": "OWF",
+  "sentence": {
+   "de": "Das Buch ist auf dem Tisch.",
+   "en": "The book is on the table."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'up'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A ball on top of a table",
+  "speak": "auf"
+ },
+ {
+  "id": "u11-unter",
+  "unit": 11,
+  "type": "preposition",
+  "de": "unter",
+  "article": null,
+  "plural": null,
+  "en": "under",
+  "ipa": "ˈʊntɐ",
+  "say": "OON-ter",
+  "sentence": {
+   "de": "Der Hund ist unter dem Tisch.",
+   "en": "The dog is under the table."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'under'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A ball under a table",
+  "speak": "unter"
+ },
+ {
+  "id": "u11-vor",
+  "unit": 11,
+  "type": "preposition",
+  "de": "vor",
+  "article": null,
+  "plural": null,
+  "en": "in front of; before; ago",
+  "ipa": "foːɐ̯",
+  "say": "FOHR",
+  "sentence": {
+   "de": "Ich warte vor dem Haus.",
+   "en": "I am waiting in front of the house."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'fore', as in 'before'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A ball in front of a box",
+  "speak": "vor"
+ },
+ {
+  "id": "u11-nach",
+  "unit": 11,
+  "type": "preposition",
+  "de": "nach",
+  "article": null,
+  "plural": null,
+  "en": "after; to (places)",
+  "ipa": "naːx",
+  "say": "NAHKH",
+  "sentence": {
+   "de": "Nach dem Essen gehe ich.",
+   "en": "After the meal I will go."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to 'nigh' (near)."
+  },
+  "family": null,
+  "note": "Also 'to' before cities and countries: nach Berlin.",
+  "alt": "A timeline with a highlighted point after the meal",
+  "speak": "nach"
+ },
+ {
+  "id": "u11-zwischen",
+  "unit": 11,
+  "type": "preposition",
+  "de": "zwischen",
+  "article": null,
+  "plural": null,
+  "en": "between",
+  "ipa": "ˈtsvɪʃn̩",
+  "say": "TSVISH-en",
+  "sentence": {
+   "de": "Ich sitze zwischen Anna und Tom.",
+   "en": "I sit between Anna and Tom."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'two' and 'twixt'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A ball between two tables",
+  "speak": "zwischen"
+ },
+ {
+  "id": "u11-was",
+  "unit": 11,
+  "type": "pronoun",
+  "de": "was",
+  "article": null,
+  "plural": null,
+  "en": "what",
+  "ipa": "vas",
+  "say": "VAHS",
+  "sentence": {
+   "de": "Was ist das?",
+   "en": "What is that?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Not English 'was': it means 'what'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A closed mystery box with a question mark",
+  "speak": "was"
+ },
+ {
+  "id": "u11-warum",
+  "unit": 11,
+  "type": "adverb",
+  "de": "warum",
+  "article": null,
+  "plural": null,
+  "en": "why",
+  "ipa": "vaˈʁʊm",
+  "say": "vah-ROOM",
+  "sentence": {
+   "de": "Warum lernst du Deutsch?",
+   "en": "Why are you learning German?"
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A broken cup and a person asking about the cause",
+  "speak": "warum"
+ },
+ {
+  "id": "u11-viel",
+  "unit": 11,
+  "type": "determiner",
+  "de": "viel",
+  "article": null,
+  "plural": null,
+  "en": "much, a lot",
+  "ipa": "fiːl",
+  "say": "FEEL",
+  "sentence": {
+   "de": "Ich trinke viel Wasser.",
+   "en": "I drink a lot of water."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Sounds like 'feel'; means 'much'."
+  },
+  "family": [
+   "vielleicht (perhaps)",
+   "die Vielfalt (variety)"
+  ],
+  "note": null,
+  "alt": "A full jar of marbles",
+  "speak": "viel"
+ },
+ {
+  "id": "u11-wenig",
+  "unit": 11,
+  "type": "determiner",
+  "de": "wenig",
+  "article": null,
+  "plural": null,
+  "en": "little, few",
+  "ipa": "ˈveːnɪç",
+  "say": "VAY-nihy",
+  "sentence": {
+   "de": "Ich habe wenig Zeit.",
+   "en": "I have little time."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": "'ein wenig' means 'a little'.",
+  "alt": "An almost empty jar with two marbles",
+  "speak": "wenig"
+ },
+ {
+  "id": "u11-etwas",
+  "unit": 11,
+  "type": "pronoun",
+  "de": "etwas",
+  "article": null,
+  "plural": null,
+  "en": "something; a little",
+  "ipa": "ˈɛtvas",
+  "say": "ET-vahs",
+  "sentence": {
+   "de": "Möchtest du etwas essen?",
+   "en": "Would you like something to eat?"
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": "Contains 'was' (what).",
+  "alt": "A hand holding a small wrapped shape",
+  "speak": "etwas"
+ }
+]

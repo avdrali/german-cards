@@ -1,0 +1,654 @@
+[
+ {
+  "id": "u12-universitaet",
+  "unit": 12,
+  "type": "noun",
+  "de": "Universität",
+  "article": "die",
+  "plural": "die Universitäten",
+  "en": "university",
+  "ipa": "univɛʁziˈtɛːt",
+  "say": "oo-nee-ver-zee-TAYT",
+  "sentence": {
+   "de": "Die Universität ist sehr alt.",
+   "en": "The university is very old."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'university'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A grand building with columns and a graduation cap",
+  "speak": "die Universität"
+ },
+ {
+  "id": "u12-student",
+  "unit": 12,
+  "type": "noun",
+  "de": "Student",
+  "article": "der",
+  "plural": "die Studenten",
+  "en": "student (at university)",
+  "ipa": "ʃtuˈdɛnt",
+  "say": "shtoo-DENT",
+  "sentence": {
+   "de": "Der Student liest viel.",
+   "en": "The student reads a lot."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Only a university student; a school pupil is 'der Schüler'."
+  },
+  "family": [
+   "das Studium (studies)",
+   "studieren (to study)"
+  ],
+  "note": null,
+  "alt": "A young man with a backpack and books before a university",
+  "speak": "der Student"
+ },
+ {
+  "id": "u12-studentin",
+  "unit": 12,
+  "type": "noun",
+  "de": "Studentin",
+  "article": "die",
+  "plural": "die Studentinnen",
+  "en": "student (female, at university)",
+  "ipa": "ʃtuˈdɛntɪn",
+  "say": "shtoo-DEN-tin",
+  "sentence": {
+   "de": "Die Studentin schreibt eine Arbeit.",
+   "en": "The student is writing a paper."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "-in makes the female form."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A young woman with a backpack and books before a university",
+  "speak": "die Studentin"
+ },
+ {
+  "id": "u12-professor",
+  "unit": 12,
+  "type": "noun",
+  "de": "Professor",
+  "article": "der",
+  "plural": "die Professoren",
+  "en": "professor",
+  "ipa": "pʁoˈfɛsoːɐ̯",
+  "say": "proh-FESS-ohr",
+  "sentence": {
+   "de": "Der Professor erklärt das Thema.",
+   "en": "The professor explains the topic."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'professor'; the stress moves in the plural: Profes-SOR-en."
+  },
+  "family": null,
+  "note": null,
+  "alt": "An older lecturer with glasses pointing at a board",
+  "speak": "der Professor"
+ },
+ {
+  "id": "u12-vorlesung",
+  "unit": 12,
+  "type": "noun",
+  "de": "Vorlesung",
+  "article": "die",
+  "plural": "die Vorlesungen",
+  "en": "lecture",
+  "ipa": "ˈfoːɐ̯ˌleːzʊŋ",
+  "say": "FOHR-lay-zoong",
+  "sentence": {
+   "de": "Die Vorlesung beginnt um neun.",
+   "en": "The lecture begins at nine."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "vor = before (others), Lesung = reading."
+  },
+  "family": [
+   "lesen (to read)",
+   "vorlesen (to read aloud)"
+  ],
+  "note": null,
+  "alt": "A speaker at a lectern facing rows of listeners",
+  "speak": "die Vorlesung"
+ },
+ {
+  "id": "u12-seminar",
+  "unit": 12,
+  "type": "noun",
+  "de": "Seminar",
+  "article": "das",
+  "plural": "die Seminare",
+  "en": "seminar",
+  "ipa": "zemiˈnaːɐ̯",
+  "say": "zay-mee-NAHR",
+  "sentence": {
+   "de": "Das Seminar ist heute.",
+   "en": "The seminar is today."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'seminar'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A small group discussing around a table",
+  "speak": "das Seminar"
+ },
+ {
+  "id": "u12-bibliothek",
+  "unit": 12,
+  "type": "noun",
+  "de": "Bibliothek",
+  "article": "die",
+  "plural": "die Bibliotheken",
+  "en": "library",
+  "ipa": "biblioˈteːk",
+  "say": "bee-blee-oh-TAYK",
+  "sentence": {
+   "de": "Ich lerne in der Bibliothek.",
+   "en": "I study in the library."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Compare 'bibliography': biblio = books."
+  },
+  "family": null,
+  "note": null,
+  "alt": "Tall shelves full of books with a reading lamp",
+  "speak": "die Bibliothek"
+ },
+ {
+  "id": "u12-buch",
+  "unit": 12,
+  "type": "noun",
+  "de": "Buch",
+  "article": "das",
+  "plural": "die Bücher",
+  "en": "book",
+  "ipa": "buːx",
+  "say": "BOOKH",
+  "sentence": {
+   "de": "Das Buch ist sehr gut.",
+   "en": "The book is very good."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'book'."
+  },
+  "family": [
+   "das Wörterbuch (dictionary)",
+   "die Buchhandlung (bookshop)"
+  ],
+  "note": null,
+  "alt": "A single closed book",
+  "speak": "das Buch"
+ },
+ {
+  "id": "u12-wort",
+  "unit": 12,
+  "type": "noun",
+  "de": "Wort",
+  "article": "das",
+  "plural": "die Wörter",
+  "en": "word",
+  "ipa": "vɔʁt",
+  "say": "VORT",
+  "sentence": {
+   "de": "Was bedeutet das Wort?",
+   "en": "What does the word mean?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'word'."
+  },
+  "family": [
+   "das Wörterbuch (dictionary)",
+   "die Antwort (answer)"
+  ],
+  "note": "A second plural, 'Worte', means words in a connected statement.",
+  "alt": "One highlighted block in a line of writing",
+  "speak": "das Wort"
+ },
+ {
+  "id": "u12-sprache",
+  "unit": 12,
+  "type": "noun",
+  "de": "Sprache",
+  "article": "die",
+  "plural": "die Sprachen",
+  "en": "language",
+  "ipa": "ˈʃpʁaːxə",
+  "say": "SHPRAH-khuh",
+  "sentence": {
+   "de": "Deutsch ist eine schöne Sprache.",
+   "en": "German is a beautiful language."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to 'speech'."
+  },
+  "family": [
+   "sprechen (to speak)",
+   "die Fremdsprache (foreign language)"
+  ],
+  "note": null,
+  "alt": "Speech bubbles in different colours around a globe",
+  "speak": "die Sprache"
+ },
+ {
+  "id": "u12-frage",
+  "unit": 12,
+  "type": "noun",
+  "de": "Frage",
+  "article": "die",
+  "plural": "die Fragen",
+  "en": "question",
+  "ipa": "ˈfʁaːɡə",
+  "say": "FRAH-guh",
+  "sentence": {
+   "de": "Ich habe eine Frage.",
+   "en": "I have a question."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": [
+   "fragen (to ask)",
+   "fraglich (doubtful)"
+  ],
+  "note": null,
+  "alt": "A raised hand beside a large question mark",
+  "speak": "die Frage"
+ },
+ {
+  "id": "u12-antwort",
+  "unit": 12,
+  "type": "noun",
+  "de": "Antwort",
+  "article": "die",
+  "plural": "die Antworten",
+  "en": "answer",
+  "ipa": "ˈantˌvɔʁt",
+  "say": "AHNT-vort",
+  "sentence": {
+   "de": "Die Antwort ist richtig.",
+   "en": "The answer is correct."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Ant-wort: an answering word."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A reply bubble with a tick",
+  "speak": "die Antwort"
+ },
+ {
+  "id": "u12-pruefung",
+  "unit": 12,
+  "type": "noun",
+  "de": "Prüfung",
+  "article": "die",
+  "plural": "die Prüfungen",
+  "en": "exam",
+  "ipa": "ˈpʁyːfʊŋ",
+  "say": "PRUE-foong",
+  "sentence": {
+   "de": "Die Prüfung ist schwer.",
+   "en": "The exam is hard."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'prove'."
+  },
+  "family": [
+   "prüfen (to test, check)",
+   "überprüfen (to verify)"
+  ],
+  "note": null,
+  "alt": "An exam sheet with boxes and a ticking clock",
+  "speak": "die Prüfung"
+ },
+ {
+  "id": "u12-ergebnis",
+  "unit": 12,
+  "type": "noun",
+  "de": "Ergebnis",
+  "article": "das",
+  "plural": "die Ergebnisse",
+  "en": "result",
+  "ipa": "ɛɐ̯ˈɡeːpnɪs",
+  "say": "er-GAYP-nis",
+  "sentence": {
+   "de": "Das Ergebnis ist interessant.",
+   "en": "The result is interesting."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A bar chart with an arrow to the final bar",
+  "speak": "das Ergebnis"
+ },
+ {
+  "id": "u12-beispiel",
+  "unit": 12,
+  "type": "noun",
+  "de": "Beispiel",
+  "article": "das",
+  "plural": "die Beispiele",
+  "en": "example",
+  "ipa": "ˈbaɪ̯ˌʃpiːl",
+  "say": "BAI-shpeel",
+  "sentence": {
+   "de": "Können Sie ein Beispiel geben?",
+   "en": "Can you give an example?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "bei + Spiel: something played alongside."
+  },
+  "family": [
+   "zum Beispiel (for example, z. B.)",
+   "beispielsweise (for instance)"
+  ],
+  "note": null,
+  "alt": "One item picked out of a group with a magnifier",
+  "speak": "das Beispiel"
+ },
+ {
+  "id": "u12-forschung",
+  "unit": 12,
+  "type": "noun",
+  "de": "Forschung",
+  "article": "die",
+  "plural": "die Forschungen",
+  "en": "research",
+  "ipa": "ˈfɔʁʃʊŋ",
+  "say": "FOR-shoong",
+  "sentence": {
+   "de": "Die Forschung braucht Zeit.",
+   "en": "Research takes time."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": [
+   "forschen (to research)",
+   "der Forscher (researcher)",
+   "das Forschungsprojekt (research project)"
+  ],
+  "note": "Usually singular.",
+  "alt": "A microscope and a flask on a bench",
+  "speak": "die Forschung"
+ },
+ {
+  "id": "u12-wissenschaft",
+  "unit": 12,
+  "type": "noun",
+  "de": "Wissenschaft",
+  "article": "die",
+  "plural": "die Wissenschaften",
+  "en": "science, scholarship",
+  "ipa": "ˈvɪsn̩ʃaft",
+  "say": "VISS-en-shahft",
+  "sentence": {
+   "de": "Die Wissenschaft sucht Antworten.",
+   "en": "Science looks for answers."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Wissen = knowledge; -schaft is like English '-ship'."
+  },
+  "family": [
+   "wissenschaftlich (scientific)",
+   "der Wissenschaftler (scientist)",
+   "wissen (to know)"
+  ],
+  "note": null,
+  "alt": "An atom, a book and a flask together",
+  "speak": "die Wissenschaft"
+ },
+ {
+  "id": "u12-thema",
+  "unit": 12,
+  "type": "noun",
+  "de": "Thema",
+  "article": "das",
+  "plural": "die Themen",
+  "en": "topic",
+  "ipa": "ˈteːma",
+  "say": "TAY-mah",
+  "sentence": {
+   "de": "Das Thema ist wichtig.",
+   "en": "The topic is important."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'theme'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A highlighted folder label among documents",
+  "speak": "das Thema"
+ },
+ {
+  "id": "u12-text",
+  "unit": 12,
+  "type": "noun",
+  "de": "Text",
+  "article": "der",
+  "plural": "die Texte",
+  "en": "text",
+  "ipa": "tɛkst",
+  "say": "TEKST",
+  "sentence": {
+   "de": "Lesen Sie den Text.",
+   "en": "Read the text."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'text'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A page full of lines of writing",
+  "speak": "der Text"
+ },
+ {
+  "id": "u12-unterschied",
+  "unit": 12,
+  "type": "noun",
+  "de": "Unterschied",
+  "article": "der",
+  "plural": "die Unterschiede",
+  "en": "difference",
+  "ipa": "ˈʊntɐˌʃiːt",
+  "say": "OON-ter-sheet",
+  "sentence": {
+   "de": "Was ist der Unterschied?",
+   "en": "What is the difference?"
+  },
+  "forms": null,
+  "bridge": null,
+  "family": [
+   "unterscheiden (to distinguish)",
+   "unterschiedlich (different)"
+  ],
+  "note": null,
+  "alt": "Two similar shapes with one detail circled",
+  "speak": "der Unterschied"
+ },
+ {
+  "id": "u12-studieren",
+  "unit": 12,
+  "type": "verb",
+  "de": "studieren",
+  "article": null,
+  "plural": null,
+  "en": "to study (at university)",
+  "ipa": "ʃtuˈdiːʁən",
+  "say": "shtoo-DEE-ren",
+  "sentence": {
+   "de": "Sie studiert in München.",
+   "en": "She studies in Munich."
+  },
+  "forms": {
+   "ich": "ich studiere",
+   "du": "du studierst",
+   "er": "er/sie/es studiert",
+   "perfekt": "hat studiert",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'study'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A graduate with a cap holding a diploma",
+  "speak": "studieren"
+ },
+ {
+  "id": "u12-lernen",
+  "unit": 12,
+  "type": "verb",
+  "de": "lernen",
+  "article": null,
+  "plural": null,
+  "en": "to learn, study",
+  "ipa": "ˈlɛʁnən",
+  "say": "LAIR-nen",
+  "sentence": {
+   "de": "Wir lernen jeden Tag Deutsch.",
+   "en": "We learn German every day."
+  },
+  "forms": {
+   "ich": "ich lerne",
+   "du": "du lernst",
+   "er": "er/sie/es lernt",
+   "perfekt": "hat gelernt",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'learn'."
+  },
+  "family": [
+   "kennenlernen (to get to know)"
+  ],
+  "note": null,
+  "alt": "A person at a desk practising with cards",
+  "speak": "lernen"
+ },
+ {
+  "id": "u12-erklaeren",
+  "unit": 12,
+  "type": "verb",
+  "de": "erklären",
+  "article": null,
+  "plural": null,
+  "en": "to explain",
+  "ipa": "ɛɐ̯ˈklɛːʁən",
+  "say": "er-KLAIR-en",
+  "sentence": {
+   "de": "Können Sie das bitte erklären?",
+   "en": "Can you explain that, please?"
+  },
+  "forms": {
+   "ich": "ich erkläre",
+   "du": "du erklärst",
+   "er": "er/sie/es erklärt",
+   "perfekt": "hat erklärt",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "klar = clear: to make clear."
+  },
+  "family": [
+   "klar (clear)",
+   "die Erklärung (explanation)"
+  ],
+  "note": null,
+  "alt": "A person making a tangled line clear for another",
+  "speak": "erklären"
+ },
+ {
+  "id": "u12-vergleichen",
+  "unit": 12,
+  "type": "verb",
+  "de": "vergleichen",
+  "article": null,
+  "plural": null,
+  "en": "to compare",
+  "ipa": "fɛɐ̯ˈɡlaɪ̯çn̩",
+  "say": "fer-GLAI-hyen",
+  "sentence": {
+   "de": "Wir vergleichen die Ergebnisse.",
+   "en": "We compare the results."
+  },
+  "forms": {
+   "ich": "ich vergleiche",
+   "du": "du vergleichst",
+   "er": "er/sie/es vergleicht",
+   "perfekt": "hat verglichen",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "gleich = same: to check for sameness."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A balance scale with two objects",
+  "speak": "vergleichen"
+ },
+ {
+  "id": "u12-wichtig",
+  "unit": 12,
+  "type": "adjective",
+  "de": "wichtig",
+  "article": null,
+  "plural": null,
+  "en": "important",
+  "ipa": "ˈvɪçtɪç",
+  "say": "VIHY-tihy",
+  "sentence": {
+   "de": "Das ist sehr wichtig.",
+   "en": "That is very important."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to 'weighty'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A document with a large exclamation mark",
+  "speak": "wichtig"
+ }
+]

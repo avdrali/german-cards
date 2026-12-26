@@ -1,0 +1,620 @@
+[
+ {
+  "id": "u09-wetter",
+  "unit": 9,
+  "type": "noun",
+  "de": "Wetter",
+  "article": "das",
+  "plural": null,
+  "en": "weather",
+  "ipa": "ˈvɛtɐ",
+  "say": "VET-er",
+  "sentence": {
+   "de": "Wie ist das Wetter heute?",
+   "en": "What's the weather like today?"
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'weather'."
+  },
+  "family": [
+   "der Wetterbericht (weather forecast)"
+  ],
+  "note": "Usually no plural.",
+  "alt": "A sun, a cloud and rain together",
+  "speak": "das Wetter"
+ },
+ {
+  "id": "u09-sonne",
+  "unit": 9,
+  "type": "noun",
+  "de": "Sonne",
+  "article": "die",
+  "plural": "die Sonnen",
+  "en": "sun",
+  "ipa": "ˈzɔnə",
+  "say": "ZON-uh",
+  "sentence": {
+   "de": "Die Sonne scheint.",
+   "en": "The sun is shining."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'sun'."
+  },
+  "family": [
+   "sonnig (sunny)",
+   "der Sonntag (Sunday)"
+  ],
+  "note": null,
+  "alt": "A bright sun",
+  "speak": "die Sonne"
+ },
+ {
+  "id": "u09-regen",
+  "unit": 9,
+  "type": "noun",
+  "de": "Regen",
+  "article": "der",
+  "plural": null,
+  "en": "rain",
+  "ipa": "ˈʁeːɡn̩",
+  "say": "RAY-gen",
+  "sentence": {
+   "de": "Der Regen ist kalt.",
+   "en": "The rain is cold."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'rain'."
+  },
+  "family": [
+   "der Regenschirm (umbrella)"
+  ],
+  "note": "Usually no plural.",
+  "alt": "A cloud with falling raindrops",
+  "speak": "der Regen"
+ },
+ {
+  "id": "u09-schnee",
+  "unit": 9,
+  "type": "noun",
+  "de": "Schnee",
+  "article": "der",
+  "plural": null,
+  "en": "snow",
+  "ipa": "ʃneː",
+  "say": "SHNAY",
+  "sentence": {
+   "de": "Im Winter gibt es Schnee.",
+   "en": "There is snow in winter."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'snow'."
+  },
+  "family": null,
+  "note": "Usually no plural.",
+  "alt": "A cloud with snowflakes and a snowman",
+  "speak": "der Schnee"
+ },
+ {
+  "id": "u09-wind",
+  "unit": 9,
+  "type": "noun",
+  "de": "Wind",
+  "article": "der",
+  "plural": "die Winde",
+  "en": "wind",
+  "ipa": "vɪnt",
+  "say": "VINT",
+  "sentence": {
+   "de": "Der Wind ist stark.",
+   "en": "The wind is strong."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'wind', said with a v."
+  },
+  "family": null,
+  "note": null,
+  "alt": "Curling lines of wind blowing leaves",
+  "speak": "der Wind"
+ },
+ {
+  "id": "u09-himmel",
+  "unit": 9,
+  "type": "noun",
+  "de": "Himmel",
+  "article": "der",
+  "plural": "die Himmel",
+  "en": "sky; heaven",
+  "ipa": "ˈhɪml̩",
+  "say": "HIM-el",
+  "sentence": {
+   "de": "Der Himmel ist blau.",
+   "en": "The sky is blue."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A wide sky above a low horizon",
+  "speak": "der Himmel"
+ },
+ {
+  "id": "u09-baum",
+  "unit": 9,
+  "type": "noun",
+  "de": "Baum",
+  "article": "der",
+  "plural": "die Bäume",
+  "en": "tree",
+  "ipa": "baʊ̯m",
+  "say": "BOWM",
+  "sentence": {
+   "de": "Der Baum ist sehr alt.",
+   "en": "The tree is very old."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'beam'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A tree with a thick trunk",
+  "speak": "der Baum"
+ },
+ {
+  "id": "u09-blume",
+  "unit": 9,
+  "type": "noun",
+  "de": "Blume",
+  "article": "die",
+  "plural": "die Blumen",
+  "en": "flower",
+  "ipa": "ˈbluːmə",
+  "say": "BLOO-muh",
+  "sentence": {
+   "de": "Die Blume ist schön.",
+   "en": "The flower is beautiful."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'bloom'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A single flower with leaves",
+  "speak": "die Blume"
+ },
+ {
+  "id": "u09-berg",
+  "unit": 9,
+  "type": "noun",
+  "de": "Berg",
+  "article": "der",
+  "plural": "die Berge",
+  "en": "mountain",
+  "ipa": "bɛʁk",
+  "say": "BERK",
+  "sentence": {
+   "de": "Der Berg ist sehr hoch.",
+   "en": "The mountain is very high."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "An 'iceberg' is an ice mountain."
+  },
+  "family": null,
+  "note": null,
+  "alt": "Two mountain peaks with snow",
+  "speak": "der Berg"
+ },
+ {
+  "id": "u09-meer",
+  "unit": 9,
+  "type": "noun",
+  "de": "Meer",
+  "article": "das",
+  "plural": "die Meere",
+  "en": "sea",
+  "ipa": "meːɐ̯",
+  "say": "MAYR",
+  "sentence": {
+   "de": "Wir fahren ans Meer.",
+   "en": "We are going to the sea."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Related to English 'mere' (lake), but means 'sea'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "Waves with a small sailing boat",
+  "speak": "das Meer"
+ },
+ {
+  "id": "u09-fluss",
+  "unit": 9,
+  "type": "noun",
+  "de": "Fluss",
+  "article": "der",
+  "plural": "die Flüsse",
+  "en": "river",
+  "ipa": "flʊs",
+  "say": "FLOOS",
+  "sentence": {
+   "de": "Der Fluss ist lang.",
+   "en": "The river is long."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "A river 'flows': fließen."
+  },
+  "family": [
+   "fließen (to flow)",
+   "flüssig (liquid)"
+  ],
+  "note": null,
+  "alt": "A river winding through fields",
+  "speak": "der Fluss"
+ },
+ {
+  "id": "u09-hund",
+  "unit": 9,
+  "type": "noun",
+  "de": "Hund",
+  "article": "der",
+  "plural": "die Hunde",
+  "en": "dog",
+  "ipa": "hʊnt",
+  "say": "HOONT",
+  "sentence": {
+   "de": "Unser Hund ist jung.",
+   "en": "Our dog is young."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'hound'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A dog with floppy ears",
+  "speak": "der Hund"
+ },
+ {
+  "id": "u09-katze",
+  "unit": 9,
+  "type": "noun",
+  "de": "Katze",
+  "article": "die",
+  "plural": "die Katzen",
+  "en": "cat",
+  "ipa": "ˈkatsə",
+  "say": "KAHTS-uh",
+  "sentence": {
+   "de": "Die Katze schläft.",
+   "en": "The cat is sleeping."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'cat'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A cat with pointed ears and whiskers",
+  "speak": "die Katze"
+ },
+ {
+  "id": "u09-vogel",
+  "unit": 9,
+  "type": "noun",
+  "de": "Vogel",
+  "article": "der",
+  "plural": "die Vögel",
+  "en": "bird",
+  "ipa": "ˈfoːɡl̩",
+  "say": "FOH-gel",
+  "sentence": {
+   "de": "Der Vogel singt.",
+   "en": "The bird is singing."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'fowl'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A small bird singing on a branch",
+  "speak": "der Vogel"
+ },
+ {
+  "id": "u09-fruehling",
+  "unit": 9,
+  "type": "noun",
+  "de": "Frühling",
+  "article": "der",
+  "plural": "die Frühlinge",
+  "en": "spring",
+  "ipa": "ˈfʁyːlɪŋ",
+  "say": "FRUE-ling",
+  "sentence": {
+   "de": "Im Frühling ist es schön.",
+   "en": "It is lovely in spring."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "früh = early: the early part of the year."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A tree in blossom with new sprouts",
+  "speak": "der Frühling"
+ },
+ {
+  "id": "u09-sommer",
+  "unit": 9,
+  "type": "noun",
+  "de": "Sommer",
+  "article": "der",
+  "plural": "die Sommer",
+  "en": "summer",
+  "ipa": "ˈzɔmɐ",
+  "say": "ZOM-er",
+  "sentence": {
+   "de": "Der Sommer ist warm.",
+   "en": "Summer is warm."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'summer'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A beach umbrella under a hot sun",
+  "speak": "der Sommer"
+ },
+ {
+  "id": "u09-herbst",
+  "unit": 9,
+  "type": "noun",
+  "de": "Herbst",
+  "article": "der",
+  "plural": "die Herbste",
+  "en": "autumn",
+  "ipa": "hɛʁpst",
+  "say": "HERPST",
+  "sentence": {
+   "de": "Im Herbst regnet es oft.",
+   "en": "It often rains in autumn."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "Related to English 'harvest'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A tree dropping orange leaves",
+  "speak": "der Herbst"
+ },
+ {
+  "id": "u09-winter",
+  "unit": 9,
+  "type": "noun",
+  "de": "Winter",
+  "article": "der",
+  "plural": "die Winter",
+  "en": "winter",
+  "ipa": "ˈvɪntɐ",
+  "say": "VIN-ter",
+  "sentence": {
+   "de": "Der Winter ist kalt.",
+   "en": "Winter is cold."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'winter'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A bare tree in falling snow",
+  "speak": "der Winter"
+ },
+ {
+  "id": "u09-warm",
+  "unit": 9,
+  "type": "adjective",
+  "de": "warm",
+  "article": null,
+  "plural": null,
+  "en": "warm",
+  "ipa": "vaʁm",
+  "say": "VAHRM",
+  "sentence": {
+   "de": "Heute ist es warm.",
+   "en": "It is warm today."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'warm', said with a v."
+  },
+  "family": [
+   "die Wärme (warmth)"
+  ],
+  "note": null,
+  "alt": "A thermometer showing a high level next to a sun",
+  "speak": "warm"
+ },
+ {
+  "id": "u09-kalt",
+  "unit": 9,
+  "type": "adjective",
+  "de": "kalt",
+  "article": null,
+  "plural": null,
+  "en": "cold",
+  "ipa": "kalt",
+  "say": "KAHLT",
+  "sentence": {
+   "de": "Mir ist kalt.",
+   "en": "I am cold."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'cold'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A thermometer showing a low level next to a snowflake",
+  "speak": "kalt"
+ },
+ {
+  "id": "u09-schoen",
+  "unit": 9,
+  "type": "adjective",
+  "de": "schön",
+  "article": null,
+  "plural": null,
+  "en": "beautiful, nice",
+  "ipa": "ʃøːn",
+  "say": "SHOEN",
+  "sentence": {
+   "de": "Die Stadt ist sehr schön.",
+   "en": "The city is very beautiful."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "false-friend",
+   "text": "Related to English 'sheen', but means 'beautiful'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A rainbow over a flower",
+  "speak": "schön"
+ },
+ {
+  "id": "u09-regnen",
+  "unit": 9,
+  "type": "verb",
+  "de": "regnen",
+  "article": null,
+  "plural": null,
+  "en": "to rain",
+  "ipa": "ˈʁeːɡnən",
+  "say": "RAYG-nen",
+  "sentence": {
+   "de": "Heute regnet es.",
+   "en": "It is raining today."
+  },
+  "forms": {
+   "ich": "ich regne",
+   "du": "du regnest",
+   "er": "er/sie/es regnet",
+   "perfekt": "hat geregnet",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'to rain'."
+  },
+  "family": null,
+  "note": "Normally only used with 'es'.",
+  "alt": "A person under an umbrella in the rain",
+  "speak": "regnen"
+ },
+ {
+  "id": "u09-scheinen",
+  "unit": 9,
+  "type": "verb",
+  "de": "scheinen",
+  "article": null,
+  "plural": null,
+  "en": "to shine; to seem",
+  "ipa": "ˈʃaɪ̯nən",
+  "say": "SHAI-nen",
+  "sentence": {
+   "de": "Die Sonne scheint heute.",
+   "en": "The sun is shining today."
+  },
+  "forms": {
+   "ich": "ich scheine",
+   "du": "du scheinst",
+   "er": "er/sie/es scheint",
+   "perfekt": "hat geschienen",
+   "separable": false
+  },
+  "bridge": {
+   "kind": "cognate",
+   "text": "English 'shine'."
+  },
+  "family": null,
+  "note": null,
+  "alt": "Sun rays shining through a window",
+  "speak": "scheinen"
+ },
+ {
+  "id": "u09-draussen",
+  "unit": 9,
+  "type": "adverb",
+  "de": "draußen",
+  "article": null,
+  "plural": null,
+  "en": "outside",
+  "ipa": "ˈdʁaʊ̯sn̩",
+  "say": "DROW-sen",
+  "sentence": {
+   "de": "Die Kinder spielen draußen.",
+   "en": "The children are playing outside."
+  },
+  "forms": null,
+  "bridge": {
+   "kind": "mnemonic",
+   "text": "Contains 'aus' = out."
+  },
+  "family": null,
+  "note": null,
+  "alt": "A person standing outside a house",
+  "speak": "draußen"
+ },
+ {
+  "id": "u09-immer",
+  "unit": 9,
+  "type": "adverb",
+  "de": "immer",
+  "article": null,
+  "plural": null,
+  "en": "always",
+  "ipa": "ˈɪmɐ",
+  "say": "IM-er",
+  "sentence": {
+   "de": "Er kommt immer um acht.",
+   "en": "He always comes at eight."
+  },
+  "forms": null,
+  "bridge": null,
+  "family": null,
+  "note": null,
+  "alt": "A week in which every day is ticked, with a loop arrow",
+  "speak": "immer"
+ }
+]
