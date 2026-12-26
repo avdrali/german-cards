@@ -1,6 +1,6 @@
 'use strict';
 // Stamped by `node tools/validate.mjs --stamp` from the content of every cached file.
-const VERSION = 'f9d4f13057';
+const VERSION = 'ff22cdd3ec';
 const SHELL = `gc-shell-${VERSION}`;
 const AUDIO = 'gc-audio';
 

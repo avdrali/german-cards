@@ -7,8 +7,10 @@
 - Audio: all 300 words and 158 sentences (voice Helmut, eleven_v4). Stopped at the API key's own 1300-credit cap.
 - Local browser test: modes, two profiles, date advance, phone/tablet/desktop, light/dark, offline incl. audio.
 
+- Published: https://avdrali.github.io/german-cards/ (repo avdrali/german-cards). Live test in headless Chrome:
+  cards, images, audio, offline OK. iPhone/iPad not tested. The desktop app's built-in browser refuses the service worker on the live site.
+
 ## Remaining
-- Publish to GitHub Pages (approved 2026-12-26), then live test.
 - After 2027-01-02: 142 example sentences (raise the key's credit limit first):
   `node tools/generate-audio.mjs --run && node tools/validate.mjs --stamp`, commit, push.
 - Not public (in .gitignore): .env, SONNET_PROMPT.md, tools/samples/, .claude/.

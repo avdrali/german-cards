@@ -166,10 +166,14 @@ async function downloadAllAudio(status) {
   const cache = await caches.open(AUDIO_CACHE);
   let done = 0, failed = 0;
   for (const key of keys) {
-    try {
-      const url = audioUrl(key);
-      if (!(await cache.match(url))) await cache.add(url);
-    } catch { failed++; }
+    const url = audioUrl(key);
+    // The host sometimes answers 503 during a long run of requests, so wait and try again.
+    for (let attempt = 1; !(await cache.match(url)); attempt++) {
+      try { await cache.add(url); } catch {
+        if (attempt === 3) { failed++; break; }
+        await new Promise((r) => setTimeout(r, attempt * 1500));
+      }
+    }
     status.textContent = `${++done} / ${keys.length} files`;
   }
   status.textContent = failed ? `Done, but ${failed} files failed. Try again when online.` : `All ${keys.length} recordings are stored.`;
